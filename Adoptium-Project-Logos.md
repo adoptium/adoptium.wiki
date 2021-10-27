@@ -38,7 +38,7 @@ You can download the logo in all available variants as PNG images with transpare
 
 For the [AQAvit project](https://projects.eclipse.org/projects/adoptium.temurin) we provide an official logo, too. The logo is based on the general layout and style that is used for all logos of project of the Adoptium working group. Like the Adoptium logo the AQAvit logo can be used in landscape and portrait mode:
 
-TODO-IMAGE
+![AQAvit logo in landscape and portrait mode](https://raw.githubusercontent.com/wiki/adoptium/adoptium/images/aqavit-logos-l-p.png)
 
 ### Color Variants
 
@@ -48,4 +48,4 @@ TODO-IMAGE
 
 ### Logo Download
 
-TODO-DOWNLOAD
+You can download the logo in all available variants as PNG images with transparent background [here](https://raw.githubusercontent.com/wiki/adoptium/adoptium/resources/aqavit-logo.zip).
