@@ -7,3 +7,13 @@ The logo of Adoptium can be used in landscape and portrait mode.
 ![Adoptium logo in landscape and portrait mode](https://raw.githubusercontent.com/wiki/adoptium/adoptium/images/adoptium-logos-l-p.png)
 
 Non of the 2 is preferred and you should always use the one that fits best to the given layout.
+
+### Color Variants
+
+Next to the landscape and portrait mode the logo is provided in 3 different color variants: coloured, grayscale, black&white. For each of the variants you can find different versions to use the logo always with a good contrast to the background.
+
+![Adoptium logo color variants](https://raw.githubusercontent.com/wiki/adoptium/adoptium/images/adoptium-logo-color-variants.png)
+
+### Logo Download
+
+You can download the logo in all available variants as PNG images with transparent background [here](https://raw.githubusercontent.com/wiki/adoptium/adoptium/resources/adoptium-logo.zip).
