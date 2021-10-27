@@ -28,8 +28,6 @@ For the [Temurin project](https://projects.eclipse.org/projects/adoptium.temurin
 
 Next to the landscape and portrait mode the logo is provided in 3 different color variants: coloured, grayscale, black&white. For each of the variants you can find different versions to use the logo always with a good contrast to the background.
 
-TODO-IMAGE
-
 ### Logo Download
 
 You can download the logo in all available variants as PNG images with transparent background [here](https://raw.githubusercontent.com/wiki/adoptium/adoptium/resources/temurin-logo.zip).
@@ -43,8 +41,6 @@ For the [AQAvit project](https://projects.eclipse.org/projects/adoptium.temurin)
 ### Color Variants
 
 Next to the landscape and portrait mode the logo is provided in 3 different color variants: coloured, grayscale, black&white. For each of the variants you can find different versions to use the logo always with a good contrast to the background.
-
-TODO-IMAGE
 
 ### Logo Download
 
