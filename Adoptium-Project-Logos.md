@@ -22,7 +22,7 @@ You can download the logo in all available variants as PNG images with transpare
 
 For the [Temurin project](https://projects.eclipse.org/projects/adoptium.temurin) we provide an official logo, too. The logo is based on the general layout and style that is used for all logos of project of the Adoptium working group. Like the Adoptium logo the Temurin logo can be used in landscape and portrait mode:
 
-![Temurin logo color variants](https://raw.githubusercontent.com/wiki/adoptium/adoptium/images/temurin-logo-color-variants.png)
+![Temurin logo in landscape and portrait mode](https://raw.githubusercontent.com/wiki/adoptium/adoptium/images/temurin-logos-l-p.png)
 
 ### Color Variants
 
