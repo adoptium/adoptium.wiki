@@ -4,7 +4,7 @@ This page contains the logos of the Eclipse Adoptium top-level project and all p
 
 The logo of Adoptium can be used in landscape and portrait mode. 
 
-IMAGE-1
+![images/adoptium-logo-l.png](Adoptium logo in landscape)
 
 IMAGE-2
 
