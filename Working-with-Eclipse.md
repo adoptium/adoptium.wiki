@@ -1,0 +1,10 @@
+Now that the Adoptium Project is part of the Eclipse Foundation we need to interact with the teams at Eclipse and follow some of their processes. This document is an attempt to collate all of the information regarding working with Eclipse in one place so we know where to raise requests.
+
+A high level list of contacts can be found at https://www.eclipse.org/org/foundation/contact.php
+
+- Issue with the Eclipse infrasdtructure (machines/jenkins) - generally you raise an issue at the [Eclipse gitlab instance](https://gitlab.eclipse.org). There is also the [webmaster FAQ](https://wiki.eclipse.org/Webmaster_FAQ) but if that does not help you you can, as a last resort, email webmaster@eclipse.org
+- For any project related question you can conetact the EMO. The EMO's tracking system is at https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues and you can contact them if required via the `emo` address listed in the contact page above
+- Adding new committers to the project: WIth the exception of the temurin-compliance project, any current committer can nominate someone else for committer status. If 100% of committers +1 the request then they will be accepted. If at least three votes with no rejections (-1) are in place then the election will end with a positive response one week from nomination.
+- If you want to submit a new piece of news for the Eclipse team to distribute vie their social channels, you can email the `news` ID in the contact page. This may be useful when people are at conferences etc. The adoptium marketing committee also has access to directly post to the [twitter account](https://twitter.com/adoptium)
+- Access control: Eclipse maintains the access control to the github repositories under https://github.com/adoptium - each project has three types of user - Project lead, Committer and contributer. Details such as number of committer reviewers required are not set by Eclipse but can be speified by the project and implemented via a gitlab request to Eclipse.
+
