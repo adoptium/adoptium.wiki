@@ -1,0 +1,390 @@
+### Scorecards for Past Releases
+
+Scorecards calculated in an automated way using Github and Adoptium API calls (as opposed to the manual tracking which used the manual launch of the pipeline as the starting time rather than when the tag was available in our github mirror and manual tracking also discounted weekends).
+
+Primary platforms target = 2 days, Secondary platforms target = 7 days
+
+---
+
+<details>
+<summary>October 2022</summary>
+
+---
+
+| Release activity | % within target |
+| --- | --- | 
+| jdk8u352-b08 | 9% |
+| jdk-11.0.17+8 | 27%|
+| jdk-17.0.5+8 | 20%|
+| jdk-19.0.1+10 | 0%|
+
+---
+
+Release tag: jdk8u352-b08_adopt on Thu Oct 20 04:39:59 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+|        x64   |      linux |  10-25-2022    |            2/5     |     No    |     jdk8u352-b08_adopt| 
+|    ppc64le    |     linux |  10-27-2022       |         7/7      |   Yes     |    jdk8u352-b08_adopt| 
+|    aarch64     |    linux |  10-28-2022   |             7/8     |     No    |     jdk8u352-b08_adopt| 
+|        x64|  alpine-linux |  11-02-2022        |       7/13       |   No     |    jdk8u352-b08_adopt| 
+  |      x64      |     mac |  11-03-2022  |             2/14   |       No  |       jdk8u352-b08_adopt| 
+   |     arm    |     linux  | 11-03-2022         |      7/14    |      No|  jdk8u352-b08-aarch32-20221020_adopt| 
+ |       x64 |      solaris|   11-04-2022      |         7/15  |        No       |  jdk8u352-b08_adopt| 
+ |       x64   |    windows | 11-04-2022    |           2/15      |    No |        jdk8u352-b08_adopt| 
+  |      x32   |    windows  | 11-04-2022   |            7/15       |   No    |     jdk8u352-b08_adopt| 
+|      ppc64      |     aix |  11-10-2022   |            7/21  |        No   |      jdk8u352-b08_adopt| 
+|    sparcv9  |     solaris |  11-15-2022    |           7/26  |        No    |     jdk8u352-b08_adopt| 
+
+On-Time 1(9%)  Late: 10(90%)
+
+---
+
+Release tag: jdk-11.0.17+8_adopt on Tue Oct 18 17:07:11 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+|        x64  |     windows |  10-25-2022       |         2/6    |      No    |    jdk-11.0.17+8_adopt | 
+|        x64    |     linux |  10-25-2022    |            2/6   |       No |       jdk-11.0.17+8_adopt| 
+  |      x64 | alpine-linux |  10-25-2022   |             7/6   |      Yes      |  jdk-11.0.17+8_adopt| 
+|    aarch64    |     linux |  10-25-2022   |             7/6     |    Yes  |      jdk-11.0.17+8_adopt | 
+|    ppc64le    |     linux  | 10-26-2022     |           7/7     |    Yes       | jdk-11.0.17+8_adopt| 
+ |   aarch64   |        mac  | 10-27-2022        |        7/8     |     No   |     jdk-11.0.17+8_adopt| 
+  |      x64    |       mac|   10-28-2022  |              2/9  |        No   |     jdk-11.0.17+8_adopt| 
+|        x32  |     windows  | 11-01-2022      |         7/13   |       No    |    jdk-11.0.17+8_adopt| 
+ |       arm  |       linux |  11-02-2022  |             7/14    |      No   |     jdk-11.0.17+8_adopt| 
+  |    s390x     |    linux  | 11-04-2022      |         7/16  |        No |       jdk-11.0.17+8_adopt| 
+  |    ppc64   |        aix |  11-09-2022 |              7/21       |   No     |   jdk-11.0.17+8_adopt| 
+
+On-Time 3(27%)  Late: 8(72%)
+
+---
+
+Release tag: jdk-17.0.5+8_adopt on Tue Oct 18 16:42:12 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+|        x64 | alpine-linux |  10-25-2022  |              7/6      |   Yes    |     jdk-17.0.5+8_adopt| 
+|    aarch64   |      linux |  10-26-2022    |            7/7      |   Yes     |    jdk-17.0.5+8_adopt| 
+ |       x64   |      linux |  10-26-2022 |               2/7    |      No     |    jdk-17.0.5+8_adopt| 
+|        x64      |windows  | 10-26-2022     |           2/7     |     No    |     jdk-17.0.5+8_adopt| 
+|    ppc64le   |      linux  | 10-28-2022  |              7/9  |        No     |    jdk-17.0.5+8_adopt| 
+|        x64   |        mac |  10-28-2022  |              2/9      |    No  |       jdk-17.0.5+8_adopt| 
+ |   aarch64       |    mac |  10-28-2022 |               7/9     |     No     |    jdk-17.0.5+8_adopt| 
+ |       x32  |     windows |  11-01-2022     |          7/13      |    No  |       jdk-17.0.5+8_adopt| 
+ |       arm     |    linux |  11-02-2022      |         7/14      |    No   |      jdk-17.0.5+8_adopt| 
+   |   s390x    |     linux  | 11-06-2022       |        7/18     |     No |        jdk-17.0.5+8_adopt| 
+
+On-Time 2(20%)  Late: 8(80%)
+
+---
+
+Release tag: jdk-19.0.1+10_adopt on Wed Oct 19 05:52:19 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+ |        x64   |       linux  |  10-26-2022     |            2/6     |      No    |     jdk-19.0.1+10_adopt|  
+|         x64 |  alpine-linux  |  10-27-2022    |             7/8      |     No    |     jdk-19.0.1+10_adopt|  
+|     aarch64    |        mac|    10-28-2022    |             7/9       |    No   |      jdk-19.0.1+10_adopt|  
+|     aarch64      |    linux  |  10-28-2022      |           7/9    |       No     |    jdk-19.0.1+10_adopt|  
+  |       x64      |      mac|    10-31-2022   |             2/12   |        No |        jdk-19.0.1+10_adopt|  
+  |       x64   |     windows  |  10-31-2022     |           2/12     |      No  |       jdk-19.0.1+10_adopt|  
+  |       x32     |   windows |   11-02-2022   |             7/13    |       No   |      jdk-19.0.1+10_adopt|  
+ |    ppc64le  |        linux  |  11-03-2022   |             7/15   |        No   |      jdk-19.0.1+10_adopt|  
+  |       arm   |       linux  |  11-03-2022     |           7/15      |     No  |       jdk-19.0.1+10_adopt|  
+ |      s390x      |    linux  |  11-04-2022     |           7/16  |         No     |    jdk-19.0.1+10_adopt|  
+
+On-Time 0(0%)  Late: 10(100%)
+
+
+</details>
+
+
+
+<details>
+<summary>July 2022</summary>
+
+---
+
+Manual versus auto tracking discrepancy lies with how the start time was measured, manual launch of pipeline versus when tag was actually available and also manual tracking takes weekends out of the calculation.
+
+| Release activity | % within target (manual tracking) | % within target (automated tracking) | 
+| --- | --- | --- |
+| jdk8u345 respin | 63.6% | 36% |
+|jdk11.0.16.1+1 respin | 90.9%| 54% |
+|jdk17.0.4.1+1 respin | 72.7%| 70%|
+|jdk-18.0.2.1+1 respin | 100%|70% |
+
+---
+
+| Tag | Available in repo | Pipeline launch Date | Delta |
+| --- | --- | --- | --- |
+| jdk8u345 |  Aug 1|  Aug 2 | 1 day delay| 
+| jdk-11.0.16.1+1 | Aug 15|  Aug 18 | 3 day delay| 
+| jdk-17.0.4.1+1 | Aug 17| Aug 18 | 1 day delay| 
+| jdk-18.0.2.1+1 |  Aug 22| Aug 25|  3 day delay| 
+
+If we automate the launching of the build pipelines, we will gain these delays back, which would mean we meet a lot more of our targets.
+
+---
+
+Release tag: jdk8u345-b01_adopt on Mon Aug  1 12:14:14 EDT 2022
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- |
+  |      x64  |       linux  | 08-04-2022       |         2/3      |    No  |       jdk8u345-b01_adopt| 
+|    aarch64  |       linux |  08-04-2022    |            7/3      |   Yes     |    jdk8u345-b01_adopt| 
+|        x64 | alpine-linux |  08-04-2022     |           7/3     |    Yes     |    jdk8u345-b01_adopt| 
+ |   ppc64le     |    linux  | 08-08-2022    |            7/6    |     Yes   |      jdk8u345-b01_adopt| 
+|        x64     |      mac |  08-08-2022    |            2/6    |      No    |     jdk8u345-b01_adopt| 
+|        x64    |   solaris  | 08-09-2022   |             7/8       |   No      |   jdk8u345-b01_adopt| 
+|        arm     |    linux  | 08-10-2022 |               7/8       |   No|  jdk8u345-ga-aarch32-20220802_adopt| 
+|        x64    |   windows |  08-04-2022   |             2/3    |      No      |   jdk8u345-b01_adopt| 
+  |      x32      | windows  | 08-04-2022    |            7/3   |      Yes       |  jdk8u345-b01_adopt| 
+ |     ppc64    |       aix |  08-19-2022   |            7/18    |      No   |      jdk8u345-b01_adopt| 
+ |   sparcv9   |    solaris |  08-19-2022    |           7/18    |      No     |    jdk8u345-b01_adopt| 
+
+On-Time 4(36%)  Late: 7(63%)
+
+---
+
+Release tag: jdk-11.0.16.1+1_adopt on Mon Aug 15 10:02:21 EDT 2022
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- |
+ |       x64   |    windows|   08-19-2022    |            2/4      |    No   |   jdk-11.0.16.1+1_adopt| 
+ |       x32  |     windows |  08-19-2022     |           7/4      |   Yes  |    jdk-11.0.16.1+1_adopt| 
+|        arm     |    linux  | 08-19-2022   |             7/4    |     Yes  |    jdk-11.0.16.1+1_adopt| 
+|        x64 | alpine-linux |  08-19-2022  |              7/4      |   Yes   |   jdk-11.0.16.1+1_adopt| 
+|    aarch64     |    linux |  08-19-2022  |              7/4   |      Yes     | jdk-11.0.16.1+1_adopt| 
+  |      x64     |    linux |  08-19-2022   |             2/4      |    No  |    jdk-11.0.16.1+1_adopt| 
+|    aarch64     |      mac  | 08-19-2022         |       7/4    |     Yes   |   jdk-11.0.16.1+1_adopt| 
+|      s390x    |     linux|   08-22-2022  |              7/7     |    Yes   |   jdk-11.0.16.1+1_adopt| 
+|    ppc64le    |     linux  | 08-23-2022    |            7/8    |      No  |    jdk-11.0.16.1+1_adopt| 
+ |       x64      |     mac  | 08-23-2022      |          2/8   |       No    |  jdk-11.0.16.1+1_adopt| 
+ |     ppc64    |       aix  | 08-23-2022    |            7/8    |      No   |   jdk-11.0.16.1+1_adopt| 
+
+On-Time 6(54%)  Late: 5(45%)
+
+---
+
+Release tag: jdk-17.0.4.1+1_adopt on Wed Aug 17 07:17:42 EDT 2022
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- |
+  |    s390x    |     linux  | 08-23-2022  |              7/6       |  Yes   |    jdk-17.0.4.1+1_adopt| 
+|    aarch64  |       linux  | 08-23-2022      |          7/6   |      Yes    |   jdk-17.0.4.1+1_adopt| 
+ |       x64      |   linux  | 08-23-2022     |           2/6    |      No   |    jdk-17.0.4.1+1_adopt| 
+ |   ppc64le    |     linux |  08-23-2022 |               7/6    |     Yes   |    jdk-17.0.4.1+1_adopt| 
+  |      arm    |     linux  | 08-23-2022   |             7/6      |   Yes   |    jdk-17.0.4.1+1_adopt| 
+  |      x64 | alpine-linux |  08-23-2022       |         7/6  |       Yes   |    jdk-17.0.4.1+1_adopt| 
+ |   aarch64      |     mac |  08-23-2022    |            7/6      |   Yes    |   jdk-17.0.4.1+1_adopt | 
+|    x64  |     windows |   08-23-2022 |               2/6 |         No    |   jdk-17.0.4.1+1_adopt| 
+|        x32    |   windows |  08-23-2022    |            7/6        | Yes     |  jdk-17.0.4.1+1_adopt| 
+|        x64    |       mac  | 08-23-2022        |        2/6        |  No    |   jdk-17.0.4.1+1_adopt| 
+
+On-Time 7(70%)  Late: 3(30%)
+
+---
+
+Release tag: jdk-18.0.2.1+1_adopt on Mon Aug 22 15:11:14 EDT 2022
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- |
+|        x64  |     windows |  08-26-2022   |             2/3    |      No   |    jdk-18.0.2.1+1_adopt| 
+ |       x32    |   windows|   08-26-2022    |            7/3     |    Yes  |     jdk-18.0.2.1+1_adopt| 
+|    aarch64    |       mac |  08-26-2022       |         7/3      |   Yes   |    jdk-18.0.2.1+1_adopt| 
+|        x64      |     mac|   08-26-2022    |            2/3     |     No   |    jdk-18.0.2.1+1_adopt| 
+|    aarch64   |      linux  | 08-26-2022|                7/3    |     Yes   |    jdk-18.0.2.1+1_adopt| 
+|      s390x    |     linux  | 08-26-2022  |              7/3   |      Yes   |    jdk-18.0.2.1+1_adopt| 
+ |       x64    |     linux|   08-26-2022    |            2/4        |  No      | jdk-18.0.2.1+1_adopt| 
+ |       arm    |     linux |  08-26-2022      |          7/4    |     Yes    |   jdk-18.0.2.1+1_adopt| 
+|    ppc64le     |    linux |  08-27-2022   |             7/4       |  Yes    |   jdk-18.0.2.1+1_adopt| 
+|        x64 | alpine-linux |  08-27-2022       |         7/4      |   Yes   |    jdk-18.0.2.1+1_adopt| 
+
+On-Time 7(70%)  Late: 3(30%)
+
+</details>
+
+
+<details>
+<summary>April 2022</summary>
+
+---
+
+| Release activity | % within target (auto tracking) |
+| --- | --- | 
+| jdk8u332-b09 | 0% |
+| jdk-11.0.15+10 | 54%|
+| jdk-17.0.3+7 | 70%|
+| jdk-18.0.1+10 | 10%|
+
+---
+
+Release tag: jdk8u332-b09_adopt on Wed Apr 20 10:14:25 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+|         x64  |        linux  |  04-27-2022      |           2/7    |       No  |        jdk8u332-b09_adopt|  
+|     aarch64  |        linux  |  04-28-2022  |               7/8      |     No       |   jdk8u332-b09_adopt|  
+|         x64      |      mac |   05-02-2022   |             2/12     |      No     |     jdk8u332-b09_adopt|  
+|      x64      |  solaris  |  05-03-2022  |              7/13    |       No       |   jdk8u332-b09_adopt|  
+|         x64 |  alpine-linux |   05-04-2022         |       7/13    |       No      |    jdk8u332-b09_adopt|  
+|     ppc64le   |       linux |   05-04-2022     |           7/14      |     No     |     jdk8u332-b09_adopt|  
+|         arm   |       linux|    05-04-2022 |               7/14       |    No |  jdk8u332-b09-aarch32-20220420_adopt|  
+|       x64   |     windows |   05-05-2022    |            2/14   |        No   |       jdk8u332-b09_adopt|  
+|         x32 |       windows |   05-05-2022  |              7/14   |        No    |      jdk8u332-b09_adopt|  
+|       ppc64    |        aix  |  05-13-2022      |          7/22      |     No   |       jdk8u332-b09_adopt|  
+ |    sparcv9    |    solaris  |  05-17-2022       |         7/26      |     No      |    jdk8u332-b09_adopt|  
+
+On-Time 0(0%)  Late: 11(100%)
+
+---
+
+Release tag: jdk-11.0.15+10_adopt on Tue Apr 19 15:58:30 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+|         x64     |     linux |   04-22-2022       |          2/2      |    Yes    |    jdk-11.0.15+10_adopt|  
+|         x64     |   windows  |  04-25-2022   |              2/5    |       No   |     jdk-11.0.15+10_adopt|  
+|         x64   |         mac |   04-26-2022  |               2/6     |      No     |   jdk-11.0.15+10_adopt|  
+|     aarch64   |       linux  |  04-26-2022    |             7/6   |       Yes   |     jdk-11.0.15+10_adopt|  
+|       s390x      |    linux  04-26-2022     |            7/6       |   Yes  |      jdk-11.0.15+10_adopt|  
+|         x64 |  alpine-linux  |  04-26-2022 |                7/6    |      Yes   |     jdk-11.0.15+10_adopt|  
+ |    ppc64le     |     linux |   04-26-2022     |            7/6     |     Yes     |   jdk-11.0.15+10_adopt|  
+  |       arm      |    linux  |  04-27-2022       |          7/7    |      Yes   |     jdk-11.0.15+10_adopt|  
+  |       x32      |  windows |   05-06-2022     |           7/16      |     No     |   jdk-11.0.15+10_adopt|  
+  |     ppc64      |      aix  |  05-13-2022 |               7/23     |      No      |  jdk-11.0.15+10_adopt|  
+ |    aarch64      |      mac|    05-13-2022        |        7/23     |      No  |      jdk-11.0.15+10_adopt|  
+
+On-Time 6(54%)  Late: 5(45%)
+
+---
+
+Release tag: jdk-17.0.3+7_adopt on Tue Apr 19 16:42:28 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+   |      x64     |     linux |   04-21-2022    |             2/1       |   Yes       |   jdk-17.0.3+7_adopt | 
+|     x64   |         mac   | 04-22-2022       |          2/2    |      Yes       |   jdk-17.0.3+7_adopt | 
+|    x64    |    windows  |  04-25-2022     |            2/5   |        No   |       jdk-17.0.3+7_adopt | 
+ |    aarch64     |     linux   | 04-25-2022  |               7/5     |     Yes   |       jdk-17.0.3+7_adopt | 
+ |    ppc64le    |      linux   | 04-25-2022        |         7/5       |   Yes      |    jdk-17.0.3+7_adopt | 
+|       arm   |       linux   | 04-25-2022       |          7/5    |      Yes    |      jdk-17.0.3+7_adopt | 
+|     s390x        |  linux  |  04-25-2022       |          7/5      |    Yes     |     jdk-17.0.3+7_adopt | 
+|       x64  | alpine-linux   | 04-27-2022     |            7/7      |    Yes    |      jdk-17.0.3+7_adopt | 
+|     x32       | windows   | 05-04-2022     |           7/14     |      No     |     jdk-17.0.3+7_adopt | 
+ |    aarch64       |     mac   | 05-10-2022   |             7/20    |       No    |      jdk-17.0.3+7_adopt | 
+
+On-Time 7(70%)  Late: 3(30%)
+
+---
+
+Release tag: jdk-18.0.1+10_adopt on Wed Apr 20 04:18:03 EDT 2022
+
+|  Platform    |       OS  |  Released | Target/Actual(days)   | On-time            |          RTAG |
+|  --- |  --- |  --- |  --- |  --- |  --- | 
+|  x64     |     linux  |  04-22-2022          |       2/2     |     Yes    |     jdk-18.0.1+10_adopt|  
+|   x64  |      windows |   04-27-2022    |             2/7      |     No    |     jdk-18.0.1+10_adopt|  
+|   x64       |     mac  |  04-28-2022     |            2/8      |     No     |    jdk-18.0.1+10_adopt|  
+|  aarch64    |      linux  |  05-02-2022      |          7/12     |      No   |      jdk-18.0.1+10_adopt|  
+|  ppc64le      |    linux  |  05-02-2022    |            7/12      |     No     |    jdk-18.0.1+10_adopt|  
+|  x64 |  alpine-linux |   05-03-2022  |              7/13     |      No      |   jdk-18.0.1+10_adopt|  
+|  s390x     |     linux  |  05-03-2022    |            7/13      |     No   |      jdk-18.0.1+10_adopt|  
+|  arm     |     linux |   05-04-2022    |            7/14     |      No   |      jdk-18.0.1+10_adopt|  
+|  x32   |     windows  |  05-04-2022     |           7/14       |    No     |    jdk-18.0.1+10_adopt|  
+|  aarch64   |         mac |   05-13-2022      |          7/23      |     No   |      jdk-18.0.1+10_adopt|  
+
+On-Time 1(10%)  Late: 9(90%)
+
+</details>
+
+
+<details>
+<summary>January 2022</summary>
+
+---
+
+| Release activity | % within target |
+| --- | --- | 
+| jdk8u322-b06 | 0% |
+| jdk-11.0.14.1+1 respin |  90%|
+|  jdk-11.0.14+9|  40%|
+|  jdk-17.0.2+8|10%|
+
+---
+
+Release tag: jdk8u322-b06_adopt on Wed Jan 19 00:14:34 EST 2022
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- |
+ |       x64   |        mac |  01-25-2022    |            2/6    |      No   |      jdk8u322-b06_adopt| 
+|        x64    |   windows |  01-25-2022    |            2/6     |     No   |      jdk8u322-b06_adopt| 
+ |       x64     |    linux |  01-25-2022   |             2/6     |     No  |       jdk8u322-b06_adopt| 
+|    aarch64       |  linux  | 01-27-2022       |         7/8    |      No   |      jdk8u322-b06_adopt| 
+|      ppc64 |          aix  | 01-27-2022      |          7/8   |       No       |  jdk8u322-b06_adopt| 
+|    ppc64le     |    linux  | 01-27-2022  |              7/8      |    No      |   jdk8u322-b06_adopt| 
+|    sparcv9    |   solaris  | 02-03-2022    |           7/15     |     No      |   jdk8u322-b06_adopt| 
+|        x64  |     solaris  | 02-03-2022|               7/15    |      No |        jdk8u322-b06_adopt| 
+|        x32   |    windows |  02-07-2022   |            7/19  |        No    |     jdk8u322-b06_adopt| 
+|        arm     |    linux  | 02-10-2022     |          7/22     |     No | jdk8u322-b06-aarch32-20220124_adopt| 
+| x64 | alpine-linux  | 03-08-2022      |         7/48       |   No    |     jdk8u322-b06_adopt| 
+
+On-Time 0(0%)  Late: 11(100%)
+
+---
+
+Release tag: jdk-11.0.14.1+1_adopt on Mon Feb  7 12:07:41 EST 2022 (Respin?)
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- |
+|        x64     |      mac|   02-10-2022          |      2/2      |   Yes  |    jdk-11.0.14.1+1_adopt| 
+|        x64     |  windows  | 02-10-2022   |             2/2    |     Yes  |    jdk-11.0.14.1+1_adopt| 
+|        x32    |   windows |  02-10-2022   |             7/2     |    Yes   |   jdk-11.0.14.1+1_adopt| 
+|    aarch64    |     linux |  02-10-2022    |            7/2   |      Yes  |    jdk-11.0.14.1+1_adopt| 
+|        arm   |      linux  | 02-10-2022   |             7/2  |       Yes  |    jdk-11.0.14.1+1_adopt| 
+|      ppc64      |     aix  | 02-10-2022    |            7/2      |   Yes|      jdk-11.0.14.1+1_adopt| 
+|    ppc64le     |    linux  | 02-10-2022   |             7/2   |      Yes  |    jdk-11.0.14.1+1_adopt| 
+|      s390x  |       linux  | 02-10-2022   |             7/2  |       Yes |     jdk-11.0.14.1+1_adopt| 
+|        x64    |     linux  | 02-10-2022       |         2/2       |  Yes   |   jdk-11.0.14.1+1_adopt| 
+|        x64 | alpine-linux |  03-07-2022     |          7/27     |     No  |    jdk-11.0.14.1+1_adopt| 
+
+On-Time 9(90%)  Late: 1(10%)
+
+Release tag: jdk-11.0.14+9_adopt on Tue Jan 18 16:51:52 EST 2022 
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- | 
+|   aarch64    |     linux  | 01-21-2022       |         7/3   |      Yes  |      jdk-11.0.14+9_adopt| 
+|      ppc64  |         aix  | 01-21-2022        |        7/3   |      Yes      |  jdk-11.0.14+9_adopt| 
+|        x64    |     linux  | 01-21-2022   |             2/3      |    No    |    jdk-11.0.14+9_adopt| 
+|        x64     |      mac |  01-21-2022      |          2/3      |    No  |      jdk-11.0.14+9_adopt| 
+|        x64   |    windows  | 01-21-2022      |          2/3     |     No    |    jdk-11.0.14+9_adopt| 
+|    ppc64le     |    linux |  01-26-2022     |           7/7  |       Yes   |     jdk-11.0.14+9_adopt| 
+|        x64 | alpine-linux  | 01-26-2022  |              7/7      |   Yes    |   jdk-11.0.14+9_adopt| 
+|      s390x    |     linux  | 01-27-2022    |            7/8       |   No     |   jdk-11.0.14+9_adopt| 
+|        arm     |    linux  | 01-28-2022   |             7/9       |   No     |   jdk-11.0.14+9_adopt| 
+|        x32    |   windows |  01-28-2022   |             7/9      |    No   |     jdk-11.0.14+9_adopt| 
+
+On-Time 4(40%)  Late: 6(60%)
+
+---
+
+Release tag: jdk-17.0.2+8_adopt on Thu Jan 20 05:35:44 EST 2022
+
+|  Platform        |   OS   | Released |Target/Actual(days)   | On-time              |        RTAG |
+| --- | --- | --- | --- | --- | --- | 
+|    aarch64 |          mac |  01-27-2022     |           7/7    |     Yes    |     jdk-17.0.2+8_adopt| 
+|        x64      |     mac  | 01-27-2022  |              2/7     |     No    |     jdk-17.0.2+8_adopt| 
+|        x64    |   windows  | 01-27-2022  |              2/7    |      No      |   jdk-17.0.2+8_adopt| 
+|    aarch64    |     linux |  01-28-2022      |          7/8     |     No     |    jdk-17.0.2+8_adopt| 
+|        x64 | alpine-linux  | 01-28-2022       |         7/8    |      No     |    jdk-17.0.2+8_adopt| 
+|        x64   |      linux |  01-28-2022           |     2/8 |         No     |    jdk-17.0.2+8_adopt| 
+|    ppc64le     |    linux  | 01-31-2022       |        7/11      |    No   |      jdk-17.0.2+8_adopt| 
+|        arm     |    linux  | 02-01-2022         |      7/12   |       No |        jdk-17.0.2+8_adopt| 
+|      s390x    |     linux  | 02-01-2022       |        7/12   |       No     |    jdk-17.0.2+8_adopt| 
+|        x32      | windows  | 02-26-2022      |         7/37       |   No    |     jdk-17.0.2+8_adopt| 
+
+On-Time 1(10%)  Late: 9(90%)
+
+</details>
