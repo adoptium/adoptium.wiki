@@ -10,8 +10,8 @@ Mentor feedback dates:
 - Feb. 27, 2023 4pm UTC - Feedback #4 is due
 
 Intern Payment schedule:
-- Jan. 20, 2023 - Interns with a standard start date and successful feedback #1 from their mentor will receive the $3000 initial stipend
-- March 3, 2023 - Interns without extensions and successful feedback #3 from their mentor will receive the $4000 final stipend
+- Jan. 20, 2023 - Interns with a standard start date and successful feedback #1 initial stipend
+- March 3, 2023 - Interns without extensions and successful feedback #3 final stipend
 
 ### Dec 2021 - March 2022 Projects
 - [RASPberry](https://github.com/adoptium/temurin-build/wiki/Outreachy:-Secure-Software-Supply-Chain-Enhancements:-Project-RASPberry)
