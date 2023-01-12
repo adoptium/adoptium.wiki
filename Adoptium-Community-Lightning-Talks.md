@@ -2,7 +2,7 @@
 
 Here is the list of past lightning talks.  If you have an idea for new topics, please add a comment to [Issue 175](https://github.com/adoptium/adoptium/issues/175).
 
-| Date | Title | Recording | Slides |
+| Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
 | Jan 11, 2023 | Adoptium Program Plan for 2023 |  | [recording](https://www.youtube.com/watch?v=k_r7Hkn7yxU) |
 |  | | |
