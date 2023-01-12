@@ -1,6 +1,6 @@
 ## Past Lightning Talks
 
-Here is the list of past lightning talks.  If you have an idea for new topics, please add a comment to [Issue 175](https://github.com/adoptium/adoptium/issues/175).
+Here is the list of past Adoptium Community lightning talks.  If you have an idea for new topics, please add a comment to [Issue 175](https://github.com/adoptium/adoptium/issues/175).
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
