@@ -4,7 +4,7 @@ Here is the list of past lightning talks.  If you have an idea for new topics, p
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
-| Jan 11, 2023 | Adoptium Program Plan for 2023 |  | [recording](https://www.youtube.com/watch?v=k_r7Hkn7yxU) |
+| Jan 11, 2023 | Adoptium Program Plan for 2023 | [Adoptium Program Plan 2023.pdf](https://github.com/adoptium/adoptium/files/10405108/Adoptium.Program.Plan.2023.pdf) | [recording](https://www.youtube.com/watch?v=k_r7Hkn7yxU) |
 |  | | |
 | Dec 14, 2022 | Lightning Look at 2022: Eclipse Adoptium Year in Review | [LightningYearInReview_2022.pdf](https://github.com/adoptium/adoptium/files/10230619/LightningYearInReview_2022.pdf) | [recording](https://youtu.be/4ycBkbvBUCU) |
 | Nov 9, 2022 |  Implementing Adoptium Release Notes | |  [recording](https://youtu.be/7r0oOXoAlSo) |
