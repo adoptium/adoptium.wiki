@@ -7,6 +7,88 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 ---
 
 <details>
+<summary>January 2023</summary>
+
+---
+
+| Release activity | Score (% within target) |
+| --- | --- | 
+| JDK8u362-b09  | On-Time 7(87%)  Late: 1(12%)  |
+| JDK11.0.18  |  On-Time 10(100%)  Late: 0(0%) |
+| JDK17.0.6  |  On-Time 10(90%)  Late: 1(9%) |
+| JDK19.0.2  |  On-Time 7(77%)  Late: 2(22%) |
+
+---
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-20-2023 |               2/2 |        Yes |        jdk8u362-b09_adopt|
+|        x64|          mac |  01-20-2023 |               2/2 |        Yes |        jdk8u362-b09_adopt|
+|        x64|      windows |  01-23-2023 |               2/5 |         No |        jdk8u362-b09_adopt|
+|        x32|      windows |  01-23-2023 |               7/5 |        Yes |        jdk8u362-b09_adopt|
+|    aarch64|        linux |  01-24-2023 |               7/6 |        Yes |        jdk8u362-b09_adopt|
+|    ppc64le|        linux |  01-24-2023 |               7/6 |        Yes |        jdk8u362-b09_adopt|
+|        x64| alpine-linux |  01-25-2023 |               7/7 |        Yes |        jdk8u362-b09_adopt|
+|        arm|        linux |  01-25-2023 |               7/7 |        Yes | jdk8u362-b09-aarch32-20230119_adopt|
+
+On-Time 7(87%)  Late: 1(12%)
+
+---
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  01-19-2023 |               2/1 |        Yes |      jdk-11.0.18+10_adopt|
+|        x64|        linux |  01-20-2023 |               2/1 |        Yes |      jdk-11.0.18+10_adopt|
+|        arm|        linux |  01-20-2023 |               7/1 |        Yes |      jdk-11.0.18+10_adopt|
+|        x64|      windows |  01-20-2023 |               2/2 |        Yes |      jdk-11.0.18+10_adopt|
+|        x32|      windows |  01-21-2023 |               7/2 |        Yes |      jdk-11.0.18+10_adopt|
+|        x64| alpine-linux |  01-23-2023 |               7/5 |        Yes |      jdk-11.0.18+10_adopt|
+|    aarch64|        linux |  01-23-2023 |               7/5 |        Yes |      jdk-11.0.18+10_adopt|
+|      s390x|        linux |  01-24-2023 |               7/5 |        Yes |      jdk-11.0.18+10_adopt|
+|    ppc64le|        linux |  01-24-2023 |               7/6 |        Yes |      jdk-11.0.18+10_adopt|
+|    aarch64|          mac |  01-25-2023 |               7/7 |        Yes |      jdk-11.0.18+10_adopt|
+
+On-Time 10(100%)  Late: 0(0%)
+
+---
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-19-2023 |               2/1 |        Yes |       jdk-17.0.6+10_adopt|
+|        arm|        linux |  01-20-2023 |               7/2 |        Yes |       jdk-17.0.6+10_adopt|
+|        x64|      windows |  01-20-2023 |               2/2 |        Yes |       jdk-17.0.6+10_adopt|
+|    aarch64|        linux |  01-20-2023 |               7/2 |        Yes |       jdk-17.0.6+10_adopt|
+|        x64|          mac |  01-21-2023 |               2/3 |         No |       jdk-17.0.6+10_adopt|
+|    ppc64le|        linux |  01-23-2023 |               7/5 |        Yes |       jdk-17.0.6+10_adopt|
+|      ppc64|          aix |  01-23-2023 |               7/5 |        Yes |       jdk-17.0.6+10_adopt|
+|        x64| alpine-linux |  01-23-2023 |               7/5 |        Yes |       jdk-17.0.6+10_adopt|
+|    aarch64|          mac |  01-23-2023 |               7/5 |        Yes |       jdk-17.0.6+10_adopt|
+|      s390x|        linux |  01-24-2023 |               7/5 |        Yes |       jdk-17.0.6+10_adopt|
+|        x32|      windows |  01-24-2023 |               7/6 |        Yes |       jdk-17.0.6+10_adopt|
+
+On-Time 10(90%)  Late: 1(9%)
+
+---
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|      windows |  01-20-2023 |               2/2 |        Yes |        jdk-19.0.2+7_adopt|
+|        x64|        linux |  01-21-2023 |               2/3 |         No |        jdk-19.0.2+7_adopt|
+|        x64|          mac |  01-23-2023 |               2/5 |         No |        jdk-19.0.2+7_adopt|
+|        arm|        linux |  01-24-2023 |               7/6 |        Yes |        jdk-19.0.2+7_adopt|
+|      s390x|        linux |  01-24-2023 |               7/6 |        Yes |        jdk-19.0.2+7_adopt|
+|    ppc64le|        linux |  01-24-2023 |               7/6 |        Yes |        jdk-19.0.2+7_adopt|
+|        x32|      windows |  01-25-2023 |               7/7 |        Yes |        jdk-19.0.2+7_adopt|
+|    aarch64|        linux |  01-25-2023 |               7/7 |        Yes |        jdk-19.0.2+7_adopt|
+|        x64| alpine-linux |  01-25-2023 |               7/7 |        Yes |        jdk-19.0.2+7_adopt|
+
+On-Time 7(77%)  Late: 2(22%)
+
+
+</details>
+
+
+<details>
 <summary>October 2022</summary>
 
 ---
