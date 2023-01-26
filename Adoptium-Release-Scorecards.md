@@ -13,10 +13,10 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) |
 | --- | --- | 
-| JDK8u362-b09  | On-Time 7(87%)  Late: 1(12%)  |
+| JDK8u362-b09  | On-Time 7(77%)  Late: 1(22%)  |
 | JDK11.0.18  |  On-Time 10(100%)  Late: 0(0%) |
 | JDK17.0.6  |  On-Time 10(90%)  Late: 1(9%) |
-| JDK19.0.2  |  On-Time 7(77%)  Late: 2(22%) |
+| JDK19.0.2  |  On-Time 7(70%)  Late: 2(30%) |
 
 ---
 
