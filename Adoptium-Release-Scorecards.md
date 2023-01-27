@@ -491,7 +491,7 @@ On-Time 1(10%)  Late: 9(90%)
 ---
 
 <details>
-<summary>Days Over Days Under comparison</summary>
+<summary>'Golf Score' Days Over minus Days Under</summary>
 
 ---
 
@@ -505,6 +505,6 @@ _Total days over target_ is the sum of days past the target it took to complete 
 | Apr 2022 |229 |13 |216 |
 | Jan 2022 |181 | 30| 151|
 
-_Days Over minus Days Under_ measure, the smaller the better.  Large positive numbers indicate that the release did not go smoothly.  Negative numbers indicate a smoother release period.
+_Days Over minus Days Under_ measure, is a generalized measure of how a release went, consider it like a golf score, the smaller the better.  Large positive numbers indicate that the release did not go smoothly.  Negative numbers indicate a smoother release period.  If the overall number becomes sufficiently small (an impressively negative number) consistently for several release periods, it may indicate that it is time to adjust the targets to be harder to achieve (instead of 2 days, move to 1 day, instead of 7 move to 5, and so forth).
 
 </details>
