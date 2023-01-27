@@ -11,14 +11,15 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
-| Release activity | Score (% within target) | Total Days over Target | 
-| --- | --- | --- |
-| JDK8u362-b09  | On-Time 7(63%)  Late: 3(27%)  | 4 + 4? |
-| JDK11.0.18  |  On-Time 10(100%)  Late: 0(0%) | 0 |
-| JDK17.0.6  |  On-Time 10(90%)  Late: 1(9%) | 1 |
-| JDK19.0.2  |  On-Time 7(70%)  Late: 2(30%) | 5 |
+| Release activity | Score (% within target) | Days Over Target | Days Under Target |
+| --- | --- | --- | --- |
+| JDK8u362-b09  | On-Time 7(63%)  Late: 3(27%)  | 4 + 4? | 4|
+| JDK11.0.18  |  On-Time 10(100%)  Late: 0(0%) | 0 | 20|
+| JDK17.0.6  |  On-Time 10(90%)  Late: 1(9%) | 1 |22 |
+| JDK19.0.2  |  On-Time 7(70%)  Late: 2(30%) | 5 | 3|
 
 Total Days over Target = 10 + 4?
+Total Days under Target = 49
 
 ---
 
@@ -97,14 +98,15 @@ On-Time 7(70%)  Late: 3(30%)
 
 ---
 
-| Release activity | % within target | Total Days over Target |
-| --- | --- | --- | 
-| jdk8u352-b08 | 9% | 103|
-| jdk-11.0.17+8 | 27%| 52 |
-| jdk-17.0.5+8 | 20%| 45 |
-| jdk-19.0.1+10 | 0%| 60 |
+| Release activity | % within target | Days over Target | Days under Target |
+| --- | --- | --- | --- |
+| jdk8u352-b08 | 9% | 103| 0|
+| jdk-11.0.17+8 | 27%| 52 | 2 |
+| jdk-17.0.5+8 | 20%| 45 | 1 |
+| jdk-19.0.1+10 | 0%| 60 |0 |
 
 Total Days over Target = 260
+Total Days under Target = 3
 
 ---
 
@@ -196,14 +198,15 @@ On-Time 0(0%)  Late: 10(100%)
 
 Manual versus auto tracking discrepancy lies with how the start time was measured, manual launch of pipeline versus when tag was actually available and also manual tracking takes weekends out of the calculation.
 
-| Release activity | % within target (manual tracking) | % within target (automated tracking) | Days over target | 
-| --- | --- | --- | --- |
-| jdk8u345 respin | 63.6% | 36% |30 |
-|jdk11.0.16.1+1 respin | 90.9%| 54% | 12|
-|jdk17.0.4.1+1 respin | 72.7%| 70%| 12|
-|jdk-18.0.2.1+1 respin | 100%|70% |4 |
+| Release activity | % within target (manual tracking) | % within target (automated tracking) | Days over target | Days under Target |
+| --- | --- | --- | --- | --- |
+| jdk8u345 respin | 63.6% | 36% |30 |13 |
+|jdk11.0.16.1+1 respin | 90.9%| 54% | 12|15 |
+|jdk17.0.4.1+1 respin | 72.7%| 70%| 12|7 |
+|jdk-18.0.2.1+1 respin | 100%|70% |4 |25 |
 
 Total Days over Target = 58
+Total Days under Target = 60
 
 ---
 
@@ -302,14 +305,15 @@ On-Time 7(70%)  Late: 3(30%)
 
 ---
 
-| Release activity | % within target (auto tracking) | Days over Target | 
-| --- | --- | --- |
-| jdk8u332-b09 | 0% | 95 |
-| jdk-11.0.15+10 | 54%|48 |
-| jdk-17.0.3+7 | 70%| 23|
-| jdk-18.0.1+10 | 10%|63 |
+| Release activity | % within target (auto tracking) | Days over Target | Days under Target |
+| --- | --- | --- | --- |
+| jdk8u332-b09 | 0% | 95 | 0|
+| jdk-11.0.15+10 | 54%|48 | 4|
+| jdk-17.0.3+7 | 70%| 23| 9|
+| jdk-18.0.1+10 | 10%|63 | 0|
 
 Total Days over Target: 229
+Total Days under Target: 13
 
 ---
 
@@ -397,14 +401,15 @@ On-Time 1(10%)  Late: 9(90%)
 
 ---
 
-| Release activity | % within target | Days over Target | 
-| --- | --- | --- |  
-| jdk8u322-b06 | 0% | 99 |
-| jdk-11.0.14.1+1 respin |  90%| 20|
-|  jdk-11.0.14+9|  40%|8 |
-|  jdk-17.0.2+8|10%|62 |
+| Release activity | % within target | Days over Target | Days under Target |
+| --- | --- | --- | --- |
+| jdk8u322-b06 | 0% | 99 | 0|
+| jdk-11.0.14.1+1 respin |  90%| 20| 30|
+|  jdk-11.0.14+9|  40%|8 | 8|
+|  jdk-17.0.2+8|10%|62 |0 |
 
-Total Days over Target (exclude jdk-17.0.2+8) : 181
+Total Days over Target (exclude jdk-11.0.14+9) : 181
+Total Days under Target (exclude jdk-11.0.14+9) : 30
 
 ---
 
@@ -480,5 +485,26 @@ Release tag: jdk-17.0.2+8_adopt on Thu Jan 20 05:35:44 EST 2022
 |        x32      | windows  | 02-26-2022      |         7/37       |   No    |     jdk-17.0.2+8_adopt| 
 
 On-Time 1(10%)  Late: 9(90%)
+
+</details>
+
+---
+
+<details>
+<summary>Days Over Days Under comparison</summary>
+
+---
+
+_Total days over target_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total days under target_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.
+
+| Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
+| --- | --- | --- | --- |
+| Jan 2023 |14 | 49 | -35|
+| Oct 2022| 260 | 3| 257 |
+| Jul 2022 |58 |60 | -2|
+| Apr 2022 |229 |13 |216 |
+| Jan 2022 |181 | 30| 151|
+
+_Days Over minus Days Under_ measure, the smaller the better.  Large positive numbers indicate that the release did not go smoothly.  Negative numbers indicate a smoother release period.
 
 </details>
