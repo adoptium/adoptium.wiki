@@ -13,12 +13,12 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| JDK8u362-b09  | On-Time 7(63%)  Late: 4(36%)  | 6 + 5? | 4|
+| JDK8u362-b09  | On-Time 7(63%)  Late: 4(36%)  | 11 | 4|
 | JDK11.0.18  |  On-Time 10(100%)  Late: 0(0%) | 0 | 20|
 | JDK17.0.6  |  On-Time 10(90%)  Late: 1(9%) | 1 |22 |
 | JDK19.0.2  |  On-Time 7(70%)  Late: 2(30%) | 5 | 3|
 
-Total Days over Target = 6 + 5? (sparcv9_solaris unknown, guess at 5 days over target)
+Total Days over Target = 11 (sparcv9_solaris unknown, guess at 5 days over target)
 Total Days under Target = 49
 
 ---
