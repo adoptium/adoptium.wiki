@@ -13,12 +13,12 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| JDK8u362-b09  | On-Time 7(63%)  Late: 4(36%)  | 11 | 4|
+| JDK8u362-b09  | On-Time 7(63%)  Late: 4(36%)  | 13 | 4|
 | JDK11.0.18  |  On-Time 10(100%)  Late: 0(0%) | 0 | 20|
 | JDK17.0.6  |  On-Time 10(90%)  Late: 1(9%) | 1 |22 |
 | JDK19.0.2  |  On-Time 7(70%)  Late: 2(30%) | 5 | 3|
 
-Total Days over Target = 11 (sparcv9_solaris unknown, guess at 5 days over target)
+Total Days over Target = 13 
 Total Days under Target = 49
 
 ---
@@ -35,7 +35,7 @@ Total Days under Target = 49
 |        arm|        linux |  01-25-2023 |               7/7 |        Yes | jdk8u362-b09-aarch32-20230119_adopt|
 |        x64|      solaris |  01-26-2023 |               7/8 |         No |        jdk8u362-b09_adopt|
 |      ppc64|          aix |  01-27-2023 |               7/9 |         No |        jdk8u362-b09_adopt|
-|    sparcv9|      solaris |           ? |               7/? |         No |        jdk8u362-b09_adopt|
+|    sparcv9|      solaris |  02-01-2023 |               7/14 |        No |        jdk8u362-b09_adopt|
 
 On-Time 7(70%)  Late: 3(30%)
 
@@ -501,7 +501,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
-| Jan 2023 |11 | 49 | -38|
+| Jan 2023 |13 | 49 | -36|
 | Oct 2022| 260 | 3| 257 |
 | Jul 2022 |58 |60 | -2|
 | Apr 2022 |229 |13 |216 |
