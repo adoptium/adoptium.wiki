@@ -4,6 +4,8 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
+| Feb 8, 2023 | Asciidoc Talk using Installer PR as an Example | | recording | 
+| Feb 8, 2023 | January 2023 Release Highlights |  | recording | 
 | Jan 11, 2023 | Adoptium Program Plan for 2023 | [Adoptium Program Plan 2023.pdf](https://github.com/adoptium/adoptium/files/10405108/Adoptium.Program.Plan.2023.pdf) | [recording](https://www.youtube.com/watch?v=k_r7Hkn7yxU) |
 |  | | |
 | Dec 14, 2022 | Lightning Look at 2022: Eclipse Adoptium Year in Review | [LightningYearInReview_2022.pdf](https://github.com/adoptium/adoptium/files/10230619/LightningYearInReview_2022.pdf) | [recording](https://youtu.be/4ycBkbvBUCU) |
