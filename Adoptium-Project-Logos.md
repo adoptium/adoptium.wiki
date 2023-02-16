@@ -45,3 +45,11 @@ Next to the landscape and portrait mode the logo is provided in 3 different colo
 ### Logo Download
 
 You can download the logo in all available variants as PNG images with transparent background [here](https://raw.githubusercontent.com/wiki/adoptium/adoptium/resources/aqavit-logo.zip).
+
+## Mission Control by Adoptium
+
+![Mission Control logo in landscape and portrait mode](https://user-images.githubusercontent.com/9443847/219394472-bcf90ebe-4049-4baf-8855-c60d996b50af.png)
+
+
+You can download the logo in all available variants as PNG images with transparent background [here](https://github.com/adoptium/adoptium/files/10756934/mission-control-logo.zip).
+
