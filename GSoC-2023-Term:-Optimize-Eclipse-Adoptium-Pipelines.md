@@ -25,10 +25,10 @@ Inspect, measure and assess current machine usage, and trial various different '
 
 ## Resources
 
-Example Types of test automation optimizations to vary in trials (from [browserstack](https://www.browserstack.com/blog/13-optimizations-test-automation-from-home/)
+Example Types of test automation optimizations to vary in trials (from [browserstack](https://www.browserstack.com/blog/13-optimizations-test-automation-from-home/))
 * Target acceptable test execution time (see dynamic parallelization feature)
 * Configure CI setup for efficiency (scheduling and test frequency)
-* Keep tests short (assess what are the largest test targets and figure out if they can be decomposed into smaller bits)
+* Keep tests short (assess what are the largest test targets and figure out if they can be decomposed into smaller bits, some work has already been done in this area, particularly for jck test targets)
 * Execute tests in parallel (we have several ways of running in parallel which we should compare)
 * Set up alerting, monitoring and bug tracking (we have several ways of doing this, to contrast and compare)
 * Keep test hygiene in check (we have established naming conventions, keep SHAs of each run, etc, are we optimizing the use of these hygienic practices as much as we could?)
@@ -54,4 +54,5 @@ https://github.com/adoptium/aqa-test-tools/issues/777
 ---
 
 Mentors: Shelley Lambert, Scott Fryer 
-Additional consultants: Lan Xia, Renfei Wang
+
+Additional consultant mentors: Lan Xia, Renfei Wang
