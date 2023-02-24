@@ -1,4 +1,4 @@
-## GSoC 2023 Term - Optimize Eclipse Adoptium Pipelines (Techniques for Reducing Test Node Usage)
+## GSoC 2023 Term: Optimize Eclipse Adoptium Pipelines (Techniques for Reducing Test Node Usage)
 
 Eclipse Adoptium has a large inventory of infrastructure to support builds and tests. We gather metrics on machine utilization and store that in an application written as part of the Eclipse AQAvit project (TRSS/Test Results Summary Service, a live instance found here: https://trss.adoptium.net/, source code within: https://github.com/adoptium/aqa-test-tools). 
 
