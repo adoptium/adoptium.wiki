@@ -49,7 +49,17 @@ Dynamic Compile:
 https://github.com/adoptium/TKG/pull/238
 
 ## Related Issues
+
+Assess test target execution time & define test schedule:
+https://github.com/adoptium/aqa-tests/issues/2037
+
+Change-based testing EPIC:
+https://github.com/adoptium/aqa-tests/issues/2186
+
+Gather queue times in TRSS:
 https://github.com/adoptium/aqa-test-tools/issues/777
+
+
 
 ---
 
