@@ -16,13 +16,35 @@ Project size 175/350 hours (scope can be adjusted to reflect the desired length)
 
 Inspect, measure and assess current machine usage, and trial various different 'best practice' approaches to compare utilization KPIs to see if there are better ways to utilize our resources.  
 
-- Define a set of KPIs to use for comparison
+- Define a set of KPIs to use for comparison during trials
+  - queue time, overall time to complete test pipelines (total execution time), machine utilization, etc 
+- Establish a 'baseline' of pipeline information to compare against (average values over XX amount of time of the KPIs) 
 - Enhance and utilize certain tools we have at the project for measurement
-- Modify and run variants of pipelines, measure and compare against the current approach
+- Modify and run variants of pipelines, measure and compare against the current approach, modifications should include trialing some features that are already supported by TKG (like dynamic parallelization and dynamic compilation).
+- Communicate findings via a short, and preferably visual, presentation.
 
 ## Resources
 
+Pulling metrics from TRSS: 
 https://github.com/smlambert/aqastats
+
+Latest work in machine monitoring: 
+https://github.com/adoptium/infrastructure/wiki/Outreachy:-Open-Infrastructure-Monitoring-Configuration:-Project-MonCon
+
+Example of CI/CD best practices: 
+https://www.jetbrains.com/teamcity/ci-cd-guide/ci-cd-best-practices/ 
+
+Example Types of test automation optimizations: 
+https://www.browserstack.com/blog/13-optimizations-test-automation-from-home/
+
+Dynamic Parallelism:
+https://github.com/adoptium/TKG/pull/67
+
+Dynamic Compile:
+https://github.com/adoptium/TKG/pull/238
+
+## Related Issues
+https://github.com/adoptium/aqa-test-tools/issues/777
 
 ---
 
