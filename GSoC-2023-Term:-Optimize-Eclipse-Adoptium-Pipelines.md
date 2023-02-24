@@ -25,6 +25,14 @@ Inspect, measure and assess current machine usage, and trial various different '
 
 ## Resources
 
+Example Types of test automation optimizations to vary in trials (from [browserstack](https://www.browserstack.com/blog/13-optimizations-test-automation-from-home/)
+* Target acceptable test execution time (see dynamic parallelization feature)
+* Configure CI setup for efficiency (scheduling and test frequency)
+* Keep tests short (assess what are the largest test targets and figure out if they can be decomposed into smaller bits)
+* Execute tests in parallel (we have several ways of running in parallel which we should compare)
+* Set up alerting, monitoring and bug tracking (we have several ways of doing this, to contrast and compare)
+* Keep test hygiene in check (we have established naming conventions, keep SHAs of each run, etc, are we optimizing the use of these hygienic practices as much as we could?)
+
 Pulling metrics from TRSS: 
 https://github.com/smlambert/aqastats
 
@@ -33,9 +41,6 @@ https://github.com/adoptium/infrastructure/wiki/Outreachy:-Open-Infrastructure-M
 
 Example of CI/CD best practices: 
 https://www.jetbrains.com/teamcity/ci-cd-guide/ci-cd-best-practices/ 
-
-Example Types of test automation optimizations: 
-https://www.browserstack.com/blog/13-optimizations-test-automation-from-home/
 
 Dynamic Parallelism:
 https://github.com/adoptium/TKG/pull/67
