@@ -63,6 +63,6 @@ https://github.com/adoptium/aqa-test-tools/issues/777
 
 ---
 
-Mentors: Shelley Lambert, Scott Fryer 
+Mentors: Shelley Lambert, Scott Fryer, Sophia Guo
 
 Additional consultant mentors: Lan Xia, Renfei Wang
