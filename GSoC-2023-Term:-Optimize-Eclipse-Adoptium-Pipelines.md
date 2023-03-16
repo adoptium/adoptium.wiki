@@ -18,6 +18,7 @@ Inspect, measure and assess current machine usage, and trial various different '
 
 - Define a set of KPIs to use for comparison during trials
   - queue time, overall time to complete test pipelines (total execution time), machine utilization, etc 
+  - https://ci.adoptium.net/load-statistics 
 - Establish a 'baseline' of pipeline information to compare against (average values over XX amount of time of the KPIs) 
 - Enhance and utilize certain tools we have at the project for measurement
 - Modify and run variants of pipelines, measure and compare against the current approach, modifications should include trialing some features that are already supported by TKG (like dynamic parallelization and dynamic compilation).
