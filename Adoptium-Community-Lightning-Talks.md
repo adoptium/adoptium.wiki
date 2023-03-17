@@ -4,7 +4,7 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
-| Mar 15, 2023 | Adoptium Infrastructure Map | [AdoptiumInfrastructureMapMiro.pdf](https://github.com/adoptium/adoptium/files/10986266/AdoptiumInfrastructureMapMiro.pdf) [AdoptiumInfrastructureMapSlides.pdf](https://github.com/adoptium/adoptium/files/10986267/AdoptiumInfrastructureMapSlides.pdf) | |
+| Mar 15, 2023 | Adoptium Infrastructure Map | [AdoptiumInfrastructureMapMiro.pdf](https://github.com/adoptium/adoptium/files/10986266/AdoptiumInfrastructureMapMiro.pdf) [AdoptiumInfrastructureMapSlides.pdf](https://github.com/adoptium/adoptium/files/10986267/AdoptiumInfrastructureMapSlides.pdf) |[recording](https://youtu.be/4IQiS0TUYxU) |
 | Feb 8, 2023 | Asciidoc Talk using Installer PR as an Example |[related PR](https://github.com/adoptium/installer/pull/609) | [recording](https://youtu.be/QUf29aPGO6s) | 
 | Feb 8, 2023 | January 2023 Release Highlights | [Jan 2023 Retrospective Presentation.pdf](https://github.com/adoptium/adoptium/files/10687099/Jan.2023.Retrospective.Presentation.pdf) | [recording](https://youtu.be/rej3_KqX-OI) | 
 | Jan 11, 2023 | Adoptium Program Plan for 2023 | [Adoptium Program Plan 2023.pdf](https://github.com/adoptium/adoptium/files/10405108/Adoptium.Program.Plan.2023.pdf) | [recording](https://www.youtube.com/watch?v=k_r7Hkn7yxU) |
