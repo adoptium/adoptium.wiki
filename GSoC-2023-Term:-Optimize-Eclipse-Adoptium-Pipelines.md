@@ -10,7 +10,7 @@ We expect that this project will provide us with metrics to be able to refine ou
 
 Skills required/preferred Successful candidates should have a good understanding of the JavaScript programming language and be prepared to gather and analyze large amounts of data and present regularly on findings. Skills in data visualization are also helpful.
 
-Project size 175/350 hours (scope can be adjusted to reflect the desired length) 350 hours
+Project size - proposed to be 350 hours
 
 ---
 
