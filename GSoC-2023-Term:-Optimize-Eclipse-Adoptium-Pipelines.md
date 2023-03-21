@@ -61,6 +61,9 @@ Gather queue times in TRSS:
 https://github.com/adoptium/aqa-test-tools/issues/777
 
 
+---
+
+For questions and discussion, please join the #gsoc channel in our Slack workspace (https://adoptium.net/slack/).
 
 ---
 
