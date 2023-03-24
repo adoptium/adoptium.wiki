@@ -49,3 +49,12 @@ Formerly known as the AdoptOpenJDK project, it was established in 2017 following
 ## Project Budget
 
 The project will have one mentor for the project and would request one technical writer to work with us.  We will also enlist volunteers to help step through draft documentation to ensure it is clear and successfully guides volunteers through a mock migration.  We request $5500 USD for this work.
+
+| Budget Item | Amount | Running Total | Notes/Justifications |
+| --- | --- | --- | --- |
+| Technical writer updates, reviews, edits, and publishing new documentation  | $5000  | $5000  |  |
+| Swag for volunteers  | $500  | $5500  | Provide caps & stickers for volunteers |
+| Total | | $5500 | 
+
+### Additional Information
+The project does not have experience of working with technical writers at the open-source project, though some mentors have worked with documentation teams within their corporations.  Some mentors have participated in Google Summer of Code.  Regular interlocks and a dedicated communication channel in Slack worked well for answering questions and ensuring the participants progressed well during their term.
