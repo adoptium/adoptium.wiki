@@ -10,21 +10,24 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| jdk-20+36  | On-Time x(xx%)  Late: y(yy%)  |   |  |
+| jdk-20+36  | On-Time 7(70?%)  Late: ?(?%)  |   |  |
 
+Release tag: jdk-20+36_adopt on Mon Feb 13 12:11:11 UTC 2023 
+Calculated manually from the point in time when the TCK material is made available to the Temurin-Compliance project at Wed Mar 22 11:28:00 UTC 2023. 
+|   Platform|           OS |    Released | TCK material available | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |           ---|    --- |        --- |                       ---|
+|    aarch64|        linux |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
+|        x64|          mac |  03-23-2023 |  03-22-2023        |    2/1 |         Yes |           jdk-20+36_adopt|
+|        x64|        linux |  03-23-2023 |  03-22-2023        |    2/1 |         Yes |           jdk-20+36_adopt|
+|        x64|      windows |  03-23-2023 |  03-22-2023        |    2/1 |         Yes |           jdk-20+36_adopt|
+|    ppc64le|        linux |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
+|    aarch64|          mac |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
+|        x64| alpine-linux |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
+|      s390x|        linux |  TBD |  03-22-2023               |    7/? |           ? |           jdk-20+36_adopt|
+|      ppc64|          aix |  TBD |  03-22-2023               |    7/? |           ? |           jdk-20+36_adopt|
+|      arm32|        linux |  TBD |  03-22-2023               |    7/? |           ? |           jdk-20+36_adopt|
 
-Release tag: jdk-20+36_adopt on Mon Feb 13 12:11:11 UTC 2023
-|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
-|        ---|          --- |         --- |               --- |        --- |                       ---|
-|    aarch64|        linux |  03-23-2023 |              7/37 |         No |           jdk-20+36_adopt|
-|        x64|          mac |  03-23-2023 |              2/38 |         No |           jdk-20+36_adopt|
-|        x64|        linux |  03-23-2023 |              2/38 |         No |           jdk-20+36_adopt|
-|        x64|      windows |  03-23-2023 |              2/38 |         No |           jdk-20+36_adopt|
-|    ppc64le|        linux |  03-23-2023 |              7/38 |         No |           jdk-20+36_adopt|
-|    aarch64|          mac |  03-23-2023 |              7/38 |         No |           jdk-20+36_adopt|
-|        x64| alpine-linux |  03-23-2023 |              7/38 |         No |           jdk-20+36_adopt|
-
-On-Time 0(0%)  Late: 7(100%)
+On-Time 7(70?%)  Late: ?(?%)
 
 
 </details>
