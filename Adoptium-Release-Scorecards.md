@@ -10,7 +10,7 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| jdk-20+36  | On-Time 7(70?%)  Late: ?(?%)  |   |  |
+| jdk-20+36  | On-Time 7(70?%)  Late: ?(?%)  | 0 so far | 27 so far |
 
 Release tag: jdk-20+36_adopt on Mon Feb 13 12:11:11 UTC 2023 
 Calculated manually from the point in time when the TCK material is made available to the Temurin-Compliance project at Wed Mar 22 11:28:00 UTC 2023. 
@@ -528,6 +528,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
+| Mar 2023 |0? | 27? | -27?|
 | Jan 2023 |13 | 49 | -36|
 | Oct 2022| 260 | 3| 257 |
 | Jul 2022 |58 |60 | -2|
