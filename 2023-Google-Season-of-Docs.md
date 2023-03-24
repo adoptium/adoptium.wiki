@@ -1,4 +1,4 @@
-# Enhance Adoptium Migration Collateral Project Proposal - Eclipse Adoptium
+# "Enhance Adoptium Migration Collateral" Project Proposal - Eclipse Adoptium
 
 ## About Our Organization
 
