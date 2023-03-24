@@ -6,12 +6,14 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
+<details><summary>March 2023</summary>
+
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| JDK8u362-b09  | On-Time 7(63%)  Late: 4(36%)  | 13 | 4|
+| jdk-20+36  | On-Time x(xx%)  Late: y(yy%)  |   |  |
 
 
-
+Release tag: jdk-20+36_adopt on Mon Feb 13 12:11:11 UTC 2023
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |    aarch64|        linux |  03-23-2023 |              7/37 |         No |           jdk-20+36_adopt|
@@ -27,8 +29,6 @@ On-Time 0(0%)  Late: 7(100%)
 
 </details>
 
-
----
 
 <details>
 <summary>January 2023</summary>
