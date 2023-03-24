@@ -6,6 +6,30 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
+| Release activity | Score (% within target) | Days Over Target | Days Under Target |
+| --- | --- | --- | --- |
+| JDK8u362-b09  | On-Time 7(63%)  Late: 4(36%)  | 13 | 4|
+
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  03-23-2023 |              7/37 |         No |           jdk-20+36_adopt|
+|        x64|          mac |  03-23-2023 |              2/38 |         No |           jdk-20+36_adopt|
+|        x64|        linux |  03-23-2023 |              2/38 |         No |           jdk-20+36_adopt|
+|        x64|      windows |  03-23-2023 |              2/38 |         No |           jdk-20+36_adopt|
+|    ppc64le|        linux |  03-23-2023 |              7/38 |         No |           jdk-20+36_adopt|
+|    aarch64|          mac |  03-23-2023 |              7/38 |         No |           jdk-20+36_adopt|
+|        x64| alpine-linux |  03-23-2023 |              7/38 |         No |           jdk-20+36_adopt|
+
+On-Time 0(0%)  Late: 7(100%)
+
+
+</details>
+
+
+---
+
 <details>
 <summary>January 2023</summary>
 
