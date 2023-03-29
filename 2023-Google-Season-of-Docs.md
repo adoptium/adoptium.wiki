@@ -27,6 +27,7 @@ Formerly known as the AdoptOpenJDK project, it was established in 2017 following
   * Sound drivers
   * JFR
   * JMC
+* There is an [old migration document](https://adoptopenjdk.net/MigratingtoAdoptOpenJDKfromOracleJava.pdf) that can be referenced (but needs major overhaul since it pre-dates our move to Eclipse Foundation and rebranding effort from AdoptOpenJDK to Adoptium / Temurin).
 * Revise the presentation and organization of the newly written migration documentation to be easy to walkthrough
 * Verify the new instructions are accurate and usable by someone in the midst of migration from a different provider to Temurin
 * Ideally documentation will also provide several diagrams and visual components beyond text-based documentation as a portion of the consumer base may not have English as a first language
