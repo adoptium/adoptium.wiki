@@ -10,10 +10,10 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| jdk-20+36  | On-Time 7(70?%)  Late: ?(?%)  | 0 so far | 27 so far |
+| jdk-20+36  | On-Time 7(100%)  Late: 0(0%)  | 0  | 27 |
 
 Release tag: jdk-20+36_adopt on Mon Feb 13 12:11:11 UTC 2023 
-Calculated manually from the point in time when the TCK material is made available to the Temurin-Compliance project at Wed Mar 22 11:28:00 UTC 2023. 
+Calculated manually from the point in time when the TCK material is made available to the Temurin-Compliance project on Wed Mar 22 11:28:00 UTC 2023. 3 platforms were removed from the release matrix after determining that TCK could not be completed for those 3 platforms.
 |   Platform|           OS |    Released | TCK material available | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |           ---|    --- |        --- |                       ---|
 |    aarch64|        linux |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
@@ -23,11 +23,11 @@ Calculated manually from the point in time when the TCK material is made availab
 |    ppc64le|        linux |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
 |    aarch64|          mac |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
 |        x64| alpine-linux |  03-23-2023 |  03-22-2023        |    7/1 |         Yes |           jdk-20+36_adopt|
-|      s390x|        linux |  TBD |  03-22-2023               |    7/? |           ? |           jdk-20+36_adopt|
-|      ppc64|          aix |  TBD |  03-22-2023               |    7/? |           ? |           jdk-20+36_adopt|
-|      arm32|        linux |  TBD |  03-22-2023               |    7/? |           ? |           jdk-20+36_adopt|
+|      s390x|        linux |  Release cancelled |  03-22-2023               |    7/- |           N/A |           jdk-20+36_adopt|
+|      ppc64|          aix |  Release cancelled |  03-22-2023               |    7/- |           N/A |           jdk-20+36_adopt|
+|      arm32|        linux |  Release cancelled |  03-22-2023               |    7/- |           N/A |           jdk-20+36_adopt|
 
-On-Time 7(70?%)  Late: ?(?%)
+On-Time 7(100%)  Late: 0(0%)
 
 
 </details>
@@ -528,7 +528,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
-| Mar 2023 |0? | 27? | -27?|
+| Mar 2023 |0 | 27 | -27|
 | Jan 2023 |13 | 49 | -36|
 | Oct 2022| 260 | 3| 257 |
 | Jul 2022 |58 |60 | -2|
