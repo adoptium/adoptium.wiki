@@ -6,6 +6,63 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
+<details><summary>April 2023</summary>
+
+
+**These details are WIP !**
+
+Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
+|        x64|      windows |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
+|    aarch64|        linux |  04-20-2023 |               7/1 |        Yes |        jdk8u372-b07_adopt|
+|        x64|          mac |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
+
+On-Time 4(100%)  Late: 0(TBD)
+
+---
+
+Release tag: jdk-11.0.19+7_adopt on Tue Apr 18 22:07:10 UTC 2023
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-19-2023 |               2/0 |        Yes |       jdk-11.0.19+7_adopt|
+|    aarch64|        linux |  04-19-2023 |               7/0 |        Yes |       jdk-11.0.19+7_adopt|
+|        x64|      windows |  04-20-2023 |               2/1 |        Yes |       jdk-11.0.19+7_adopt|
+|    aarch64|          mac |  04-20-2023 |               7/1 |        Yes |       jdk-11.0.19+7_adopt|
+|        x64|          mac |  04-20-2023 |               2/1 |        Yes |       jdk-11.0.19+7_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+Release tag: jdk-17.0.7+7_adopt on Tue Apr 18 21:42:14 UTC 2023
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-19-2023 |               2/0 |        Yes |        jdk-17.0.7+7_adopt|
+|    aarch64|          mac |  04-19-2023 |               7/0 |        Yes |        jdk-17.0.7+7_adopt|
+|    aarch64|        linux |  04-19-2023 |               7/0 |        Yes |        jdk-17.0.7+7_adopt|
+|        x64|      windows |  04-20-2023 |               2/1 |        Yes |        jdk-17.0.7+7_adopt|
+|        x64|          mac |  04-20-2023 |               2/1 |        Yes |        jdk-17.0.7+7_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+Release tag: jdk-20.0.1+9_adopt on Wed Apr 19 12:11:13 UTC 2023 
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-20-2023 |               2/1 |        Yes |        jdk-20.0.1+9_adopt|
+
+On-Time 1(100%)  Late: 0(0%)
+
+</details>
+
+
 <details><summary>March 2023</summary>
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
