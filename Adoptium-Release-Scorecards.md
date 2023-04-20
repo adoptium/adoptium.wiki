@@ -11,6 +11,18 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 **These details are WIP !**
 
+| Release activity | Score (% within target) | Days Over Target | Days Under Target |
+| --- | --- | --- | --- |
+| jdk8u372-b07  | On-Time 4(?%)  Late: ?(?%)  |   |  |
+| jdk-11.0.19+7  |  On-Time 5(?%)  Late: ?(?%) |   |  |
+| jdk-17.0.7+7  |  On-Time 5(?%)  Late: ?(?%) |   |  |
+| jdk-20.0.1+9  |  On-Time 2(?%)  Late: ?(?%) |   |  |
+
+Total Days over Target = 
+Total Days under Target =
+
+---
+
 Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
@@ -586,6 +598,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
+| Apr 2023 | TBD 0 | TBD 21 | TBD -21 |
 | Mar 2023 |0 | 27 | -27|
 | Jan 2023 |13 | 49 | -36|
 | Oct 2022| 260 | 3| 257 |
