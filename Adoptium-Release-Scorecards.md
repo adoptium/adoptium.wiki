@@ -17,10 +17,10 @@ Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|        linux |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
 |        x64|      windows |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
-|    aarch64|        linux |  04-20-2023 |               7/1 |        Yes |        jdk8u372-b07_adopt|
+|    aarch64|        linux |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
 |        x64|          mac |  04-20-2023 |               2/1 |        Yes |        jdk8u372-b07_adopt|
 
-On-Time 4(100%)  Late: 0(TBD)
+On-Time 4(100%)  Late: 0(0%)
 
 ---
 
@@ -29,9 +29,9 @@ Release tag: jdk-11.0.19+7_adopt on Tue Apr 18 22:07:10 UTC 2023
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|        linux |  04-19-2023 |               2/0 |        Yes |       jdk-11.0.19+7_adopt|
-|    aarch64|        linux |  04-19-2023 |               7/0 |        Yes |       jdk-11.0.19+7_adopt|
+|    aarch64|        linux |  04-19-2023 |               2/0 |        Yes |       jdk-11.0.19+7_adopt|
 |        x64|      windows |  04-20-2023 |               2/1 |        Yes |       jdk-11.0.19+7_adopt|
-|    aarch64|          mac |  04-20-2023 |               7/1 |        Yes |       jdk-11.0.19+7_adopt|
+|    aarch64|          mac |  04-20-2023 |               2/1 |        Yes |       jdk-11.0.19+7_adopt|
 |        x64|          mac |  04-20-2023 |               2/1 |        Yes |       jdk-11.0.19+7_adopt|
 
 On-Time 5(100%)  Late: 0(0%)
@@ -43,8 +43,8 @@ Release tag: jdk-17.0.7+7_adopt on Tue Apr 18 21:42:14 UTC 2023
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|        linux |  04-19-2023 |               2/0 |        Yes |        jdk-17.0.7+7_adopt|
-|    aarch64|          mac |  04-19-2023 |               7/0 |        Yes |        jdk-17.0.7+7_adopt|
-|    aarch64|        linux |  04-19-2023 |               7/0 |        Yes |        jdk-17.0.7+7_adopt|
+|    aarch64|          mac |  04-19-2023 |               2/0 |        Yes |        jdk-17.0.7+7_adopt|
+|    aarch64|        linux |  04-19-2023 |               2/0 |        Yes |        jdk-17.0.7+7_adopt|
 |        x64|      windows |  04-20-2023 |               2/1 |        Yes |        jdk-17.0.7+7_adopt|
 |        x64|          mac |  04-20-2023 |               2/1 |        Yes |        jdk-17.0.7+7_adopt|
 
