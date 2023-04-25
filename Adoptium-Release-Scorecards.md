@@ -13,13 +13,13 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| jdk8u372-b07  | On-Time 4(?%)  Late: ?(?%)  |   |  |
-| jdk-11.0.19+7  |  On-Time 5(?%)  Late: ?(?%) |   |  |
-| jdk-17.0.7+7  |  On-Time 5(?%)  Late: ?(?%) |   |  |
-| jdk-20.0.1+9  |  On-Time 2(?%)  Late: ?(?%) |   |  |
+| jdk8u372-b07  | On-Time 7(?%)  Late: ?(?%)  |  ? |  7|
+| jdk-11.0.19+7  |  On-Time 11(100%)  Late: 0(0%) | 0  | 21 |
+| jdk-17.0.7+7  |  On-Time 10(100%)  Late: 0(0%) | 0  | 18 |
+| jdk-20.0.1+9  |  On-Time 6(100%)  Late: 0(0%) | 0  | 4 |
 
-Total Days over Target = 
-Total Days under Target =
+Total Days over Target = ?
+Total Days under Target = 50
 
 ---
 
@@ -617,7 +617,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
-| Apr 2023 | TBD 0 | TBD 21 | TBD -21 |
+| Apr 2023 | TBD 0 | TBD 50 | TBD -50 |
 | Mar 2023 |0 | 27 | -27|
 | Jan 2023 |13 | 49 | -36|
 | Oct 2022| 260 | 3| 257 |
