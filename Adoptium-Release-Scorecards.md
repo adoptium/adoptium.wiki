@@ -36,7 +36,7 @@ Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
 |        x32|      windows |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
 
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 7(100%)  Late: 0(0%) 4 platforms remain (AIX, alpine-linux, sparcv9_solaris, arm32)
 
 ---
 
@@ -56,7 +56,7 @@ Release tag: jdk-11.0.19+7_adopt on Tue Apr 18 22:07:10 UTC 2023
 |      s390x|        linux |  04-25-2023 |               7/6 |        Yes |       jdk-11.0.19+7_adopt|
 |        x32|      windows |  04-25-2023 |               7/6 |        Yes |       jdk-11.0.19+7_adopt|
 
-On-Time 11(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%) complete
 
 ---
 
@@ -75,7 +75,7 @@ Release tag: jdk-17.0.7+7_adopt on Tue Apr 18 21:42:14 UTC 2023
 |        x64| alpine-linux |  04-25-2023 |               7/6 |        Yes |        jdk-17.0.7+7_adopt|
 |      s390x|        linux |  04-25-2023 |               7/6 |        Yes |        jdk-17.0.7+7_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 10(100%)  Late: 0(0%) 1 platform remains (win32)
 
 ---
 
@@ -90,7 +90,7 @@ Release tag: jdk-20.0.1+9_adopt on Wed Apr 19 12:11:13 UTC 2023
 |        x64|          mac |  04-21-2023 |               2/2 |        Yes |        jdk-20.0.1+9_adopt|
 |        x64| alpine-linux |  04-25-2023 |               7/6 |        Yes |        jdk-20.0.1+9_adopt|
 
-On-Time 6(100%)  Late: 0(0%)
+On-Time 6(100%)  Late: 0(0%) complete
 
 </details>
 
