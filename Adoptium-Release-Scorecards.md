@@ -13,7 +13,7 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| jdk8u372-b07  | On-Time 7(?%)  Late: ?(?%)  |  ? |  7|
+| jdk8u372-b07  | On-Time 8(?%)  Late: ?(?%)  |  ? |  7 |
 | jdk-11.0.19+7  |  On-Time 11(100%)  Late: 0(0%) | 0  | 21 |
 | jdk-17.0.7+7  |  On-Time 10(100%)  Late: 0(0%) | 0  | 18 |
 | jdk-20.0.1+9  |  On-Time 6(100%)  Late: 0(0%) | 0  | 4 |
@@ -34,9 +34,9 @@ Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
 |    ppc64le|        linux |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
 |        x64|      solaris |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
 |        x32|      windows |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
+|        x64| alpine-linux |  04-26-2023 |               7/7 |        Yes |        jdk8u372-b07_adopt|
 
-
-On-Time 7(100%)  Late: 0(0%) 4 platforms remain (AIX, alpine-linux, sparcv9_solaris, arm32)
+On-Time 8(100%)  Late: 0(0%) 4 platforms remain (AIX, alpine-linux, sparcv9_solaris, arm32)
 
 ---
 
