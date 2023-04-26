@@ -36,7 +36,7 @@ Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
 |        x32|      windows |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
 |        x64| alpine-linux |  04-26-2023 |               7/7 |        Yes |        jdk8u372-b07_adopt|
 
-On-Time 8(100%)  Late: 0(0%) 4 platforms remain (AIX, alpine-linux, sparcv9_solaris, arm32)
+On-Time 8(100%)  Late: 0(0%) 3 platforms remain (AIX, sparcv9_solaris, arm32)
 
 ---
 
