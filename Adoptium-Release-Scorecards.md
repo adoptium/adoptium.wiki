@@ -15,7 +15,7 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 | --- | --- | --- | --- |
 | jdk8u372-b07  | On-Time 8(?%)  Late: ?(?%)  |  ? |  7 |
 | jdk-11.0.19+7  |  On-Time 11(100%)  Late: 0(0%) | 0  | 21 |
-| jdk-17.0.7+7  |  On-Time 10(100%)  Late: 0(0%) | 0  | 18 |
+| jdk-17.0.7+7  |  On-Time 11(100%)  Late: 0(0%) | 0  | 18 |
 | jdk-20.0.1+9  |  On-Time 6(100%)  Late: 0(0%) | 0  | 4 |
 
 Total Days over Target = ?
@@ -74,8 +74,9 @@ Release tag: jdk-17.0.7+7_adopt on Tue Apr 18 21:42:14 UTC 2023
 |      ppc64|          aix |  04-24-2023 |               7/5 |        Yes |        jdk-17.0.7+7_adopt|
 |        x64| alpine-linux |  04-25-2023 |               7/6 |        Yes |        jdk-17.0.7+7_adopt|
 |      s390x|        linux |  04-25-2023 |               7/6 |        Yes |        jdk-17.0.7+7_adopt|
+|        x32|      windows |  04-26-2023 |               7/7 |        Yes |        jdk-17.0.7+7_adopt|
 
-On-Time 10(100%)  Late: 0(0%) 1 platform remains (win32)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
