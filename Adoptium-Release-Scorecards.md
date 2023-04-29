@@ -9,17 +9,15 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 <details><summary>April 2023</summary>
 
 
-**These details are WIP !**
-
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
-| jdk8u372-b07  | On-Time 8(?%)  Late: ?(?%)  |  ? |  7 |
+| jdk8u372-b07  | On-Time 9(82%)  Late: 2(18%)  |  4 |  12 |
 | jdk-11.0.19+7  |  On-Time 11(100%)  Late: 0(0%) | 0  | 21 |
 | jdk-17.0.7+7  |  On-Time 11(100%)  Late: 0(0%) | 0  | 18 |
 | jdk-20.0.1+9  |  On-Time 6(100%)  Late: 0(0%) | 0  | 4 |
 
-Total Days over Target = ?
-Total Days under Target = 50
+Total Days over Target = 4
+Total Days under Target = 55
 
 ---
 
@@ -35,8 +33,11 @@ Release tag: jdk8u372-b07_adopt on Tue Apr 18 23:14:10 UTC 2023
 |        x64|      solaris |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
 |        x32|      windows |  04-25-2023 |               7/6 |        Yes |        jdk8u372-b07_adopt|
 |        x64| alpine-linux |  04-26-2023 |               7/7 |        Yes |        jdk8u372-b07_adopt|
+|      ppc64|          aix |  04-27-2023 |               7/8 |         No |        jdk8u372-b07_adopt|
+|        arm|        linux |  04-28-2023 |               7/2 |        Yes | jdk8u372-b07-aarch32-20230426_adopt|
+|    sparcv9|      solaris |  04-29-2023 |              7/10 |         No |        jdk8u372-b07_adopt|
 
-On-Time 8(100%)  Late: 0(0%) 3 platforms remain (AIX, sparcv9_solaris, arm32)
+On-Time 9(82%)  Late: 2(18%)
 
 ---
 
@@ -618,7 +619,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
-| Apr 2023 | TBD 0 | TBD 50 | TBD -50 |
+| Apr 2023 | 4 | 55 | -51 |
 | Mar 2023 |0 | 27 | -27|
 | Jan 2023 |13 | 49 | -36|
 | Oct 2022| 260 | 3| 257 |
