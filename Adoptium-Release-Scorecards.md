@@ -611,11 +611,11 @@ On-Time 1(10%)  Late: 9(90%)
 ---
 
 <details>
-<summary>'Golf Score' Days Over minus Days Under</summary>
+<summary> Retrospective 'Golf Score' - Compare & Track Progress Across All Releases</summary>
 
 ---
 
-_Total days over target_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total days under target_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.
+_Total days over target_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total days under target_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.  Combining the two, we can then create a succinct metric, 'Days Over minus Days Under' which, like a golf score where **the lower the number, the better we did**.
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
