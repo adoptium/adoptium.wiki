@@ -6,7 +6,7 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
-<details><summary>July 2023</summary>
+<details><summary>July 2023 (in progress) </summary>
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target |
 | --- | --- | --- | --- |
