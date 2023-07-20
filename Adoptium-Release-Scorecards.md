@@ -6,6 +6,50 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
+<details><summary>July 2023</summary>
+
+| Release activity | Score (% within target) | Days Over Target | Days Under Target |
+| --- | --- | --- | --- |
+| jdk8u382  | On-Time x(xx%)  Late: x(x%)  |  x |  x |
+| jdk-11.0.20  |  On-Time x(x%)  Late: x(x%) | x  | x |
+| jdk-17.0.8 |  On-Time x(x%)  Late: x(x%) | x  | x |
+| jdk-20.0.2  |  On-Time x(x%)  Late: x(x%) | x  | x |
+
+---
+
+Release tag: jdk-11.0.20+8_adopt on Tue Jul 18 21:07:16 UTC 2023 
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  07-20-2023 |               2/1 |        Yes |       jdk-11.0.20+8_adopt|
+|        x64|        linux |  07-20-2023 |               2/1 |        Yes |       jdk-11.0.20+8_adopt|
+|        x64|      windows |  07-20-2023 |               2/1 |        Yes |       jdk-11.0.20+8_adopt|
+|    ppc64le|        linux |  07-20-2023 |               7/1 |        Yes |       jdk-11.0.20+8_adopt|
+|        x64|          mac |  07-20-2023 |               2/1 |        Yes |       jdk-11.0.20+8_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+Release tag: jdk-17.0.8+7_adopt on Tue Jul 18 20:42:21 UTC 2023 
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|      windows |  07-20-2023 |               2/1 |        Yes |        jdk-17.0.8+7_adopt|
+|        x64|          mac |  07-20-2023 |               2/1 |        Yes |        jdk-17.0.8+7_adopt|
+|        x64|        linux |  07-20-2023 |               2/1 |        Yes |        jdk-17.0.8+7_adopt|
+|    aarch64|          mac |  07-20-2023 |               2/1 |        Yes |        jdk-17.0.8+7_adopt|
+|    ppc64le|        linux |  07-20-2023 |               7/1 |        Yes |        jdk-17.0.8+7_adopt|
+|    aarch64|        linux |  07-20-2023 |               2/1 |        Yes |        jdk-17.0.8+7_adopt|
+
+On-Time 6(100%)  Late: 0(0%)
+
+---
+
+
+
+</details>
+
 <details><summary>April 2023</summary>
 
 
