@@ -1,1 +1,0 @@
-This page has been moved to https://adoptium.net/docs/logo-styleguide/
