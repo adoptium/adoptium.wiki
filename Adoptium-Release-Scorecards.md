@@ -720,6 +720,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
+| Jul 2023 | x |  56 |  x |
 | Apr 2023 | 4 | 55 | -51 |
 | Mar 2023 |0 | 27 | -27|
 | Jan 2023 |13 | 49 | -36|
