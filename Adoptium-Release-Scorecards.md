@@ -1,18 +1,18 @@
 ### Scorecards for Past Releases
 
-Scorecards calculated in an automated way using Github and Adoptium API calls (as opposed to the manual tracking which used the manual launch of the pipeline as the starting time rather than when the tag was available in our github mirror and manual tracking also discounted weekends).
+Scorecards are calculated in an automated way using Github and Adoptium API calls (as opposed to the manual tracking which used the manual launch of the pipeline as the starting time rather than when the tag was available in our GitHub mirror and manual tracking also discounted weekends).
 
 Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
-<details><summary>July 2023 (in progress) </summary>
+<details><summary>July 2023</summary>
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u382  | On-Time 7(87%)  Late: 1(12%)  |  x |  8 | arm_linux delays, only 1 viable machine is down | 
-| jdk-11.0.20  |  On-Time 10(100%)  Late: 0(0%) | x  | 19 | missing AIX / harfbuzz |
-| jdk-17.0.8 |  On-Time 10(100%)  Late: 0(0%) | x  | 23 | missing AIX / harfbuzz|
+| jdk8u382  | On-Time 7(63%)  Late: 4(36%)  |  16 |  8 | arm_linux delays, only 1 viable machine is down | 
+| jdk-11.0.20  |  On-Time 10(100%)  Late: 0(0%) | 0  | 19 | AIX parked due to upstream harfbuzz |
+| jdk-17.0.8 |  On-Time 10(100%)  Late: 0(0%) | 0  | 23 | AIX parked due to upstream harfbuzz |
 | jdk-20.0.2  |  On-Time 5(83%)  Late: 1(16%) | 1  | 6 |  |
 
 ---
@@ -33,8 +33,11 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 |        x32|      windows |  07-25-2023 |               7/5 |        Yes |        jdk8u382-b05_adopt|
 |        x64| alpine-linux |  07-25-2023 |               7/5 |        Yes |        jdk8u382-b05_adopt|
 |        x64|      solaris |  07-26-2023 |               7/6 |        Yes |        jdk8u382-b05_adopt|
+|    sparcv9|      solaris |  07-31-2023 |              7/11 |         No |        jdk8u382-b05_adopt|
+|        arm|        linux |  08-01-2023 |              7/12 |         No | jdk8u382-b05-aarch32-20230719_adopt|
+|      ppc64|          aix |  08-03-2023 |              7/14 |         No |        jdk8u382-b05_adopt|
 
-On-Time 7(87%)  Late: 1(12%)
+On-Time 7(63%)  Late: 4(36%)
 
 ---
 
@@ -59,7 +62,6 @@ On-Time 7(87%)  Late: 1(12%)
 |      s390x|        linux |  07-25-2023 |               7/6 |        Yes |       jdk-11.0.20+8_adopt|
 
 On-Time 10(100%)  Late: 0(0%)
-
 
 ---
 
@@ -720,7 +722,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
-| Jul 2023 | x |  56 |  x |
+| Jul 2023 | 17 |  56 |  -39 |
 | Apr 2023 | 4 | 55 | -51 |
 | Mar 2023 |0 | 27 | -27|
 | Jan 2023 |13 | 49 | -36|
