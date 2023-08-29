@@ -48,7 +48,7 @@ Legacy example from Java 1.8.0 where the version number did not change with upda
 
 Example dictionary definitions as defined by http://csrc.nist.gov/publications/nistir/ir7697/NISTIR-7697-CPE-Dictionary.pdf
 
-```
+```xml
   <cpe-item name="cpe:/a:eclipse:temurin:17.0.8">
     <title xml:lang="en-US">Eclipse Temurin 17.0.8+7</title>
     <references>
