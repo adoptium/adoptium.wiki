@@ -62,7 +62,7 @@ The format of the file comprises a set of `<cpe-item>`s contained in a `<cpe-lis
 
 ```
 
-An example Temurin CPE dictionary definition includes
+An example Temurin CPE directory definition includes
  - name: the URL including the OpenJDK version number.
  - title: the Temurin title including the full build description.
  - Version link: to the GitHub release tag.
@@ -87,3 +87,15 @@ An example Temurin CPE dictionary definition includes
  - The title would be "Eclipse Temurin " + the substring of the release name following the "jdk-" and preceding the first "+".
   - For JDK8 it will be different, as the version is static "1.8.0" with the update field being the release name following "jdk8u".
   - Ideally this would just be, for example, "u302", however, we have had some respins that result in new releases so will need to extend this to include the build number when the string includes a "." since that is where we annotated the respin identifier, e.g. "jdk8u302-b08.1" becomes "u302-b08.1".
+
+### NIST Directory API
+
+Once accepted, the Temurin CPEs will be findable via the NIST directory search API, using queries such as
+
+```html
+https://services.nvd.nist.gov/rest/json/cpes/1.0?cpeMatchString=cpe:2.3:a:eclipse:temurin
+```
+and
+```html
+https://services.nvd.nist.gov/rest/json/cpes/1.0?cpeMatchString=cpe:2.3:a:eclipse:temurin:17.0.8
+```
