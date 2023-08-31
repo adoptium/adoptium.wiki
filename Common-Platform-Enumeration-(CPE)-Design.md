@@ -83,7 +83,7 @@ An example Temurin CPE dictionary definition includes
 
 ### Implementation notes
 
- - Describe [full list of GA releases](curl -X 'GET' 'https://api.adoptium.net/v3/info/release_names?release_type=ga&page_size=20' -H 'accept: application/json') available from the Adoptium API. Will require multiple page requests to get them all.
+ - Describe [full list of GA releases](https://api.adoptium.net/v3/info/release_names?release_type=ga&page=0&page_size=20) available from the Adoptium API. NOTE this API call will require multiple page requests to get them all.
  - The title would be "Eclipse Temurin " + the substring of the release name following the "jdk-" and preceding the first "+".
   - For JDK8 it will be different, as the version is static "1.8.0" with the update field being the release name following "jdk8u".
-  - Ideally this would just be, for example, "u302", however, we have had some respins that result in new releases so will need to extend this to include the build number when the string includes a "." since that is where we annotated the respin identifier, e.g. "jdk8u302-b08.1" becomes "u302-b08.1"
+  - Ideally this would just be, for example, "u302", however, we have had some respins that result in new releases so will need to extend this to include the build number when the string includes a "." since that is where we annotated the respin identifier, e.g. "jdk8u302-b08.1" becomes "u302-b08.1".
