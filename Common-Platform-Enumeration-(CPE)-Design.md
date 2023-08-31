@@ -45,17 +45,45 @@ Legacy example from Java 1.8.0 where the version number did not change with upda
 | Target HW | * |
 | Other | * |
 
+## CPE Directory Submission
 
-Example dictionary definitions as defined by http://csrc.nist.gov/publications/nistir/ir7697/NISTIR-7697-CPE-Dictionary.pdf
+The CPEs are submitted to the CPE directory via an XML file listing each product entry. The format of the directory is defined by [NIST IR 7697](http://csrc.nist.gov/publications/nistir/ir7697/NISTIR-7697-CPE-Dictionary.pdf).
+
+The format of the file comprises a set of `<cpe-item>`s contained in a `<cpe-list>`as follows (pseudo code):
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<cpe-list xmlns:config="http://scap.nist.gov/schema/configuration/0.1" xmlns="http://cpe.mitre.org/dictionary/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlnsscap-core="http://scap.nist.gov/schema/scap-core/0.3" xmlns:cpe-23="http://scap.nist.gov/schema/cpe-extension/2.3" xmlns:ns6="http://scap.nist.gov/schema/scap-core/0.1" xmlns:meta="http://scap.nist.gov/schema/cpe-dictionary-metadata/0.2" xsi:schemaLocation="http://scap.nist.gov/schema/cpe-extension/2.3 https://scap.nist.gov/schema/cpe/2.3/cpe-dictionary-extension_2.3.xsd http://cpe.mitre.org/dictionary/2.0 https://scap.nist.gov/schema/cpe/2.3/cpe-dictionary_2.3.xsd http://scap.nist.gov/schema/cpe-dictionary-metadata/0.2 https://scap.nist.gov/schema/cpe/2.1/cpe-dictionary-metadata_0.2.xsd http://scap.nist.gov/schema/scap-core/0.3 https://scap.nist.gov/schema/nvd/scap-core_0.3.xsd http://scap.nist.gov/schema/configuration/0.1 https://scap.nist.gov/schema/nvd/configuration_0.1.xsd http://scap.nist.gov/schema/scap-core/0.1 https://scap.nist.gov/schema/nvd/scap-core_0.1.xsd">
+
+  <cpe-item>
+    ...
+  </cpe-item>
+
+</cpe-list>
+
+```
+
+An example Temurin CPE dictionary definition includes
+ - name: the URL including the OpenJDK version number.
+ - title: the Temurin title including the full build description.
+ - Version link: to the GitHub release tag.
+ - Website and Vendor: Static values to the Adoptium and the Eclipse Foundation websites.
+ - cpe23 URL: as defined above.
 
 ```xml
   <cpe-item name="cpe:/a:eclipse:temurin:17.0.8">
     <title xml:lang="en-US">Eclipse Temurin 17.0.8+7</title>
     <references>
-      <reference href="https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.8%2B7">VERSION</reference>
-      <reference href="https://www.adoptium.net/temurin">WEBSITE</reference>
-      <reference href="https://www.eclipse.org/">VENDOR</reference>
+      <reference href="https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.8%2B7">artefacts</reference>
+      <reference href="https://www.adoptium.net/temurin">website</reference>
+      <reference href="https://www.eclipse.org/">vendor</reference>
     </references>
     <cpe-23:cpe23-item name="cpe:2.3:a:eclipse:temurin:17.0.8:*:*:*:*:*:*:*"/>
   </cpe-item>
 ```
+
+### Implementation notes
+
+ - Describe [full list of GA releases](curl -X 'GET' 'https://api.adoptium.net/v3/info/release_names?release_type=ga&page_size=20' -H 'accept: application/json') available from the Adoptium API. Will require multiple page requests to get them all.
+ - The title would be "Eclipse Temurin " + the substring of the release name following the "jdk-" and preceding the first "+".
+  - For JDK8 it will be different, as the version is static "1.8.0" with the update field being the release name following "jdk8u".
+  - Ideally this would just be, for example, "u302", however, we have had some respins that result in new releases so will need to extend this to include the build number when the string includes a "." since that is where we annotated the respin identifier, e.g. "jdk8u302-b08.1" becomes "u302-b08.1"
