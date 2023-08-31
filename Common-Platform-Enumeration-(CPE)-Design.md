@@ -73,7 +73,7 @@ An example Temurin CPE directory definition includes
   <cpe-item name="cpe:/a:eclipse:temurin:17.0.8">
     <title xml:lang="en-US">Eclipse Temurin 17.0.8+7</title>
     <references>
-      <reference href="https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.8%2B7">artefacts</reference>
+      <reference href="https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.8%2B7">artifacts</reference>
       <reference href="https://www.adoptium.net/temurin">website</reference>
       <reference href="https://www.eclipse.org/">vendor</reference>
     </references>
