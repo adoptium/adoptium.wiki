@@ -8,7 +8,7 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 <details><summary>October 2023</summary>
 
-OCTLAv4 delays in getting TCK material for JDK21 needs to be accounted for manually in the scorecards.
+OCTLAv4 delays in getting TCK material for JDK21 (received October 9th, so completing September release during release prep week for October.
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
@@ -130,6 +130,31 @@ On-Time 3(42%)  Late: 4(57%)
 </details>
 
 <details><summary>September 2023</summary>
+
+Due to delays in getting TCK material (required legal work to gain access to OCTLAv4), we only received access to JDK21 material on October 9th.  Adding a column below, to account for that delay in terms of "elements outside of our control" towards achieving our release targets.
+
+| Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
+| --- | --- | --- | --- | --- |
+| jdk-21-ga  |  On-Time 6(86%) Late: 1(14%) **Adjusted** | 1  | 13 | TCK access received Oct 9th due to new OCTLAv4 agreement |
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|                 jdk-21-ga| Wed Aug  9 20:19:41 UTC 2023 | Tue Sep 19 19:41:37 UTC 2023 |               -40 |
+|           jdk-21+35_adopt| Thu Aug 10 16:08:14 UTC 2023 | Thu Aug 10 16:08:14 UTC 2023 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time | Days to release adjusted 10-09-2023 TCK access |                     RTAG|
+|        ---|          --- |         --- |               --- |        --- |     --- |               ---|
+|        x64|        linux |  10-10-2023 |              2/60 |         No |      1   |  jdk-21+35_adopt|
+|    aarch64|        linux |  10-10-2023 |              2/60 |         No |      1   |  jdk-21+35_adopt|
+|        x64| alpine-linux |  10-10-2023 |              7/60 |         No |      1   |  jdk-21+35_adopt|
+|        x64|          mac |  10-11-2023 |              2/61 |         No |      2   |  jdk-21+35_adopt|
+|        x64|      windows |  10-11-2023 |              2/61 |         No |      2   |  jdk-21+35_adopt|
+|    aarch64| alpine-linux |  10-11-2023 |              7/61 |         No |      2   |  jdk-21+35_adopt|
+|    aarch64|          mac |  10-12-2023 |              2/62 |         No |      3   |  jdk-21+35_adopt|
+
+On-Time 0(0%)  Late: 7(100%)
+<br/>On-Time 6(86%) Late: 1(14%) Adjusted to TCK access 
 
 </details>
 
