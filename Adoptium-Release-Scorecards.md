@@ -8,7 +8,7 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 <details><summary>October 2023</summary>
 
-OCTLAv4 delays in getting TCK material for JDK21 (received October 9th, so completing September release during release prep week for October.
+OCTLAv4 delays in getting TCK material for JDK21 (received October 9th, so completing September release during release prep week for October).
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
