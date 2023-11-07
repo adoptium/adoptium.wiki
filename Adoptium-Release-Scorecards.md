@@ -12,10 +12,10 @@ OCTLAv4 delays in getting TCK material for JDK21 (received October 9th, so compl
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u392  | On-Time 4(40%)  Late: 6(60%)  |  x|  x |   | 
-| jdk-11.0.21  |  On-Time 7(70%)  Late: 3(30%)  | x  | x |  |
-| jdk-17.0.9 |  On-Time 7(x%)  Late: 4(x%) | x  | x | Win64 and Win32 rebuilds required  |
-| jdk-21.0.1  |  On-Time 3(x%)  Late: 5(x%) | x  | x | Win64 rebuild required |
+| jdk8u392  | On-Time 4(40%)  Late: 6(60%)  |  19 |  7 |  | 
+| jdk-11.0.21  |  On-Time 7(70%)  Late: 3(30%)  | 7  | 17 |  |
+| jdk-17.0.9 |  On-Time 7(64%)  Late: 4(36%) | 13  | 11 | Win64 and Win32 rebuilds required  |
+| jdk-21.0.1  |  On-Time 3(38%)  Late: 5(62%) | 19  | 5 | Win64 rebuild required |
 
 ---
 |                       Tag|               Tagged Date |       Commit Date |              Days |
@@ -874,6 +874,8 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
+| Oct 2023 | 58 | 40 | 18 |
+| Sep 2023 *adjusted for OCTLAv4 delay | 1 | 13 | -12 |
 | Jul 2023 | 17 |  56 |  -39 |
 | Apr 2023 | 4 | 55 | -51 |
 | Mar 2023 |0 | 27 | -27|
