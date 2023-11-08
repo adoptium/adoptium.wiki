@@ -2,26 +2,26 @@
 This is a simple listing of various forms of sharing by Adoptium contributors relating to Adoptium and its sub-projects.
 
 ### 1Q
-1Q Lightning talks:
+#### 1Q Lightning talks
 - Jan: Adoptium Program Plan for 2023
 - Feb: January 2023 Release Highlights
 - Feb: Asciidoc Talk using Installer PR as an Example
 - Mar: Adoptium Infrastructure Map
 
-1Q Blog posts:
+#### 1Q Blog posts
 - Jan: [Eclipse Temurin 8u362, 11.0.18, 17.0.6 and 19.0.2 Available](https://adoptium.net/blog/2023/01/eclipse-temurin-8u362-11018-1706-and-1902-available/)
 - Mar: [Adoptium Infrastructure Management With Nagios](https://adoptium.net/blog/2023/03/adoptium-infrastructure-management-with-nagios/)
 ### 2Q
-2Q Lightning talks:
+#### 2Q Lightning talks
 - Apr: 1Q 2023 Program Plan Review
 - May: SLSA, What's Changed in Version 1.0
 
-2Q Blog posts:
+#### 2Q Blog posts
 - May: [Eclipse Temurin 8u372, 11.0.19, 17.0.7 and 20.0.1 Available](https://adoptium.net/blog/2023/05/eclipse-temurin-8u372-11019-1707-and-2001-available/)
 - Jun: [Adoptium Automated Deployment Of Nagios](https://adoptium.net/blog/2023/06/adoptium-automated-deployment-of-nagios/)
 
 ### 3Q
-3Q Blog posts:
+#### 3Q Blog posts
 - Jul: [AdoptOpenJDK.jfrog.io has been deprecated!](https://adoptium.net/blog/2023/07/adoptopenjdk-jfrog-io-has-been-deprecated/)
 - Jul: [Peeling the Big Onion - Stripping out layers of indirection from test frameworks](https://adoptium.net/blog/2023/07/peeling-the-big-onion/)
 - Aug: [Eclipse Temurin 8u382, 11.0.20, 17.0.8 and 20.0.2 Available](https://adoptium.net/blog/2023/08/eclipse-temurin-8u382-11020-1708-and-2002-available/)
@@ -31,9 +31,9 @@ This is a simple listing of various forms of sharing by Adoptium contributors re
 - Sep: [Reproducible Comparison Builds](https://adoptium.net/blog/2023/09/Reproducible-Comparison-Builds/)
 
 ### 4Q
-4Q Lightning talks
+#### 4Q Lightning talks
 
-4Q Blog posts
+#### 4Q Blog posts
 
 #### 4Q Conference presentations
 - Oct: Java community day / AQAvit Open Test strategy / Longyu Zhang
