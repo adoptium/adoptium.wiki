@@ -15,6 +15,7 @@ This is a simple listing of various forms of sharing by Adoptium contributors re
 #### 2Q Lightning talks
 - Apr: 1Q 2023 Program Plan Review
 - May: SLSA, What's Changed in Version 1.0
+- Jun: Automated Deployment Of Nagios
 
 #### 2Q Blog posts
 - May: [Eclipse Temurin 8u372, 11.0.19, 17.0.7 and 20.0.1 Available](https://adoptium.net/blog/2023/05/eclipse-temurin-8u372-11019-1707-and-2001-available/)
