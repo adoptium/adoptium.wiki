@@ -22,6 +22,9 @@ This is a simple listing of various forms of sharing by Adoptium contributors re
 - Jun: [Adoptium Automated Deployment Of Nagios](https://adoptium.net/blog/2023/06/adoptium-automated-deployment-of-nagios/)
 
 ### 3Q
+#### 3Q Lightning talks
+- Aug: Wazuh SIEM Demo & Overview
+
 #### 3Q Blog posts
 - Jul: [AdoptOpenJDK.jfrog.io has been deprecated!](https://adoptium.net/blog/2023/07/adoptopenjdk-jfrog-io-has-been-deprecated/)
 - Jul: [Peeling the Big Onion - Stripping out layers of indirection from test frameworks](https://adoptium.net/blog/2023/07/peeling-the-big-onion/)
