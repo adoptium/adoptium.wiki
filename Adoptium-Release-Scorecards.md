@@ -145,13 +145,13 @@ Due to delays in getting TCK material (required legal work to gain access to OCT
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time | Days to release adjusted 10-09-2023 TCK access |                     RTAG|
 |        ---|          --- |         --- |               --- |        --- |     --- |               ---|
-|        x64|        linux |  10-10-2023 |              2/60 |         No |      1   |  jdk-21+35_adopt|
-|    aarch64|        linux |  10-10-2023 |              2/60 |         No |      1   |  jdk-21+35_adopt|
-|        x64| alpine-linux |  10-10-2023 |              7/60 |         No |      1   |  jdk-21+35_adopt|
-|        x64|          mac |  10-11-2023 |              2/61 |         No |      2   |  jdk-21+35_adopt|
-|        x64|      windows |  10-11-2023 |              2/61 |         No |      2   |  jdk-21+35_adopt|
-|    aarch64| alpine-linux |  10-11-2023 |              7/61 |         No |      2   |  jdk-21+35_adopt|
-|    aarch64|          mac |  10-12-2023 |              2/62 |         No |      3   |  jdk-21+35_adopt|
+|        x64|        linux |  10-10-2023 |              2/22 |         No |      1   |  jdk-21+35_adopt|
+|    aarch64|        linux |  10-10-2023 |              2/22 |         No |      1   |  jdk-21+35_adopt|
+|        x64| alpine-linux |  10-10-2023 |              7/22 |         No |      1   |  jdk-21+35_adopt|
+|        x64|          mac |  10-11-2023 |              2/23 |         No |      2   |  jdk-21+35_adopt|
+|        x64|      windows |  10-11-2023 |              2/23 |         No |      2   |  jdk-21+35_adopt|
+|    aarch64| alpine-linux |  10-11-2023 |              7/23 |         No |      2   |  jdk-21+35_adopt|
+|    aarch64|          mac |  10-12-2023 |              2/24 |         No |      3   |  jdk-21+35_adopt|
 
 On-Time 0(0%)  Late: 7(100%)
 <br/>On-Time 6(86%) Late: 1(14%) Adjusted to TCK access 
