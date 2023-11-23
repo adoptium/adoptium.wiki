@@ -4,6 +4,7 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
+| Nov 22, 2023 | 30 000 foot view of Adoptium Release Activities | [30000ftViewOfAdoptiumReleases.pdf](https://github.com/adoptium/adoptium/files/13450237/30000ftViewOfAdoptiumReleases.pdf) | [recording](https://youtu.be/-yiYciabf9A)
 | May 17, 2023 | SLSA, What's Changed in Version 1.0 | [SLSA_WhatsChangedInV1.0.pdf](https://github.com/adoptium/adoptium/files/11507635/SLSA_WhatsChangedInV1.0.pdf) | [recording](https://youtu.be/uLXzyutZEmQ)
 | Apr 26, 2023 | 1Q 2023 Program Plan Review | [1Q2023_Adoptium_Program_Plan_Review.pdf](https://github.com/adoptium/adoptium/files/11334970/2023Q1_Adoptium.Program.plan_By.Quarter_Community.Call.pdf) | [recording](https://youtu.be/y9wZeKrWFyE)
 | Mar 15, 2023 | Adoptium Infrastructure Map | [AdoptiumInfrastructureMapMiro.pdf](https://github.com/adoptium/adoptium/files/10986266/AdoptiumInfrastructureMapMiro.pdf) [AdoptiumInfrastructureMapSlides.pdf](https://github.com/adoptium/adoptium/files/10986267/AdoptiumInfrastructureMapSlides.pdf) |[recording](https://youtu.be/4IQiS0TUYxU) |
