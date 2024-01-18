@@ -6,6 +6,12 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
+<details><summary>January 2024</summary>
+
+WIP
+
+</details>
+
 <details><summary>October 2023</summary>
 
 OCTLAv4 delays in getting TCK material for JDK21 (received October 9th, so completing September release during release prep week for October).
@@ -874,6 +880,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | --- | --- | --- |
+| Jan 2024 | TBD | TBD | TBD |
 | Oct 2023 | 58 | 40 | 18 |
 | Sep 2023 *OCTLAv4 adjustment | 1 | 13 | -12 |
 | Jul 2023 | 17 |  56 |  -39 |
