@@ -9,6 +9,92 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 <details><summary>January 2024</summary>
 
 WIP
+| Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
+| --- | --- | --- | --- | --- |
+| jdk8u402  | On-Time 4(x%)  Late: x(x%)  |    |    |  | 
+| jdk-11.0.22  |  On-Time 7(x%)  Late: 1(x%)  |    |   | x64 and aarch64 mac respins required |
+| jdk-17.0.10 |  On-Time 8(x%)  Late: 0(x%) |    |   |    |
+| jdk-21.0.2  |  On-Time 4(x%)  Late: 1(x%) |    |   |  |
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u402-ga| Thu Jan 11 01:53:23 UTC 2024 | Wed Jan 17 01:35:04 UTC 2024 |                -5 |
+|        jdk8u402-b06_adopt| Wed Jan 17 01:14:12 UTC 2024 | Wed Jan 17 01:14:12 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-19-2024 |               2/2 |        Yes |        jdk8u402-b06_adopt|
+|    ppc64le|        linux |  01-19-2024 |               7/2 |        Yes |        jdk8u402-b06_adopt|
+|        x64|      windows |  01-19-2024 |               2/2 |        Yes |        jdk8u402-b06_adopt|
+|        x64|          mac |  01-19-2024 |               2/2 |        Yes |        jdk8u402-b06_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.22-ga| Tue Jan  9 21:19:49 UTC 2024 | Tue Jan  9 21:21:18 UTC 2024 |                 0 |
+|       jdk-11.0.22+7_adopt| Tue Jan 16 22:07:11 UTC 2024 | Tue Jan 16 22:07:11 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-18-2024 |               2/1 |        Yes |       jdk-11.0.22+7_adopt|
+|    aarch64|          mac |  01-18-2024 |               2/1 |        Yes |       jdk-11.0.22+7_adopt|
+|        x64|      windows |  01-18-2024 |               2/1 |        Yes |       jdk-11.0.22+7_adopt|
+|    aarch64|        linux |  01-19-2024 |               2/2 |        Yes |       jdk-11.0.22+7_adopt|
+|        x64| alpine-linux |  01-19-2024 |               7/2 |        Yes |       jdk-11.0.22+7_adopt|
+|        x32|      windows |  01-19-2024 |               7/2 |        Yes |       jdk-11.0.22+7_adopt|
+|    ppc64le|        linux |  01-22-2024 |               7/5 |        Yes |       jdk-11.0.22+7_adopt|
+|    aarch64|          mac |  01-22-2024 |               2/5 |         No |       jdk-11.0.22+7_adopt|
+
+On-Time 7(87.5%)  Late: 1(12.5%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.10-ga| Tue Jan  9 21:18:15 UTC 2024 | Tue Jan  9 21:22:10 UTC 2024 |                 0 |
+|       jdk-17.0.10+7_adopt| Tue Jan 16 22:42:11 UTC 2024 | Tue Jan 16 22:42:11 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  01-17-2024 |               2/0 |        Yes |       jdk-17.0.10+7_adopt|
+|    aarch64|          mac |  01-18-2024 |               2/1 |        Yes |       jdk-17.0.10+7_adopt|
+|        x64|      windows |  01-18-2024 |               2/1 |        Yes |       jdk-17.0.10+7_adopt|
+|        x64|        linux |  01-18-2024 |               2/1 |        Yes |       jdk-17.0.10+7_adopt|
+|    aarch64|        linux |  01-18-2024 |               2/1 |        Yes |       jdk-17.0.10+7_adopt|
+|        x64| alpine-linux |  01-19-2024 |               7/2 |        Yes |       jdk-17.0.10+7_adopt|
+|    ppc64le|        linux |  01-19-2024 |               7/2 |        Yes |       jdk-17.0.10+7_adopt|
+|        x32|      windows |  01-22-2024 |               7/5 |        Yes |       jdk-17.0.10+7_adopt|
+
+On-Time 8(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.2-ga| Tue Jan 16 16:19:00 UTC 2024 | Tue Jan 16 18:11:46 UTC 2024 |                 0 |
+|       jdk-21.0.2+13_adopt| Tue Jan 16 23:09:10 UTC 2024 | Tue Jan 16 23:09:11 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  01-18-2024 |               2/1 |        Yes |       jdk-21.0.2+13_adopt|
+|    aarch64|          mac |  01-18-2024 |               2/1 |        Yes |       jdk-21.0.2+13_adopt|
+|        x64|        linux |  01-18-2024 |               2/1 |        Yes |       jdk-21.0.2+13_adopt|
+|        x64|      windows |  01-20-2024 |               2/3 |         No |       jdk-21.0.2+13_adopt|
+|    ppc64le|        linux |  01-22-2024 |               7/5 |        Yes |       jdk-21.0.2+13_adopt|
+
+On-Time 4(80%)  Late: 1(20%)
+
+
+
 
 </details>
 
