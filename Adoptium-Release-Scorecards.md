@@ -11,10 +11,10 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 WIP
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u402  | On-Time 4(x%)  Late: x(x%)  |    |    |  | 
-| jdk-11.0.22  |  On-Time 7(x%)  Late: 1(x%)  |    |   | x64 and aarch64 mac respins required |
-| jdk-17.0.10 |  On-Time 8(x%)  Late: 0(x%) |    |   |    |
-| jdk-21.0.2  |  On-Time 4(x%)  Late: 1(x%) |    |   |  |
+| jdk8u402  | On-Time 5(x%)  Late: 1(x%)  |    |    |  | 
+| jdk-11.0.22  |  On-Time 8(x%)  Late: 1(x%)  |    |   | x64 and aarch64 mac respins required |
+| jdk-17.0.10 |  On-Time 9(x%)  Late: 0(x%) |    |   |    |
+| jdk-21.0.2  |  On-Time 6(x%)  Late: 2(x%) |    |   |  |
 
 ---
 
