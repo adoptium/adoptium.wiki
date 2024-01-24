@@ -11,10 +11,10 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 WIP
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u402  | On-Time 5(x%)  Late: 1(x%)  | 3   |  7  |  | 
-| jdk-11.0.22  |  On-Time 8(x%)  Late: 1(x%)  |  3  | 16  | x64 and aarch64 mac respins required |
-| jdk-17.0.10 |  On-Time 9(x%)  Late: 0(x%) |   0 | 19  |    |
-| jdk-21.0.2  |  On-Time 6(x%)  Late: 2(x%) |  5  | 9  |  |
+| jdk8u402  | On-Time 10(90%)  Late: 1(10%)  | 3   |  9  |  | 
+| jdk-11.0.22  |  On-Time 8(80%)  Late: 2(20%)  |  7  | 17  | x64 and aarch64 mac respins required |
+| jdk-17.0.10 |  On-Time 10(100%)  Late: 0(0%) |   0 | 20  |    |
+| jdk-21.0.2  |  On-Time 8(80%)  Late: 2(20%) |  5  | 9  |  |
 
 ---
 
@@ -60,9 +60,9 @@ On-Time 10(90%)  Late: 1(9%)
 |        arm|        linux |  01-23-2024 |               7/6 |        Yes |       jdk-11.0.22+7_adopt|
 |        x64|          mac |  01-23-2024 |               2/6 |         No |       jdk-11.0.22+7_adopt|
 |      s390x|        linux |  01-23-2024 |               7/6 |        Yes |       jdk-11.0.22+7_adopt|
-|    aarch64|          mac |  01-22-2024 |               2/5 |         No |       jdk-11.0.22+7_adopt|
+|    aarch64|          mac |  01-22-2024 |               2/5 |        respin - No |       jdk-11.0.22+7_adopt|
 
-On-Time 9(x%)  Late: 2(x%)
+On-Time 8(80%)  Late: 2(20%)
 
 
 ---
@@ -981,7 +981,7 @@ _Total days over target_ is the sum of days past the target it took to complete 
 
 | Release | Total Products released | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
 | --- | ---- | --- | --- | --- |
-| Jan 2024 |32 ... TBD | 11 | 51 | -40 |
+| Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
 | Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |
 | Jul 2023 | 37 | 17 |  56 |  -39 |
