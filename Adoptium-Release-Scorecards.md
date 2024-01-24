@@ -6,9 +6,34 @@ Primary platforms target = 2 days, Secondary platforms target = 7 days
 
 ---
 
+<details>
+<summary> Retrospective 'Golf Score' - Compare & Track Progress Across All Releases</summary>
+
+---
+
+_Total days over target_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total days under target_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.  Combining the two, we can then create a succinct metric, 'Days Over minus Days Under' which, like a golf score where **the lower the number, the better we did**.
+
+| Release | Total Products released | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
+| --- | ---- | --- | --- | --- |
+| Jan 2024 |41 | 15 | 65 | -50 |
+| Oct 2023 |36 | 58 | 40 | 18 |
+| Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |
+| Jul 2023 | 37 | 17 |  56 |  -39 |
+| Apr 2023 | 39 | 4 | 55 | -51 |
+| Mar 2023 | 7| 0 | 27 | -27|
+| Jan 2023 |41 | 13 | 49 | -36|
+| Oct 2022| 42 | 260 | 3| 257 |
+| Jul 2022 |42 | 58 |60 | -2|
+| Apr 2022 | 42| 229 |13 |216 |
+| Jan 2022 | 41 | 181 | 30| 151|
+
+_Days Over minus Days Under_ measure, is a generalized measure of how a release went, consider it like a golf score, the smaller the better.  Large positive numbers indicate that the release did not go smoothly.  Negative numbers indicate a smoother release period.  If the overall number becomes sufficiently small (an impressively negative number) consistently for several release periods, it may indicate that it is time to adjust the targets to be harder to achieve (instead of 2 days, move to 1 day, instead of 7 move to 5, and so forth).
+
+</details>
+
+---
 <details><summary>January 2024</summary>
 
-WIP
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
 | jdk8u402  | On-Time 10(90%)  Late: 1(10%)  | 3   |  9  |  | 
@@ -970,29 +995,3 @@ On-Time 1(10%)  Late: 9(90%)
 
 </details>
 
----
-
-<details>
-<summary> Retrospective 'Golf Score' - Compare & Track Progress Across All Releases</summary>
-
----
-
-_Total days over target_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total days under target_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.  Combining the two, we can then create a succinct metric, 'Days Over minus Days Under' which, like a golf score where **the lower the number, the better we did**.
-
-| Release | Total Products released | Total Days Over Target | Total Days Under Target | Days Over minus Days Under |
-| --- | ---- | --- | --- | --- |
-| Jan 2024 |41 | 15 | 65 | -50 |
-| Oct 2023 |36 | 58 | 40 | 18 |
-| Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |
-| Jul 2023 | 37 | 17 |  56 |  -39 |
-| Apr 2023 | 39 | 4 | 55 | -51 |
-| Mar 2023 | 7| 0 | 27 | -27|
-| Jan 2023 |41 | 13 | 49 | -36|
-| Oct 2022| 42 | 260 | 3| 257 |
-| Jul 2022 |42 | 58 |60 | -2|
-| Apr 2022 | 42| 229 |13 |216 |
-| Jan 2022 | 41 | 181 | 30| 151|
-
-_Days Over minus Days Under_ measure, is a generalized measure of how a release went, consider it like a golf score, the smaller the better.  Large positive numbers indicate that the release did not go smoothly.  Negative numbers indicate a smoother release period.  If the overall number becomes sufficiently small (an impressively negative number) consistently for several release periods, it may indicate that it is time to adjust the targets to be harder to achieve (instead of 2 days, move to 1 day, instead of 7 move to 5, and so forth).
-
-</details>
