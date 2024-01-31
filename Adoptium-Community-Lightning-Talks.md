@@ -4,7 +4,7 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
-| Jan 31, 2024 | Playing Golf at Adoptium | | |
+| Jan 31, 2024 | Playing Golf at Adoptium |[Scorecards](https://github.com/adoptium/adoptium/wiki/Adoptium-Release-Scorecards) | [recording](https://youtu.be/RgWb7U9lVew)|
 | Jan 31, 2024 | Adoptium Pillars of Work | [AdoptiumPillarsOfWork.pdf](https://github.com/adoptium/adoptium/files/14114591/AdoptiumPillarsOfWork.pdf)|[recording](https://youtu.be/o-pImuMY7BM) |
 | Jan 31, 2024 | AQAvit Triage using TRSS |  | |
 | Dec 13, 2023 | Build Triage Accelerator demonstration | | [recording](https://youtu.be/IHlWUe0YG0Y) |
