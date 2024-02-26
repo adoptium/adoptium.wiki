@@ -4,3 +4,4 @@ We are utilizing a Google calendar to plan out the content coming out of the pro
 
 - [2024 Content](https://calendar.google.com/calendar/u/0/r/agenda/2024/1/1?cid=MTI5YzA3YzBiMTBiYjBlNmE2N2JkM2U3ODRkYzE5ODA1OWVmMGJmMTkwODBkZDY4MzhjNTZhMDQ3MDM1MWYwZEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) in list form
 
+This is different from the [Adoptium Community Calendar](https://github.com/adoptium/adoptium/wiki/Adoptium-Community-Calendar) which houses the meeting schedule for various public community calls happening throughout the year.
