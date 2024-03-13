@@ -4,6 +4,8 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
+| Mar 13, 2024 | 2024 Adoptium Program Plan overview | [2024 Adoptium Working Group Program Plan Approved.pdf](https://github.com/adoptium/adoptium/files/14590217/2024.Adoptium.Working.Group.Program.Plan.Approved.pdf)
+ | [recording](https://youtu.be/JJu95Wodan8) |
 | Feb, 2024 | 2023 Recap | [Adoptium Progam plan_2023 Recap.pdf](https://github.com/adoptium/adoptium/files/14405696/Adoptium.Program.plan_2023.Recap_v2.pdf) | [recording](https://youtu.be/912_A0a4wDE) |
 | Jan 31, 2024 | Playing Golf at Adoptium |[Scorecards](https://github.com/adoptium/adoptium/wiki/Adoptium-Release-Scorecards) | [recording](https://youtu.be/RgWb7U9lVew)|
 | Jan 31, 2024 | Adoptium Pillars of Work | [AdoptiumPillarsOfWork.pdf](https://github.com/adoptium/adoptium/files/14114591/AdoptiumPillarsOfWork.pdf)|[recording](https://youtu.be/o-pImuMY7BM) |
