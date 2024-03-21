@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Mar 2024 | 11 |   |   |   |
 | Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
 | Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |
@@ -32,6 +33,29 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>March 2024</summary>
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|                 jdk-22-ga| Thu Mar 21 00:00:00 UTC 2024 | Thu Mar 21 00:00:00 UTC 2024 |                 0 |
+|           jdk-22+36_adopt| Thu Mar 21 00:00:00 UTC 2024 | Thu Mar 21 00:00:00 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
+|    aarch64|        linux |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
+|        x64| alpine-linux |  03-20-2024 |               7/0 |        Yes |           jdk-22+36_adopt|
+|    aarch64| alpine-linux |  03-20-2024 |               7/0 |        Yes |           jdk-22+36_adopt|
+|        x64|      windows |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
+|        x64|          mac |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
+|    aarch64|          mac |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
+
+On-Time 7(100%)  Late: 0(0%)
+
+</details>
+
 <details><summary>January 2024</summary>
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
