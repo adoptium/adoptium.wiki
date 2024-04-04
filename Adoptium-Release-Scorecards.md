@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Mar 2024 | 11 |   |   |   |
+| Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
 | Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |
@@ -34,7 +34,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>March 2024 (WIP)</summary>
+<details><summary>March 2024</summary>
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -51,8 +51,12 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |        x64|      windows |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
 |        x64|          mac |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
 |    aarch64|          mac |  03-20-2024 |               2/0 |        Yes |           jdk-22+36_adopt|
+|    ppc64le|        linux |  03-21-2024 |               7/1 |        Yes |           jdk-22+36_adopt|
+|      riscv|        linux |  03-28-2024 |               7/7 |        Yes |           jdk-22+36_adopt|
+|      s390x|        linux |  paused     |               n/a |        n/a |           jdk-22+36_adopt|
+|      ppc64|        aix   |  paused     |               n/a |        n/a |           jdk-22+36_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 9(100%)  Late: 0(0%)  Paused: 2
 
 </details>
 
