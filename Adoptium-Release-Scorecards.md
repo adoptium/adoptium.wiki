@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Apr 2024 | TBD | TBD | TBD | TBD |
 | Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
@@ -33,6 +34,100 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>April 2024 WIP</summary>
+
+| Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
+| --- | --- | --- | --- | --- |
+| jdk8u412  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
+| jdk-11.0.22  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
+| jdk-17.0.10 | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
+| jdk-21.0.2  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u412-ga| Sun Apr  7 02:50:07 UTC 2024 | Wed Apr 17 00:29:09 UTC 2024 |                -9 |
+|        jdk8u412-b08_adopt| Wed Apr 17 01:14:23 UTC 2024 | Wed Apr 17 01:14:23 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-18-2024 |               2/1 |        Yes |        jdk8u412-b08_adopt|
+|        x64|      windows |  04-18-2024 |               2/1 |        Yes |        jdk8u412-b08_adopt|
+|    aarch64|        linux |  04-18-2024 |               2/1 |        Yes |        jdk8u412-b08_adopt|
+
+On-Time 3(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.23-ga| Mon Apr  8 05:38:38 UTC 2024 | Mon Apr  8 05:40:58 UTC 2024 |                 0 |
+|       jdk-11.0.23+9_adopt| Wed Apr 17 05:07:26 UTC 2024 | Wed Apr 17 05:07:26 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-18-2024 |               2/1 |        Yes |       jdk-11.0.23+9_adopt|
+|    aarch64|        linux |  04-18-2024 |               2/1 |        Yes |       jdk-11.0.23+9_adopt|
+|    aarch64|          mac |  04-18-2024 |               2/1 |        Yes |       jdk-11.0.23+9_adopt|
+|        x64|      windows |  04-18-2024 |               2/1 |        Yes |       jdk-11.0.23+9_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.11-ga| Mon Apr  8 06:17:50 UTC 2024 | Mon Apr  8 06:19:18 UTC 2024 |                 0 |
+|       jdk-17.0.11+9_adopt| Wed Apr 17 05:43:04 UTC 2024 | Wed Apr 17 05:43:04 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  04-18-2024 |               2/1 |        Yes |       jdk-17.0.11+9_adopt|
+|    aarch64|          mac |  04-18-2024 |               2/1 |        Yes |       jdk-17.0.11+9_adopt|
+|        x64|          mac |  04-18-2024 |               2/1 |        Yes |       jdk-17.0.11+9_adopt|
+|        x64|        linux |  04-18-2024 |               2/1 |        Yes |       jdk-17.0.11+9_adopt|
+|        x64|      windows |  04-18-2024 |               2/1 |        Yes |       jdk-17.0.11+9_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.3-ga| Mon Apr  8 06:22:11 UTC 2024 | Mon Apr  8 06:23:22 UTC 2024 |                 0 |
+|        jdk-21.0.3+9_adopt| Wed Apr 17 06:10:32 UTC 2024 | Wed Apr 17 06:10:32 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|      windows |  04-18-2024 |               2/1 |        Yes |        jdk-21.0.3+9_adopt|
+|        x64|        linux |  04-18-2024 |               2/1 |        Yes |        jdk-21.0.3+9_adopt|
+|    aarch64|        linux |  04-18-2024 |               2/1 |        Yes |        jdk-21.0.3+9_adopt|
+|    aarch64|          mac |  04-19-2024 |               2/2 |        Yes |        jdk-21.0.3+9_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-22.0.1-ga| Tue Mar 12 10:30:23 UTC 2024 | Wed Apr 17 16:47:21 UTC 2024 |               -36 |
+|        jdk-22.0.1+8_adopt| Wed Apr 17 17:58:20 UTC 2024 | Wed Apr 17 17:58:21 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  04-19-2024 |               2/1 |        Yes |        jdk-22.0.1+8_adopt|
+|        x64|        linux |  04-19-2024 |               2/1 |        Yes |        jdk-22.0.1+8_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+</details>
 
 <details><summary>March 2024</summary>
 
