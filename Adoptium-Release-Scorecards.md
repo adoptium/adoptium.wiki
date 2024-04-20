@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Apr 2024 | TBD | TBD | TBD | TBD |
+| Apr 2024 | 4 | 0 | 3 | -3 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
@@ -39,11 +39,11 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u412  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
-| jdk-11.0.23  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
-| jdk-17.0.11 | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
-| jdk-21.0.3  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
-| jdk-22.0.1  | On-Time x(x%)  Late: x(x%)  | TBD   | TBD  |  | 
+| jdk8u412  | On-Time 4(100%)  Late: 0(0%)  | 0   | 3  |  | 
+| jdk-11.0.23  | On-Time 6(100%)  Late: 0(0%)  | 0   | 9  |  | 
+| jdk-17.0.11 | On-Time 7(100%)  Late: 0(0%)  | 0   | 15  |  | 
+| jdk-21.0.3  | On-Time 5(100%)  Late: 0(0%)  | 0   | 3  |  | 
+| jdk-22.0.1  | On-Time 3(100%)  Late: 0(0%)  | 0   | 3  |  | 
 
 ---
 
