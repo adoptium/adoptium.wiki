@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Apr 2024 WIP | 25 | 0 | 33 | -33 |
+| Apr 2024 WIP | 26 | 0 | 33 | -33 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
@@ -43,7 +43,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 | jdk-11.0.23  | On-Time 6(100%)  Late: 0(0%)  | 0   | 9  |  | 
 | jdk-17.0.11 | On-Time 7(100%)  Late: 0(0%)  | 0   | 15  |  | 
 | jdk-21.0.3  | On-Time 5(100%)  Late: 0(0%)  | 0   | 3  |  | 
-| jdk-22.0.1  | On-Time 3(100%)  Late: 0(0%)  | 0   | 3  |  | 
+| jdk-22.0.1  | On-Time 4(100%)  Late: 0(0%)  | 0   | 3  |  | 
 
 ---
 
@@ -127,13 +127,15 @@ On-Time 5(100%)  Late: 0(0%)
 |        jdk-22.0.1+8_adopt| Wed Apr 17 17:58:20 UTC 2024 | Wed Apr 17 17:58:21 UTC 2024 |                 0 |
 
 
+
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |    aarch64|        linux |  04-19-2024 |               2/1 |        Yes |        jdk-22.0.1+8_adopt|
 |        x64|        linux |  04-19-2024 |               2/1 |        Yes |        jdk-22.0.1+8_adopt|
 |    aarch64|          mac |  04-19-2024 |               2/1 |        Yes |        jdk-22.0.1+8_adopt|
+|        x64|      windows |  04-20-2024 |               2/2 |        Yes |        jdk-22.0.1+8_adopt|
 
-On-Time 3(100%)  Late: 0(0%)
+On-Time 4(100%)  Late: 0(0%)
 
 </details>
 
