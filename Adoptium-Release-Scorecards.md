@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Apr 2024 WIP | 45 | 2 | 90 | -88 |
+| Apr 2024 WIP | 47 | 2 | 93 | -91 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
 | Oct 2023 |36 | 58 | 40 | 18 |
@@ -42,8 +42,8 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 | jdk8u412  | On-Time 8(100%)  Late: 0(0%)  | 0   | 13  | TBD | 
 | jdk-11.0.23  | On-Time 9(100%)  Late: 0(0%)  | 0   | 17  | TBD | 
 | jdk-17.0.11 | On-Time 11(100%)  Late: 0(0%)  | 0   | 26  | -26 | 
-| jdk-21.0.3  | On-Time 10(100%)  Late: 0(0%)  | 0   | 21  | TBD | 
-| jdk-22.0.1  | On-Time 7(87%)  Late: 1(12%)  | 2   | 13  | TBD | 
+| jdk-21.0.3  | On-Time 11(100%)  Late: 0(0%)  | 0   | 22  | TBD | 
+| jdk-22.0.1  | On-Time 8(88%)  Late: 1(11%)  | 2   | 15  | TBD | 
 
 ---
 
@@ -131,8 +131,9 @@ On-Time 11(100%)  Late: 0(0%)
 |    aarch64| alpine-linux |  04-20-2024 |               7/3 |        Yes |        jdk-21.0.3+9_adopt|
 |    ppc64le|        linux |  04-20-2024 |               7/3 |        Yes |        jdk-21.0.3+9_adopt|
 |    riscv64|        linux |  04-22-2024 |               7/5 |        Yes |        jdk-21.0.3+9_adopt|
+|      ppc64|          aix |  04-23-2024 |               7/6 |        Yes |        jdk-21.0.3+9_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
@@ -152,8 +153,9 @@ On-Time 10(100%)  Late: 0(0%)
 |        x64| alpine-linux |  04-20-2024 |               7/3 |        Yes |        jdk-22.0.1+8_adopt|
 |        x64|          mac |  04-22-2024 |               2/4 |         No |        jdk-22.0.1+8_adopt|
 |    riscv64|        linux |  04-22-2024 |               7/5 |        Yes |        jdk-22.0.1+8_adopt|
+|    ppc64le|        linux |  04-23-2024 |               7/5 |        Yes |        jdk-22.0.1+8_adopt|
 
-On-Time 7(87%)  Late: 1(12%)
+On-Time 8(88%)  Late: 1(11%)
 
 </details>
 
