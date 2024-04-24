@@ -146,7 +146,8 @@ On-Time 11(100%)  Late: 0(0%)
 |                       ---|                       --- |               --- |               --- |
 |             jdk-22.0.1-ga| Tue Mar 12 10:30:23 UTC 2024 | Wed Apr 17 16:47:21 UTC 2024 |               -36 |
 |        jdk-22.0.1+8_adopt| Wed Apr 17 17:58:20 UTC 2024 | Wed Apr 17 17:58:21 UTC 2024 |                 0 |
-
+|           jdk-22.0.1.1-ga| Wed Apr 24 00:00:00 UTC 2024 | Wed Apr 24 00:00:00 UTC 2024 |                 0 |
+|      jdk-22.0.1.1+1_adopt| Fri Apr 19 08:46:01 UTC 2024 | Fri Apr 19 08:47:43 UTC 2024 |                 0 |
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
