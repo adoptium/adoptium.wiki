@@ -39,11 +39,11 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u412  | On-Time 11(100%)  Late: 0(0%)  | 0   | 16  | TBD | 
-| jdk-11.0.23  | On-Time 11(100%)  Late: 0(0%)  | 0   | 19  | TBD | 
-| jdk-17.0.11 | On-Time 11(100%)  Late: 0(0%)  | 0   | 26  | -26 | 
-| jdk-21.0.3  | On-Time 11(100%)  Late: 0(0%)  | 0   | 22  | TBD | 
-| jdk-22.0.1  | On-Time 9(90%)  Late: 1(10%)  | 2   | 18  | TBD | 
+| jdk8u412  | On-Time 11(100%)  Late: 0(0%)  | 0   | 16  | | 
+| jdk-11.0.23  | On-Time 11(100%)  Late: 0(0%)  | 0   | 19  | | 
+| jdk-17.0.11 | On-Time 11(100%)  Late: 0(0%)  | 0   | 26  |  | 
+| jdk-21.0.3  | On-Time 11(100%)  Late: 0(0%)  | 0   | 22  | | 
+| jdk-22.0.1  | On-Time 9(90%)  Late: 1(10%)  | 2   | 18  | s390x built from jdk-22.0.1.1+1_adopt tag / patch destined for upstream | 
 
 ---
 
