@@ -4,6 +4,7 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
+| June 5, 2024| State of Java on RISC-V |  | [recording](https://youtu.be/zKZMX570-4w) |
 | May 22, 2024| April 2024 CPU Review | [Adoptium April Release in Review.pdf](https://github.com/adoptium/adoptium/files/15404287/Community.Visible.Lightning.Talk.Adoptium.April.Release.pdf) | [recording](https://youtu.be/N58b0Pipntg) |
 | Mar 13, 2024 | 2024 Adoptium Program Plan overview | [2024 Adoptium Working Group Program Plan Approved.pdf](https://github.com/adoptium/adoptium/files/14590217/2024.Adoptium.Working.Group.Program.Plan.Approved.pdf)| [recording](https://youtu.be/JJu95Wodan8) |
 | Feb 28, 2024 | Adoptium Infrastructure Goals 2024 | [AdoptiumInfrastructurePlan2024.pdf](https://github.com/adoptium/adoptium/files/14874452/AdoptiumInfrastructurePlan2024.pdf) | n/a
