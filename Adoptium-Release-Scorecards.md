@@ -36,6 +36,85 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 <details><summary>July 2024 WIP</summary>
+
+| Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
+| --- | --- | --- | --- | --- |
+| jdk8u422  | WIP  |     |   | | 
+| jdk-11.0.24  | WIP  |     |    | | 
+| jdk-17.0.12 | WIP  |     |    |  | 
+| jdk-21.0.4  | WIP  |     |    | | 
+| jdk-22.0.2  | WIP  |     |    |  | 
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.24-ga| Tue Jul  9 08:41:55 UTC 2024 | Tue Jul 16 08:44:32 UTC 2024 |                -7 |
+|       jdk-11.0.24+8_adopt| Tue Jul 16 22:07:28 UTC 2024 | Tue Jul 16 22:07:28 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-17-2024 |               2/0 |        Yes |       jdk-11.0.24+8_adopt|
+|    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |       jdk-11.0.24+8_adopt|
+|        x64|      windows |  07-18-2024 |               2/1 |        Yes |       jdk-11.0.24+8_adopt|
+|        x64|          mac |  07-18-2024 |               2/1 |        Yes |       jdk-11.0.24+8_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.12-ga| Tue Jul  9 08:19:46 UTC 2024 | Mon Jul 15 20:58:35 UTC 2024 |                -6 |
+|       jdk-17.0.12+7_adopt| Tue Jul 16 21:42:21 UTC 2024 | Tue Jul 16 21:42:21 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-17-2024 |               2/0 |        Yes |       jdk-17.0.12+7_adopt|
+|        x64|          mac |  07-17-2024 |               2/0 |        Yes |       jdk-17.0.12+7_adopt|
+|    aarch64|          mac |  07-17-2024 |               2/0 |        Yes |       jdk-17.0.12+7_adopt|
+|    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |       jdk-17.0.12+7_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.4-ga| Tue Jul  9 08:07:16 UTC 2024 | Tue Jul 16 08:39:31 UTC 2024 |                -7 |
+|        jdk-21.0.4+7_adopt| Tue Jul 16 22:10:05 UTC 2024 | Tue Jul 16 22:10:05 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-17-2024 |               2/0 |        Yes |        jdk-21.0.4+7_adopt|
+|    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk-21.0.4+7_adopt|
+|    aarch64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-21.0.4+7_adopt|
+|        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-21.0.4+7_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-22.0.2-ga| Tue Jun  4 16:47:50 UTC 2024 | Tue Jul 16 19:50:37 UTC 2024 |               -42 |
+|        jdk-22.0.2+9_adopt| Tue Jul 16 21:58:15 UTC 2024 | Tue Jul 16 21:58:15 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-17-2024 |               2/0 |        Yes |        jdk-22.0.2+9_adopt|
+|    aarch64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-22.0.2+9_adopt|
+|        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-22.0.2+9_adopt|
+|    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk-22.0.2+9_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
 </details>
 
 <details><summary>April 2024</summary>
