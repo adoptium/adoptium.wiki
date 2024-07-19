@@ -49,6 +49,21 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
+|               jdk8u422-ga| Fri Jul 19 00:00:00 UTC 2024 | Fri Jul 19 00:00:00 UTC 2024 |                 0 |
+|        jdk8u422-b05_adopt| Wed Jul 17 00:14:20 UTC 2024 | Wed Jul 17 00:14:20 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk8u422-b05_adopt|
+|    aarch64|        linux |  07-19-2024 |               2/2 |        Yes |        jdk8u422-b05_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+--- 
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
 |            jdk-11.0.24-ga| Tue Jul  9 08:41:55 UTC 2024 | Tue Jul 16 08:44:32 UTC 2024 |                -7 |
 |       jdk-11.0.24+8_adopt| Tue Jul 16 22:07:28 UTC 2024 | Tue Jul 16 22:07:28 UTC 2024 |                 0 |
 
@@ -79,8 +94,11 @@ On-Time 6(100%)  Late: 0(0%)
 |    aarch64|          mac |  07-17-2024 |               2/0 |        Yes |       jdk-17.0.12+7_adopt|
 |    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |       jdk-17.0.12+7_adopt|
 |        x64|      windows |  07-18-2024 |               2/1 |        Yes |       jdk-17.0.12+7_adopt|
+|    ppc64le|        linux |  07-19-2024 |               7/2 |        Yes |       jdk-17.0.12+7_adopt|
+|        x64| alpine-linux |  07-19-2024 |               7/2 |        Yes |       jdk-17.0.12+7_adopt|
+|    riscv64|        linux |  07-19-2024 |               7/2 |        Yes |       jdk-17.0.12+7_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 ---
 
@@ -96,8 +114,10 @@ On-Time 5(100%)  Late: 0(0%)
 |    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk-21.0.4+7_adopt|
 |    aarch64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-21.0.4+7_adopt|
 |        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-21.0.4+7_adopt|
+|        x64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-21.0.4+7_adopt|
+|    riscv64|        linux |  07-19-2024 |               7/2 |        Yes |        jdk-21.0.4+7_adopt|
 
-On-Time 4(100%)  Late: 0(0%)
+On-Time 6(100%)  Late: 0(0%)
 
 ---
 
@@ -113,8 +133,10 @@ On-Time 4(100%)  Late: 0(0%)
 |    aarch64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-22.0.2+9_adopt|
 |        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-22.0.2+9_adopt|
 |    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk-22.0.2+9_adopt|
+|    aarch64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-22.0.2+9_adopt|
 
-On-Time 4(100%)  Late: 0(0%)
+On-Time 5(100%)  Late: 0(0%)
+
 
 ---
 
