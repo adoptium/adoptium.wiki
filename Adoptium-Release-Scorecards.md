@@ -59,8 +59,9 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk8u422-b05_adopt|
 |    aarch64|        linux |  07-19-2024 |               2/2 |        Yes |        jdk8u422-b05_adopt|
+|        x64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk8u422-b05_adopt|
 
-On-Time 2(100%)  Late: 0(0%)
+On-Time 3(100%)  Late: 0(0%)
 
 --- 
 
@@ -78,8 +79,9 @@ On-Time 2(100%)  Late: 0(0%)
 |        x64|          mac |  07-18-2024 |               2/1 |        Yes |       jdk-11.0.24+8_adopt|
 |    aarch64|          mac |  07-18-2024 |               2/1 |        Yes |       jdk-11.0.24+8_adopt|
 |        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |       jdk-11.0.24+8_adopt|
+|    ppc64le|        linux |  07-19-2024 |               7/2 |        Yes |       jdk-11.0.24+8_adopt|
 
-On-Time 6(100%)  Late: 0(0%)
+On-Time 7(100%)  Late: 0(0%)
 
 ---
 
@@ -118,8 +120,10 @@ On-Time 8(100%)  Late: 0(0%)
 |        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-21.0.4+7_adopt|
 |        x64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-21.0.4+7_adopt|
 |    riscv64|        linux |  07-19-2024 |               7/2 |        Yes |        jdk-21.0.4+7_adopt|
+|        x64|      windows |  07-19-2024 |               2/2 |        Yes |        jdk-21.0.4+7_adopt|
+|    aarch64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-21.0.4+7_adopt|
 
-On-Time 6(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 ---
 
@@ -136,8 +140,11 @@ On-Time 6(100%)  Late: 0(0%)
 |        x64| alpine-linux |  07-18-2024 |               7/1 |        Yes |        jdk-22.0.2+9_adopt|
 |    aarch64|        linux |  07-18-2024 |               2/1 |        Yes |        jdk-22.0.2+9_adopt|
 |    aarch64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-22.0.2+9_adopt|
+|      ppc64|          aix |  07-19-2024 |               7/2 |        Yes |        jdk-22.0.2+9_adopt|
+|        x64|      windows |  07-19-2024 |               2/2 |        Yes |        jdk-22.0.2+9_adopt|
+|        x64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-22.0.2+9_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 
 ---
