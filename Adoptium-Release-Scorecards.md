@@ -37,6 +37,8 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 ---
 <details><summary>July 2024 WIP</summary>
 
+Notes: We were short-staffed this release with only 4-5 people working on the release for week 1 with RH PTO and a delayed start from MSFT (compared to April where there were ~10 people on release items in week 1).
+
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
 | jdk8u422  | WIP  |     |   | | 
