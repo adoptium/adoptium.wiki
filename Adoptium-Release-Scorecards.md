@@ -35,21 +35,20 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
 <details><summary>July 2024 WIP</summary>
 
 Notes: We were short-staffed this release with only 4-5 people working on the release for week 1 with RH PTO and a delayed start from MSFT (compared to April where there were ~10 people on release items in week 1).
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u422  | WIP On-Time 4(100%)  Late: 0(0%)  |     |   | | 
+| jdk8u422  | WIP On-Time 5(100%)  Late: 0(0%)  |     |   | | 
 | jdk-11.0.24  | WIP On-Time 7(100%)  Late: 0(0%)  |     |    | | 
-| jdk-17.0.12 | WIP On-Time 8(100%)  Late: 0(0%) |     |    |  | 
-| jdk-21.0.4  | WIP On-Time 8(100%)  Late: 0(0%) |     |    | | 
-| jdk-22.0.2  | WIP On-Time 8(100%)  Late: 0(0%) |     |    |  | 
+| jdk-17.0.12 | WIP On-Time 11(100%)  Late: 0(0%) |     |    |  | 
+| jdk-21.0.4  | WIP On-Time 10(100%)  Late: 0(0%) |     |    | | 
+| jdk-22.0.2  | WIP On-Time 10(100%)  Late: 0(0%) |     |    |  | 
 
 ---
-
-<details><summary>Release tag: jdk8u422-ga</summary>
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
