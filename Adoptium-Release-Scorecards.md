@@ -43,10 +43,10 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
 | jdk8u422  | WIP On-Time 7(100%)  Late: 0(0%)  |     |   | | 
-| jdk-11.0.24  | WIP On-Time 10(100%)  Late: 0(0%)  |     |    | | 
-| jdk-17.0.12 | WIP On-Time 12(100%)  Late: 0(0%) |     |    |  | 
+| jdk-11.0.24  | On-Time 11(100%)  Late: 0(0%)  |     |    | | 
+| jdk-17.0.12 | On-Time 12(100%)  Late: 0(0%) |     |    |  | 
 | jdk-21.0.4  | WIP On-Time 10(100%)  Late: 0(0%) |     |    | | 
-| jdk-22.0.2  | WIP On-Time 10(100%)  Late: 0(0%) |     |    |  | 
+| jdk-22.0.2  | On-Time 11(100%)  Late: 0(0%) |     |    |  | 
 
 ---
 
@@ -88,8 +88,9 @@ On-Time 7(100%)  Late: 0(0%)
 |      s390x|        linux |  07-23-2024 |               7/6 |        Yes |       jdk-11.0.24+8_adopt|
 |        x32|      windows |  07-23-2024 |               7/6 |        Yes |       jdk-11.0.24+8_adopt|
 |        arm|        linux |  07-23-2024 |               7/6 |        Yes |       jdk-11.0.24+8_adopt|
+|      ppc64|          aix |  07-23-2024 |               7/6 |        Yes |       jdk-11.0.24+8_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
@@ -159,8 +160,9 @@ On-Time 10(100%)  Late: 0(0%)
 |        x64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-22.0.2+9_adopt|
 |    riscv64|        linux |  07-22-2024 |               7/5 |        Yes |        jdk-22.0.2+9_adopt|
 |      s390x|        linux |  07-22-2024 |               7/5 |        Yes |        jdk-22.0.2+9_adopt|
+|    ppc64le|        linux |  07-23-2024 |               7/6 |        Yes |        jdk-22.0.2+9_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
