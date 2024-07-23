@@ -42,11 +42,11 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u422  | WIP On-Time 7(100%)  Late: 0(0%)  |     |   | | 
-| jdk-11.0.24  | On-Time 11(100%)  Late: 0(0%)  |     |    | | 
-| jdk-17.0.12 | On-Time 12(100%)  Late: 0(0%) |     |    |  | 
-| jdk-21.0.4  | WIP On-Time 10(100%)  Late: 0(0%) |     |    | | 
-| jdk-22.0.2  | On-Time 11(100%)  Late: 0(0%) |     |    |  | 
+| jdk8u422  | WIP On-Time 7(100%)  Late: 0(0%)  |  0   |  5 | | 
+| jdk-11.0.24  | On-Time 11(100%)  Late: 0(0%)  |   0  |  21  | | 
+| jdk-17.0.12 | On-Time 12(100%)  Late: 0(0%) |    0 |  30  |  | 
+| jdk-21.0.4  | WIP On-Time 10(100%)  Late: 0(0%) |  0   |  24  | | 
+| jdk-22.0.2  | On-Time 11(100%)  Late: 0(0%) |   0  |  25  |  | 
 
 ---
 
