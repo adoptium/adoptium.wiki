@@ -42,17 +42,17 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u422  | WIP On-Time 7(100%)  Late: 0(0%)  |  0   |  5 | | 
+| jdk8u422  | WIP On-Time 10(100%)  Late: 0(0%)  |  0   |  5 | | 
 | jdk-11.0.24  | On-Time 11(100%)  Late: 0(0%)  |   0  |  21  | | 
 | jdk-17.0.12 | On-Time 12(100%)  Late: 0(0%) |    0 |  30  |  | 
-| jdk-21.0.4  | WIP On-Time 10(100%)  Late: 0(0%) |  0   |  24  | | 
+| jdk-21.0.4  | On-Time 11(100%)  Late: 0(0%) |  0   |  24  | | 
 | jdk-22.0.2  | On-Time 11(100%)  Late: 0(0%) |   0  |  25  |  | 
 
 ---
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
-|               jdk8u422-ga| Tue Jul 23 00:00:00 UTC 2024 | Tue Jul 23 00:00:00 UTC 2024 |                 0 |
+|               jdk8u422-ga| Wed Jul 24 00:00:00 UTC 2024 | Wed Jul 24 00:00:00 UTC 2024 |                 0 |
 |        jdk8u422-b05_adopt| Wed Jul 17 00:14:20 UTC 2024 | Wed Jul 17 00:14:20 UTC 2024 |                 0 |
 
 
@@ -65,8 +65,11 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 |    ppc64le|        linux |  07-22-2024 |               7/5 |        Yes |        jdk8u422-b05_adopt|
 |        x32|      windows |  07-23-2024 |               7/6 |        Yes |        jdk8u422-b05_adopt|
 |        x64| alpine-linux |  07-23-2024 |               7/6 |        Yes |        jdk8u422-b05_adopt|
+|      ppc64|          aix |  07-24-2024 |               7/7 |        Yes |        jdk8u422-b05_adopt|
+|        arm|        linux |  07-24-2024 |               7/7 |        Yes | jdk8u422-b05-aarch32-20240718_adopt|
+|    sparcv9|      solaris |  07-24-2024 |               7/7 |        Yes |        jdk8u422-b05_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 10(100%)  Late: 0(0%)
 
 --- 
 
@@ -137,8 +140,9 @@ On-Time 12(100%)  Late: 0(0%)
 |    aarch64|          mac |  07-19-2024 |               2/2 |        Yes |        jdk-21.0.4+7_adopt|
 |    ppc64le|        linux |  07-22-2024 |               7/5 |        Yes |        jdk-21.0.4+7_adopt|
 |      s390x|        linux |  07-22-2024 |               7/5 |        Yes |        jdk-21.0.4+7_adopt|
+|      ppc64|          aix |  07-24-2024 |               7/7 |        Yes |        jdk-21.0.4+7_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
