@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Jul 2024 | WIP 55 | WIP 0 | WIP 105 | WIP -105 |
+| Jul 2024 | 56 | 2 | 105 | -103 |
 | Apr 2024 | 54 | 2 | 101 | -99 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
@@ -36,13 +36,13 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>July 2024 WIP</summary>
+<details><summary>July 2024</summary>
 
 Notes: We were short-staffed this release with only 4-5 people working on the release for week 1 with RH PTO and a delayed start from MSFT (compared to April where there were ~10 people on release items in week 1).
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u422  | WIP On-Time 10(100%)  Late: 0(0%)  |  0   |  5 | | 
+| jdk8u422  | On-Time 10(90%)  Late: 1(10%)  |  2   |  5 | Respin of x64 macOS required due to signing error | 
 | jdk-11.0.24  | On-Time 11(100%)  Late: 0(0%)  |   0  |  21  | | 
 | jdk-17.0.12 | On-Time 12(100%)  Late: 0(0%) |    0 |  30  |  | 
 | jdk-21.0.4  | On-Time 11(100%)  Late: 0(0%) |  0   |  24  | | 
@@ -52,7 +52,21 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
-|               jdk8u422-ga| Wed Jul 24 00:00:00 UTC 2024 | Wed Jul 24 00:00:00 UTC 2024 |                 0 |
+|               jdk8u422-ga| Sat Jul  6 16:41:38 UTC 2024 | Wed Jul 24 15:35:34 UTC 2024 |               -17 |
+|        jdk8u422-b05_adopt| Wed Jul 17 00:14:20 UTC 2024 | Wed Jul 17 00:14:20 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  07-25-2024 |               2/8 |         No |        jdk8u422-b05_adopt|
+
+On-Time 0(0%)  Late: 1(100%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u422-ga| Sat Jul  6 16:41:38 UTC 2024 | Wed Jul 24 15:35:34 UTC 2024 |               -17 |
 |        jdk8u422-b05_adopt| Wed Jul 17 00:14:20 UTC 2024 | Wed Jul 17 00:14:20 UTC 2024 |                 0 |
 
 
@@ -68,8 +82,9 @@ Notes: We were short-staffed this release with only 4-5 people working on the re
 |      ppc64|          aix |  07-24-2024 |               7/7 |        Yes |        jdk8u422-b05_adopt|
 |        arm|        linux |  07-24-2024 |               7/7 |        Yes | jdk8u422-b05-aarch32-20240718_adopt|
 |    sparcv9|      solaris |  07-24-2024 |               7/7 |        Yes |        jdk8u422-b05_adopt|
+|        x64|      solaris |  07-26-2024 |               7/9 |         No |        jdk8u422-b05_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 10(90%)  Late: 1(9%)
 
 --- 
 
