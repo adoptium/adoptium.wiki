@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Sep 2024 | 11 | 0 | TBD | TBD |
 | Jul 2024 | 56 | 2 | 105 | -103 |
 | Apr 2024 | 54 | 2 | 101 | -99 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
@@ -35,6 +36,13 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+<details><summary>September 2024 WIP</summary>
+
+| Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
+| --- | --- | --- | --- | --- |
+| jdk-23   | On-Time 11(100%)  Late: 0(0%)  |  0   |  TBD |  | 
+
+</details>
 
 <details><summary>July 2024</summary>
 
