@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Sep 2024 | 11 | 0 | TBD | TBD |
+| Sep 2024 | 11 | 0 | 41 | -41 |
 | Jul 2024 | 56 | 2 | 105 | -103 |
 | Apr 2024 | 54 | 2 | 101 | -99 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
@@ -36,11 +36,36 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
-<details><summary>September 2024 WIP</summary>
+<details><summary>September 2024</summary>
+
+The scorecards below were tabulated manually based on several factors including the GA announcement in the [openjdk mailing list](https://mail.openjdk.org/pipermail/jdk-dev/2024-September/009395.html) on Sept 17, 2024 (Tue Sep 17 13:27:49 UTC 2024), the availability of GA TCK material for JDK 23 on Sept 17, 2024 (20:11:00 UTC 2024), the change to the upstream branching strategy for feature releases (described by this [openjdk mailing list statement](https://mail.openjdk.org/pipermail/jdk-dev/2024-March/008834.html)), and the fact that our Adoptium mirror of the upstream update repository (which is only used for CPU releases, not Feature releases, but still contains tag information that could be useful to automate the calculation of these metrics was created after the September release activities completed.  Other notes, this was the first feature release where we had access to EA TCK material, which allowed the team to do dry-runs ahead of receiving the GA-ed TCK material, and definitely improved our delivery times. 
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk-23   | On-Time 11(100%)  Late: 0(0%)  |  0   |  TBD |  | 
+| jdk-23   | On-Time 11(100%)  Late: 0(0%)  |  0   |  41 |  | 
+
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|                 jdk-23-ga| Tue Aug 20 15:57:04 UTC 2024 | Tue Sep 17 13:35:03 UTC 2024 |               -27 |
+|           jdk-23+37 | Tue Sep  17 13:27:49 UTC 2024 (GA announce date) | Tue Sep  17 13:27:49 UTC 2024  |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  09-18-2024 |             2/1 |        Yes |           jdk-23+37 |
+|        x64|      windows |  09-18-2024 |             2/1 |        Yes |           jdk-23+37 |
+|        x64|          mac |  09-18-2024 |             2/1 |        Yes |           jdk-23+37 |
+|    aarch64|        linux |  09-18-2024 |             2/1 |        Yes |           jdk-23+37 |
+|    aarch64|          mac |  09-18-2024 |             2/1 |        Yes |           jdk-23+37 |
+|    ppc64le|        linux |  09-18-2024 |             7/1 |        Yes |           jdk-23+37 |
+|    aarch64| alpine-linux |  09-18-2024 |             7/1 |        Yes |           jdk-23+37 |
+|        x64| alpine-linux |  09-18-2024 |             7/1 |        Yes |           jdk-23+37 |
+|      ppc64|          aix |  09-18-2024 |             7/1 |        Yes |           jdk-23+37 |
+|      s390x|        linux |  09-18-2024 |             7/1 |        Yes |           jdk-23+37 |
+|    riscv64|        linux |  09-18-2024 |             7/1 |        Yes |           jdk-23+37 |
+
+On-Time 11(100%)  Late: 0(0%)
 
 </details>
 
