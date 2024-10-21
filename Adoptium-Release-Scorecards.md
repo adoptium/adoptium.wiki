@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Oct 2024 | WIP | WIP | WIP | WIP |
 | Sep 2024 | 11 | 0 | 41 | -41 |
 | Jul 2024 | 56 | 2 | 105 | -103 |
 | Apr 2024 | 54 | 2 | 101 | -99 |
@@ -36,6 +37,113 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>October 2024 WIP</summary>
+
+Notes: No dry-run done for this release plus 3 people leave for week 2 to speak at OCX.  Several build failures in initial pipelines, a couple of new platforms being added.
+
+| Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
+| --- | --- | --- | --- | --- |
+| jdk8u432  | On-Time 2(xx%)  Late: 1(xx%)  |  WIP   |  WIP |  | 
+| jdk-11.0.25  | On-Time 4(xx%)  Late: 0(xx%)  |   WIP  |  WIP  | | 
+| jdk-17.0.13 | On-Time 5(xx%)  Late: 2(xx%) |    WIP |  WIP  |  | 
+| jdk-21.0.5  | On-Time 7(xx%)  Late: 1(xx%) |  WIP   |  WIP  | | 
+| jdk-23.0.1  | On-Time 5(xx%)  Late: 0(xx%) |   WIP  |  WIP  |  | 
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u432-ga| Sat Oct  5 01:14:08 UTC 2024 | Wed Oct 16 15:13:28 UTC 2024 |               -11 |
+|        jdk8u432-b06_adopt| Wed Oct 16 15:16:02 UTC 2024 | Wed Oct 16 15:16:02 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  10-18-2024 |               2/1 |        Yes |        jdk8u432-b06_adopt|
+|    aarch64|        linux |  10-18-2024 |               2/2 |        Yes |        jdk8u432-b06_adopt|
+|        x64|          mac |  10-21-2024 |               2/4 |         No |        jdk8u432-b06_adopt|
+
+On-Time 2(66%)  Late: 1(33%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.25-ga| Thu Oct 10 14:24:35 UTC 2024 | Thu Oct 10 14:30:30 UTC 2024 |                 0 |
+|       jdk-11.0.25+9_adopt| Tue Oct 15 21:08:56 UTC 2024 | Tue Oct 15 21:08:57 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|      windows |  10-17-2024 |               2/1 |        Yes |       jdk-11.0.25+9_adopt|
+|        x64|        linux |  10-17-2024 |               2/1 |        Yes |       jdk-11.0.25+9_adopt|
+|    aarch64|        linux |  10-17-2024 |               2/1 |        Yes |       jdk-11.0.25+9_adopt|
+|        x64|          mac |  10-18-2024 |               2/2 |        Yes |       jdk-11.0.25+9_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.13-ga| Thu Oct 10 14:01:59 UTC 2024 | Thu Oct 10 14:21:15 UTC 2024 |                 0 |
+|      jdk-17.0.13+11_adopt| Tue Oct 15 21:43:33 UTC 2024 | Tue Oct 15 21:43:33 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  10-17-2024 |               2/1 |        Yes |      jdk-17.0.13+11_adopt|
+|    riscv64|        linux |  10-17-2024 |               7/1 |        Yes |      jdk-17.0.13+11_adopt|
+|        x64| alpine-linux |  10-17-2024 |               7/1 |        Yes |      jdk-17.0.13+11_adopt|
+|        x64|        linux |  10-17-2024 |               2/1 |        Yes |      jdk-17.0.13+11_adopt|
+|        x64|          mac |  10-18-2024 |               2/2 |        Yes |      jdk-17.0.13+11_adopt|
+|        x64|      windows |  10-21-2024 |               2/5 |         No |      jdk-17.0.13+11_adopt|
+|    aarch64|          mac |  10-21-2024 |               2/5 |         No |      jdk-17.0.13+11_adopt|
+
+On-Time 5(71%)  Late: 2(28%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.5-ga| Fri Oct 11 19:42:42 UTC 2024 | Fri Oct 11 19:44:18 UTC 2024 |                 0 |
+|       jdk-21.0.5+11_adopt| Tue Oct 15 21:11:32 UTC 2024 | Tue Oct 15 21:11:32 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  10-16-2024 |               2/0 |        Yes |       jdk-21.0.5+11_adopt|
+|        x64|          mac |  10-16-2024 |               2/0 |        Yes |       jdk-21.0.5+11_adopt|
+|        x64|        linux |  10-16-2024 |               2/0 |        Yes |       jdk-21.0.5+11_adopt|
+|    aarch64| alpine-linux |  10-17-2024 |               7/1 |        Yes |       jdk-21.0.5+11_adopt|
+|        x64| alpine-linux |  10-17-2024 |               7/1 |        Yes |       jdk-21.0.5+11_adopt|
+|    riscv64|        linux |  10-17-2024 |               7/1 |        Yes |       jdk-21.0.5+11_adopt|
+|    aarch64|          mac |  10-18-2024 |               2/2 |        Yes |       jdk-21.0.5+11_adopt|
+|        x64|      windows |  10-21-2024 |               2/5 |         No |       jdk-21.0.5+11_adopt|
+
+On-Time 7(87%)  Late: 1(12%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-23.0.1-ga| Mon Sep 30 05:51:47 UTC 2024 | Wed Oct 16 00:01:19 UTC 2024 |               -15 |
+|       jdk-23.0.1+11_adopt| Wed Oct 16 13:03:29 UTC 2024 | Wed Oct 16 13:03:30 UTC 2024 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  10-17-2024 |               2/1 |        Yes |       jdk-23.0.1+11_adopt|
+|        x64|          mac |  10-18-2024 |               2/2 |        Yes |       jdk-23.0.1+11_adopt|
+|        x64|        linux |  10-18-2024 |               2/2 |        Yes |       jdk-23.0.1+11_adopt|
+|    aarch64|          mac |  10-18-2024 |               2/2 |        Yes |       jdk-23.0.1+11_adopt|
+|        x64| alpine-linux |  10-21-2024 |               7/4 |        Yes |       jdk-23.0.1+11_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+</details>
+
 <details><summary>September 2024</summary>
 
 The scorecards below were tabulated manually based on several factors including the GA announcement in the [openjdk mailing list](https://mail.openjdk.org/pipermail/jdk-dev/2024-September/009395.html) on Sept 17, 2024 (Tue Sep 17 13:27:49 UTC 2024), the availability of GA TCK material for JDK 23 on Sept 17, 2024 (20:11:00 UTC 2024), the change to the upstream branching strategy for feature releases (described by this [openjdk mailing list statement](https://mail.openjdk.org/pipermail/jdk-dev/2024-March/008834.html)), and the fact that our Adoptium mirror of the upstream update repository (which is only used for CPU releases, not Feature releases, but still contains tag information that could be useful to automate the calculation of these metrics was created after the September release activities completed.  Other notes, this was the first feature release where we had access to EA TCK material, which allowed the team to do dry-runs ahead of receiving the GA-ed TCK material, and definitely improved our delivery times. 
