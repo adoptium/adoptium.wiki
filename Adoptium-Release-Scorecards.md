@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Oct 2024 | 39/58 WIP | WIP 18 | WIP 62 | WIP -44 |
+| Oct 2024 | 48/58 WIP | WIP 20 | WIP 65 | WIP -45 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
 | Jul 2024 | 56 | 2 | 105 | -103 |
 | Apr 2024 | 54 | 2 | 101 | -99 |
@@ -44,10 +44,10 @@ Notes: No dry-run done for this release plus 3 people leave for week 2 to speak 
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u432  | On-Time 2(xx%)  Late: 2(xx%)  |  WIP   |  WIP |  | 
-| jdk-11.0.25  | On-Time 7(xx%)  Late: 0(xx%)  |   WIP  |  WIP  | | 
-| jdk-17.0.13 | On-Time 8(xx%)  Late: 2(xx%) |    WIP |  WIP  |  | 
-| jdk-21.0.5  | On-Time 9(xx%)  Late: 1(xx%) |  WIP   |  WIP  | | 
+| jdk8u432  | On-Time 5(xx%)  Late: 2(xx%)  |  WIP   |  WIP |  | 
+| jdk-11.0.25  | On-Time 9(xx%)  Late: 1(xx%)  |   WIP  |  WIP  | | 
+| jdk-17.0.13 | On-Time 10(xx%)  Late: 2(xx%) |    WIP |  WIP  |  | 
+| jdk-21.0.5  | On-Time 10(xx%)  Late: 1(xx%) |  WIP   |  WIP  | | 
 | jdk-23.0.1  | On-Time 7(xx%)  Late: 1(xx%) |   WIP  |  WIP  |  | 
 
 ---
@@ -64,8 +64,11 @@ Notes: No dry-run done for this release plus 3 people leave for week 2 to speak 
 |    aarch64|        linux |  10-18-2024 |               2/2 |        Yes |        jdk8u432-b06_adopt|
 |        x64|          mac |  10-21-2024 |               2/4 |         No |        jdk8u432-b06_adopt|
 |        x64|      windows |  10-21-2024 |               2/5 |         No |        jdk8u432-b06_adopt|
+|    ppc64le|        linux |  10-23-2024 |               7/6 |        Yes |        jdk8u432-b06_adopt|
+|        x32|      windows |  10-23-2024 |               7/6 |        Yes |        jdk8u432-b06_adopt|
+|        x64| alpine-linux |  10-23-2024 |               7/6 |        Yes |        jdk8u432-b06_adopt|
 
-On-Time 2(50%)  Late: 2(50%)
+On-Time 5(71%)  Late: 2(28%)
 
 ---
 
@@ -84,8 +87,11 @@ On-Time 2(50%)  Late: 2(50%)
 |    ppc64le|        linux |  10-21-2024 |               7/5 |        Yes |       jdk-11.0.25+9_adopt|
 |      ppc64|          aix |  10-22-2024 |               7/6 |        Yes |       jdk-11.0.25+9_adopt|
 |      s390x|        linux |  10-22-2024 |               7/6 |        Yes |       jdk-11.0.25+9_adopt|
+|        arm|        linux |  10-23-2024 |               7/7 |        Yes |       jdk-11.0.25+9_adopt|
+|        x64| alpine-linux |  10-23-2024 |               7/7 |        Yes |       jdk-11.0.25+9_adopt|
+|    aarch64|          mac |  10-23-2024 |               2/7 |         No |       jdk-11.0.25+9_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 9(90%)  Late: 1(10%)
 
 ---
 
@@ -107,8 +113,10 @@ On-Time 7(100%)  Late: 0(0%)
 |        arm|        linux |  10-21-2024 |               7/5 |        Yes |      jdk-17.0.13+11_adopt|
 |      ppc64|          aix |  10-21-2024 |               7/5 |        Yes |      jdk-17.0.13+11_adopt|
 |        x64|      windows |  10-22-2024 |               2/6 |         No |      jdk-17.0.13+11_adopt|
+|        x32|      windows |  10-23-2024 |               7/7 |        Yes |      jdk-17.0.13+11_adopt|
+|      s390x|        linux |  10-23-2024 |               7/7 |        Yes |      jdk-17.0.13+11_adopt|
 
-On-Time 8(80%)  Late: 2(20%)
+On-Time 10(83%)  Late: 2(16%)
 
 ---
 
@@ -130,8 +138,9 @@ On-Time 8(80%)  Late: 2(20%)
 |        x64|      windows |  10-21-2024 |               2/5 |         No |       jdk-21.0.5+11_adopt|
 |    ppc64le|        linux |  10-21-2024 |               7/5 |        Yes |       jdk-21.0.5+11_adopt|
 |      ppc64|          aix |  10-22-2024 |               7/6 |        Yes |       jdk-21.0.5+11_adopt|
+|      s390x|        linux |  10-23-2024 |               7/7 |        Yes |       jdk-21.0.5+11_adopt|
 
-On-Time 9(90%)  Late: 1(10%)
+On-Time 10(90%)  Late: 1(9%)
 
 ---
 
@@ -139,7 +148,6 @@ On-Time 9(90%)  Late: 1(10%)
 |                       ---|                       --- |               --- |               --- |
 |             jdk-23.0.1-ga| Mon Sep 30 05:51:47 UTC 2024 | Wed Oct 16 00:01:19 UTC 2024 |               -15 |
 |       jdk-23.0.1+11_adopt| Wed Oct 16 13:03:29 UTC 2024 | Wed Oct 16 13:03:30 UTC 2024 |                 0 |
-
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
