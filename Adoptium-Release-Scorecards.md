@@ -44,7 +44,7 @@ Notes: No dry-run done for this release plus 3 people leave for week 2 to speak 
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u432  | On-Time 6(66%)  Late: 3(33%)  |  6 WIP   |  5 WIP | ppc64_aix broken (upstream [JDK-8342822](https://bugs.openjdk.org/browse/JDK-8342822)) | 
+| jdk8u432  | On-Time 6(66%)  Late: 3(33%)  |  6 WIP   |  5 WIP | ppc64_aix broken upstream [JDK-8342822](https://bugs.openjdk.org/browse/JDK-8342822) | 
 | jdk-11.0.25  | On-Time 9(81%)  Late: 2(18%)  |   6  |  7  | | 
 | jdk-17.0.13 | On-Time 10(83%)  Late: 2(16%) |    7 |  20  |  | 
 | jdk-21.0.5  | On-Time 11(91%)  Late: 1(8%) |  3   |  27  | | 
