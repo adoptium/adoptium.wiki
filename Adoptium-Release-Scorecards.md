@@ -15,9 +15,9 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Oct 2024 | 56/58 WIP | WIP 25 | WIP 66 | WIP -41 |
+| Oct 2024 | 57 | 31 | 66 | -35 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
-| Jul 2024 | 56 | 2 | 105 | -103 |
+| Jul 2024 | 56 | 2 | 105 | -103 (best score)|
 | Apr 2024 | 54 | 2 | 101 | -99 |
 | Mar 2024 | 9 |  0 |  30 | -30  |
 | Jan 2024 |41 | 15 | 65 | -50 |
@@ -27,7 +27,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 | Apr 2023 | 39 | 4 | 55 | -51 |
 | Mar 2023 | 7| 0 | 27 | -27|
 | Jan 2023 |41 | 13 | 49 | -36|
-| Oct 2022| 42 | 260 | 3| 257 |
+| Oct 2022| 42 | 260 | 3| 257 (worst score)|
 | Jul 2022 |42 | 58 |60 | -2|
 | Apr 2022 | 42| 229 |13 |216 |
 | Jan 2022 | 41 | 181 | 30| 151|
@@ -38,13 +38,13 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>October 2024 WIP</summary>
+<details><summary>October 2024</summary>
 
-Notes: No dry-run done for this release plus 3 people leave for week 2 to speak at OCX.  Several build failures in initial pipelines, a couple of new platforms being added.
+Notes: No dry-run done for this release plus 3 people leave for week 2 to speak at OCX.  Several build failures in initial pipelines, new platforms added (win aarch64).
 
 | Release activity | Score (% within target) | Days Over Target | Days Under Target | Notes|
 | --- | --- | --- | --- | --- |
-| jdk8u432  | On-Time 6(66%)  Late: 3(33%)  |  6 WIP   |  5 WIP | ppc64_aix broken upstream [JDK-8342822](https://bugs.openjdk.org/browse/JDK-8342822) | 
+| jdk8u432  | On-Time 6(60%)  Late: 4(40%)  |  12  |  5 | ppc64_aix broken upstream [JDK-8342822](https://bugs.openjdk.org/browse/JDK-8342822) no release until January  | 
 | jdk-11.0.25  | On-Time 9(81%)  Late: 2(18%)  |   6  |  7  | | 
 | jdk-17.0.13 | On-Time 10(83%)  Late: 2(16%) |    7 |  20  |  | 
 | jdk-21.0.5  | On-Time 11(91%)  Late: 1(8%) |  3   |  27  | | 
@@ -69,8 +69,9 @@ Notes: No dry-run done for this release plus 3 people leave for week 2 to speak 
 |        x64| alpine-linux |  10-23-2024 |               7/6 |        Yes |        jdk8u432-b06_adopt|
 |        arm|        linux |  10-23-2024 |               7/6 |        Yes | jdk8u432-b06-aarch32-20241016_adopt|
 |    sparcv9|      solaris |  10-25-2024 |               7/8 |         No |        jdk8u432-b06_adopt|
+|        x64|      solaris |  10-30-2024 |              7/13 |         No |        jdk8u432-b06_adopt|
 
-On-Time 6(66%)  Late: 3(33%)
+On-Time 6(60%)  Late: 4(40%)
 
 ---
 
