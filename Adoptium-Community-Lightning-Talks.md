@@ -4,6 +4,7 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
+| Oct 30, 2024 | Adoptium Project update | | [recording](https://youtu.be/piJOhbAwEL4)
 | Sept 18, 2024 | Adoptium Security Audit | TBD | [recording](https://youtu.be/io-jSmIEPP4)
 | Aug 7, 2024| 1H Review |  [20241H_Adoptium Program and Marketing plan_Review_Aug7.pdf](https://github.com/user-attachments/files/16532045/20241H_Adoptium.Program.and.Marketing.plan_Review_Aug7.pdf) | [recording](https://youtu.be/2xIRZqz7-QI) |
 | June 5, 2024| State of Java on RISC-V |  | [recording](https://youtu.be/zKZMX570-4w) |
