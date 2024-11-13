@@ -7,6 +7,7 @@ The Adoptium community aligns its development and processes using the "Agile" me
   * The epic sub-tasks initially can be just the checkbox description, but at a later stage each should have an issue created to encompass the work.
   * Epics are not themselves planned into an iteration, only it's sub-task/issues
   * Epics do not have story points, only it's sub-task/issues have story points
+  * An epic does not require an explicit owner, but it can be set as "in-progress" to indicate that the subjobs are being worked on. A "paused/blocked" state can also be used if progress on an epic has been stopped for any reason (priority change or blocked by something).
 * Issue sizings:
   * "Story Points" are used for sizing Issues (not Epics):
     * 1 point is roughly "1 day"
