@@ -43,16 +43,34 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
+|               jdk8u442-ga| Sat Jan 11 20:43:15 UTC 2025 | Wed Jan 22 01:12:22 UTC 2025 |               -10 |
+|        jdk8u442-b06_adopt| Wed Jan 22 01:16:36 UTC 2025 | Wed Jan 22 01:16:36 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  01-23-2025 |               2/1 |        Yes |        jdk8u442-b06_adopt|
+|        x64|      windows |  01-23-2025 |               2/1 |        Yes |        jdk8u442-b06_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
 |            jdk-11.0.26-ga| Sat Jan 11 18:24:07 UTC 2025 | Wed Jan 22 01:13:21 UTC 2025 |               -10 |
 |       jdk-11.0.26+4_adopt| Wed Jan 22 01:10:48 UTC 2025 | Wed Jan 22 01:10:49 UTC 2025 |                 0 |
 
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
-|    aarch64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
 |    ppc64le|        linux |  01-23-2025 |               7/1 |        Yes |       jdk-11.0.26+4_adopt|
+|        x64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
+|    aarch64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
+|    aarch64|        linux |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
+|        x64|      windows |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
 
-On-Time 2(100%)  Late: 0(0%)
+On-Time 5(100%)  Late: 0(0%)
 
 ---
 
