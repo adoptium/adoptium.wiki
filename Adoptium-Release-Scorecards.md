@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Jan 2025 | WIP | WIP | WIP | WIP |
 | Oct 2024 | 57 | 31 | 66 | -35 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
 | Jul 2024 | 56 | 2 | 105 | -103 (best score)|
@@ -37,6 +38,61 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>January 2025 WIP</summary>
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.26-ga| Sat Jan 11 18:24:07 UTC 2025 | Wed Jan 22 01:13:21 UTC 2025 |               -10 |
+|       jdk-11.0.26+4_adopt| Wed Jan 22 01:10:48 UTC 2025 | Wed Jan 22 01:10:49 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
+|    ppc64le|        linux |  01-23-2025 |               7/1 |        Yes |       jdk-11.0.26+4_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.14-ga| Sat Jan  4 20:25:18 UTC 2025 | Sat Jan  4 20:44:56 UTC 2025 |                 0 |
+|       jdk-17.0.14+7_adopt| Tue Jan 21 22:43:31 UTC 2025 | Tue Jan 21 22:43:31 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|      windows |  01-23-2025 |               2/1 |        Yes |       jdk-17.0.14+7_adopt|
+|    aarch64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-17.0.14+7_adopt|
+|    ppc64le|        linux |  01-23-2025 |               7/1 |        Yes |       jdk-17.0.14+7_adopt|
+|        x64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-17.0.14+7_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.6-ga| Sat Jan  4 20:22:12 UTC 2025 | Sat Jan  4 20:43:26 UTC 2025 |                 0 |
+|        jdk-21.0.6+7_adopt| Tue Jan 21 22:10:51 UTC 2025 | Tue Jan 21 22:10:51 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  01-22-2025 |               2/0 |        Yes |        jdk-21.0.6+7_adopt|
+|        x64|      windows |  01-23-2025 |               2/1 |        Yes |        jdk-21.0.6+7_adopt|
+|        x64|        linux |  01-23-2025 |               2/1 |        Yes |        jdk-21.0.6+7_adopt|
+
+On-Time 3(100%)  Late: 0(0%)
+
+
+---
+
+
+
+</details>
 
 <details><summary>October 2024</summary>
 
