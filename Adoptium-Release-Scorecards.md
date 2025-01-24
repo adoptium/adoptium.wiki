@@ -51,8 +51,11 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |    aarch64|        linux |  01-23-2025 |               2/1 |        Yes |        jdk8u442-b06_adopt|
 |        x64|      windows |  01-23-2025 |               2/1 |        Yes |        jdk8u442-b06_adopt|
+|        x64|        linux |  01-23-2025 |               2/1 |        Yes |        jdk8u442-b06_adopt|
+|        x64|          mac |  01-23-2025 |               2/1 |        Yes |        jdk8u442-b06_adopt|
+|    ppc64le|        linux |  01-24-2025 |               7/2 |        Yes |        jdk8u442-b06_adopt|
 
-On-Time 2(100%)  Late: 0(0%)
+On-Time 5(100%)  Late: 0(0%)
 
 ---
 
@@ -69,8 +72,10 @@ On-Time 2(100%)  Late: 0(0%)
 |    aarch64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
 |    aarch64|        linux |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
 |        x64|      windows |  01-23-2025 |               2/1 |        Yes |       jdk-11.0.26+4_adopt|
+|        x64|        linux |  01-24-2025 |               2/2 |        Yes |       jdk-11.0.26+4_adopt|
+|        arm|        linux |  01-24-2025 |               7/2 |        Yes |       jdk-11.0.26+4_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 7(100%)  Late: 0(0%)
 
 ---
 
@@ -86,8 +91,11 @@ On-Time 5(100%)  Late: 0(0%)
 |    aarch64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-17.0.14+7_adopt|
 |    ppc64le|        linux |  01-23-2025 |               7/1 |        Yes |       jdk-17.0.14+7_adopt|
 |        x64|          mac |  01-23-2025 |               2/1 |        Yes |       jdk-17.0.14+7_adopt|
+|    aarch64|        linux |  01-24-2025 |               2/2 |        Yes |       jdk-17.0.14+7_adopt|
+|        arm|        linux |  01-24-2025 |               7/2 |        Yes |       jdk-17.0.14+7_adopt|
+|        x64|        linux |  01-24-2025 |               2/2 |        Yes |       jdk-17.0.14+7_adopt|
 
-On-Time 4(100%)  Late: 0(0%)
+On-Time 7(100%)  Late: 0(0%)
 
 ---
 
@@ -102,12 +110,30 @@ On-Time 4(100%)  Late: 0(0%)
 |    aarch64|          mac |  01-22-2025 |               2/0 |        Yes |        jdk-21.0.6+7_adopt|
 |        x64|      windows |  01-23-2025 |               2/1 |        Yes |        jdk-21.0.6+7_adopt|
 |        x64|        linux |  01-23-2025 |               2/1 |        Yes |        jdk-21.0.6+7_adopt|
+|        x64|          mac |  01-23-2025 |               2/1 |        Yes |        jdk-21.0.6+7_adopt|
+|    aarch64|        linux |  01-24-2025 |               2/2 |        Yes |        jdk-21.0.6+7_adopt|
+|    ppc64le|        linux |  01-24-2025 |               7/2 |        Yes |        jdk-21.0.6+7_adopt|
 
-On-Time 3(100%)  Late: 0(0%)
+On-Time 6(100%)  Late: 0(0%)
 
 
 ---
 
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-23.0.2-ga| Fri Nov 29 08:15:42 UTC 2024 | Tue Jan 21 19:01:26 UTC 2025 |               -53 |
+|        jdk-23.0.2+7_adopt| Wed Jan 22 11:42:02 UTC 2025 | Wed Jan 22 11:42:03 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-23-2025 |               2/1 |        Yes |        jdk-23.0.2+7_adopt|
+|        x64|      windows |  01-24-2025 |               2/1 |        Yes |        jdk-23.0.2+7_adopt|
+|    aarch64|        linux |  01-24-2025 |               2/1 |        Yes |        jdk-23.0.2+7_adopt|
+|    aarch64|          mac |  01-24-2025 |               2/2 |        Yes |        jdk-23.0.2+7_adopt|
+|        x64|          mac |  01-24-2025 |               2/2 |        Yes |        jdk-23.0.2+7_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
 
 
 </details>
