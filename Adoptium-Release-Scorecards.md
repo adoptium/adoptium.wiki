@@ -94,8 +94,9 @@ On-Time 7(100%)  Late: 0(0%)
 |    aarch64|        linux |  01-24-2025 |               2/2 |        Yes |       jdk-17.0.14+7_adopt|
 |        arm|        linux |  01-24-2025 |               7/2 |        Yes |       jdk-17.0.14+7_adopt|
 |        x64|        linux |  01-24-2025 |               2/2 |        Yes |       jdk-17.0.14+7_adopt|
+|      s390x|        linux |  01-24-2025 |               7/2 |        Yes |       jdk-17.0.14+7_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 ---
 
@@ -113,8 +114,10 @@ On-Time 7(100%)  Late: 0(0%)
 |        x64|          mac |  01-23-2025 |               2/1 |        Yes |        jdk-21.0.6+7_adopt|
 |    aarch64|        linux |  01-24-2025 |               2/2 |        Yes |        jdk-21.0.6+7_adopt|
 |    ppc64le|        linux |  01-24-2025 |               7/2 |        Yes |        jdk-21.0.6+7_adopt|
+|      ppc64|          aix |  01-24-2025 |               7/2 |        Yes |        jdk-21.0.6+7_adopt|
+|      s390x|        linux |  01-24-2025 |               7/2 |        Yes |        jdk-21.0.6+7_adopt|
 
-On-Time 6(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 
 ---
