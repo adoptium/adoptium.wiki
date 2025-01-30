@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Jan 2025 | 56/58 in plan | WIP | WIP | WIP |
+| WIP Jan 2025 | 59 | WIP | WIP | WIP |
 | Oct 2024 | 57 | 31 | 66 | -35 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
 | Jul 2024 | 56 | 2 | 105 | -103 (best score)|
@@ -57,11 +57,11 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |        x64| alpine-linux |  01-27-2025 |               7/5 |        Yes |        jdk8u442-b06_adopt|
 |    sparcv9|      solaris |  01-28-2025 |               7/6 |        Yes |        jdk8u442-b06_adopt|
 |        x64|      solaris |  01-29-2025 |               7/7 |        Yes |        jdk8u442-b06_adopt|
-|        x64|      solaris |  01-29-2025 |               7/7 |        Yes |        jdk8u442-b06_adopt|
 |        x32|      windows |  01-30-2025 |               7/8 |         No |        jdk8u442-b06_adopt|
 |        arm|        linux |  01-30-2025 |               7/8 |         No | jdk8u442-b06-aarch32-20250125_adopt|
+|      ppc64|          aix |  01-30-2025 |               7/8 |         No |        jdk8u442-b06_adopt|
 
-On-Time 9(81%)  Late: 2(18%)
+On-Time 9(82%)  Late: 2(18%)
 
 ---
 
@@ -83,8 +83,10 @@ On-Time 9(81%)  Late: 2(18%)
 |        x64| alpine-linux |  01-28-2025 |               7/6 |        Yes |       jdk-11.0.26+4_adopt|
 |      s390x|        linux |  01-29-2025 |               7/7 |        Yes |       jdk-11.0.26+4_adopt|
 |      ppc64|          aix |  01-30-2025 |               7/8 |         No |       jdk-11.0.26+4_adopt|
+|        x32|      windows |  01-30-2025 |               7/8 |         No |       jdk-11.0.26+4_adopt|
 
-On-Time 9(90%)  Late: 1(10%)
+
+On-Time 9(82%)  Late: 2(18%)
 
 ---
 
