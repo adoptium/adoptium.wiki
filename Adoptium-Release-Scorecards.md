@@ -61,7 +61,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |        arm|        linux |  01-30-2025 |               7/8 |         No | jdk8u442-b06-aarch32-20250125_adopt|
 |      ppc64|          aix |  01-30-2025 |               7/8 |         No |        jdk8u442-b06_adopt|
 
-On-Time 9(82%)  Late: 2(18%)
+On-Time 8(72%)  Late: 3(27%)
 
 ---
 
