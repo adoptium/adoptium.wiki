@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Mar 2025 | 12 | WIP | WIP | WIP | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
 | Oct 2024 | 57 | 31 | 66 | -35 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
@@ -38,6 +39,31 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+<details><summary>March 2025 WIP</summary>
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-24-ga|   |  |               |
+|        jdk-24-ga_adopt|   |   |                   |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |    |                 |        ? |         |
+|        x64|      windows |   |                 |        ? |         |
+|    aarch64|        linux |   |                 |        ? |         |
+|    aarch64|          mac |    |                 |        ? |         |
+|        x64|          mac |    |                 |        ? |         |
+|    ppc64le|        linux |    |                 |        ? |         |
+|    riscv64|        linux |    |                 |        ? |         |
+|        x64| alpine-linux |    |                 |        ? |         |
+|    aarch64| alpine-linux |    |                 |        ? |         |
+|      s390x|        linux |    |                 |        ? |         |
+|    aarch64|      windows |  |                |         ? |         |
+|      ppc64|          aix |    |                 |         ? |         |
+
+
+</details>
 
 <details><summary>January 2025</summary>
 
