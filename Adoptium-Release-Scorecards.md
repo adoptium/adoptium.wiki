@@ -39,29 +39,28 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+GA announcement made on Tuesday, March 18 (9:30am EDT / 1:30pm UTC).  GA TCK material was available to the temurin-compliance project on Tuesday March 18 (3pm EDT / 7pm UTC). The upstream repository was tagged with the ga tag on March 20th.  The scorecard code starts 'counting' when the official tag was applied.  The scores below are manually adjusted to use when the TCK material was available, meaning the earliest possible time we could start running those pipelines.
+
 <details><summary>March 2025 WIP</summary>
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
-|             jdk-24-ga|   |  |               |
-|        jdk-24-ga_adopt|   |   |                   |
+|                 jdk-24-ga| Thu Mar 20 00:00:00 UTC 2025 | Thu Mar 20 00:00:00 UTC 2025 |                 0 |
+|           jdk-24+36_adopt| Tue Mar 18 00:07:00 UTC 2025 | Tue Mar 18 00:07:00 UTC 2025 |                 0 |
 
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
-|        x64|        linux |    |                 |        ? |         |
-|        x64|      windows |   |                 |        ? |         |
-|    aarch64|        linux |   |                 |        ? |         |
-|    aarch64|          mac |    |                 |        ? |         |
-|        x64|          mac |    |                 |        ? |         |
-|    ppc64le|        linux |    |                 |        ? |         |
-|    riscv64|        linux |    |                 |        ? |         |
-|        x64| alpine-linux |    |                 |        ? |         |
-|    aarch64| alpine-linux |    |                 |        ? |         |
-|      s390x|        linux |    |                 |        ? |         |
-|    aarch64|      windows |  |                |         ? |         |
-|      ppc64|          aix |    |                 |         ? |         |
+|    aarch64|        linux |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
+|    aarch64| alpine-linux |  03-20-2025 |               7/2 |        Yes |           jdk-24+36_adopt|
+|    ppc64le|        linux |  03-20-2025 |               7/2 |        Yes |           jdk-24+36_adopt|
+|    aarch64|          mac |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
+|        x64| alpine-linux |  03-20-2025 |               7/2 |        Yes |           jdk-24+36_adopt|
+|        x64|        linux |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
+|        x64|          mac |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
 
+On-Time 7(100%)  Late: 0(0%)
 
 </details>
 
