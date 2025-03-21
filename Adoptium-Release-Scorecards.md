@@ -43,7 +43,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>March 2025 WIP</summary>
 
-GA announcement made on Tuesday, March 18 (9:30am EDT / 1:30pm UTC).  GA TCK material was available to the temurin-compliance project on Tuesday March 18 (3pm EDT / 7pm UTC). The upstream repository was tagged with the ga tag on March 20th.  The scorecard code starts 'counting' when the official tag was applied.  The scores below are manually adjusted to use when the TCK material was available, meaning the earliest possible time we could start running those pipelines.
+GA announcement made on Tuesday, March 18 (9:30am EDT / 1:30pm UTC).  GA TCK material was available to the temurin-compliance project on Tuesday March 18 (3pm EDT / 7pm UTC). We made the decision to manually launch the pipelines ahead of the ga tag showing up since they are often late at tagging the upstream repository.  This was a good decision, as the upstream repository was only tagged on March 20th.  The scorecard code starts 'counting' when the official tag was applied.  The scores below are manually adjusted to use when the TCK material was available, meaning the earliest possible time we could start running those pipelines.
 
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
