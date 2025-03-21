@@ -61,8 +61,10 @@ GA announcement made on Tuesday, March 18 (9:30am EDT / 1:30pm UTC).  GA TCK mat
 |        x64| alpine-linux |  03-20-2025 |               7/2 |        Yes |           jdk-24+36_adopt|
 |        x64|        linux |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
 |        x64|          mac |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
+|    riscv64|        linux |  03-21-2025 |               7/3 |        Yes |           jdk-24+36_adopt|
+|      s390x|        linux |  03-21-2025 |               7/3 |        Yes |           jdk-24+36_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 9(100%)  Late: 0(0%)
 
 </details>
 
