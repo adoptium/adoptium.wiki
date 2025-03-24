@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Mar 2025 | 11 | 0 WIP | 23 WIP | -23 WIP | 
+| Mar 2025 | 11 | 4 WIP | 19 | -15 WIP | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
 | Oct 2024 | 57 | 31 | 66 | -35 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
@@ -64,8 +64,9 @@ GA announcement made on Tuesday, March 18 (9:30am EDT / 1:30pm UTC).  GA TCK mat
 |        x64|          mac |  03-20-2025 |               2/2 |        Yes |           jdk-24+36_adopt|
 |    riscv64|        linux |  03-21-2025 |               7/3 |        Yes |           jdk-24+36_adopt|
 |      s390x|        linux |  03-21-2025 |               7/3 |        Yes |           jdk-24+36_adopt|
+|        x64|      windows |  03-24-2025 |               2/6 |         No |           jdk-24+36_adopt|
 
-On-Time 9(100%)  Late: 0(0%)
+On-Time 9(90%)  Late: 1(10%)
 
 </details>
 
