@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Mar 2025 | 11 | 4 WIP | 19 | -15 WIP | 
+| Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
 | Oct 2024 | 57 | 31 | 66 | -35 |
 | Sep 2024 | 11 | 0 | 41 | -41 |
@@ -41,9 +41,11 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 ---
 
 
-<details><summary>March 2025 WIP</summary>
+<details><summary>March 2025</summary>
 
-We are not able to release ppc64 AIX during this cycle due to missing functionality upstream (details in the [triage issue](https://github.com/adoptium/aqa-tests/issues/6051#issuecomment-2735152381)).
+We were not able to release ppc64 AIX during this cycle due to missing functionality upstream (details in the [triage issue](https://github.com/adoptium/aqa-tests/issues/6051#issuecomment-2735152381)).
+
+We did not release aarch64 Windows during this cycle also due to issues where the platform hung during the jdk_lang test target, details [here](https://github.com/adoptium/temurin/issues/76#issuecomment-2766368095).
 
 GA announcement made on Tuesday, March 18 (9:30am EDT / 1:30pm UTC).  GA TCK material was available to the temurin-compliance project on Tuesday March 18 (3pm EDT / 7pm UTC). We made the decision to manually launch the pipelines ahead of the ga tag showing up since they are often late at tagging the upstream repository.  This was a good decision, as the upstream repository was only tagged on March 20th.  The scorecard code starts 'counting' when the official tag was applied.  The scores below are manually adjusted to use when the TCK material was available, meaning the earliest possible time we could start running those pipelines.
 
