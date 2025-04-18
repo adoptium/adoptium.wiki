@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Apr 2025 WIP|  TBD | TBD | TBD| TBD|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
 | Oct 2024 | 57 | 31 | 66 | -35 |
@@ -40,6 +41,94 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
+<details><summary>April 2025 WIP</summary>
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u452-ga| Fri Apr 11 16:25:36 UTC 2025 | Tue Apr 15 23:29:54 UTC 2025 |                -4 |
+|        jdk8u452-b09_adopt| Wed Apr 16 00:14:32 UTC 2025 | Wed Apr 16 00:14:33 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|        linux |  04-17-2025 |               2/1 |        Yes |        jdk8u452-b09_adopt|
+|        x64|          mac |  04-17-2025 |               2/1 |        Yes |        jdk8u452-b09_adopt|
+|        x64|        linux |  04-17-2025 |               2/1 |        Yes |        jdk8u452-b09_adopt|
+
+On-Time 3(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.27-ga| Wed Apr  9 00:46:46 UTC 2025 | Wed Apr 16 00:20:15 UTC 2025 |                -6 |
+|       jdk-11.0.27+6_adopt| Wed Apr 16 01:07:33 UTC 2025 | Wed Apr 16 01:07:33 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-17-2025 |               2/1 |        Yes |       jdk-11.0.27+6_adopt|
+|    aarch64|        linux |  04-17-2025 |               2/1 |        Yes |       jdk-11.0.27+6_adopt|
+|        x64|      windows |  04-17-2025 |               2/1 |        Yes |       jdk-11.0.27+6_adopt|
+
+On-Time 3(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.15-ga| Wed Apr  9 19:45:33 UTC 2025 | Wed Apr  9 20:38:23 UTC 2025 |                 0 |
+|       jdk-17.0.15+6_adopt| Tue Apr 15 20:42:32 UTC 2025 | Tue Apr 15 20:42:32 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  04-16-2025 |               2/0 |        Yes |       jdk-17.0.15+6_adopt|
+|    aarch64|        linux |  04-16-2025 |               2/0 |        Yes |       jdk-17.0.15+6_adopt|
+|        x64|        linux |  04-16-2025 |               2/0 |        Yes |       jdk-17.0.15+6_adopt|
+|        x64|      windows |  04-16-2025 |               2/0 |        Yes |       jdk-17.0.15+6_adopt|
+|        arm|        linux |  04-16-2025 |               7/0 |        Yes |       jdk-17.0.15+6_adopt|
+|        x64|          mac |  04-17-2025 |               2/1 |        Yes |       jdk-17.0.15+6_adopt|
+
+On-Time 6(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.7-ga| Wed Apr  9 19:45:47 UTC 2025 | Wed Apr  9 20:05:30 UTC 2025 |                 0 |
+|        jdk-21.0.7+6_adopt| Tue Apr 15 21:10:05 UTC 2025 | Tue Apr 15 21:10:06 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  04-16-2025 |               2/0 |        Yes |        jdk-21.0.7+6_adopt|
+|        x64|          mac |  04-16-2025 |               2/0 |        Yes |        jdk-21.0.7+6_adopt|
+|        x64|        linux |  04-16-2025 |               2/0 |        Yes |        jdk-21.0.7+6_adopt|
+|    aarch64|        linux |  04-17-2025 |               2/1 |        Yes |        jdk-21.0.7+6_adopt|
+|      s390x|        linux |  04-18-2025 |               7/2 |        Yes |        jdk-21.0.7+6_adopt|
+|        x64| alpine-linux |  04-18-2025 |               7/2 |        Yes |        jdk-21.0.7+6_adopt|
+
+On-Time 6(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-24.0.1-ga| Wed Mar  5 07:19:53 UTC 2025 | Tue Apr 15 17:26:17 UTC 2025 |               -41 |
+|        jdk-24.0.1+9_adopt| Tue Apr 15 18:26:38 UTC 2025 | Tue Apr 15 18:26:39 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  04-16-2025 |               2/0 |        Yes |        jdk-24.0.1+9_adopt|
+|        x64|        linux |  04-16-2025 |               2/1 |        Yes |        jdk-24.0.1+9_adopt|
+|    aarch64|        linux |  04-16-2025 |               2/1 |        Yes |        jdk-24.0.1+9_adopt|
+|    aarch64|          mac |  04-17-2025 |               2/2 |        Yes |        jdk-24.0.1+9_adopt|
+
+On-Time 4(100%)  Late: 0(0%)
+
+</details>
 
 <details><summary>March 2025</summary>
 
