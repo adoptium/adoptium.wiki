@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Jul 2025 |  TBD | TBD | TBD| TBD|
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
@@ -40,6 +41,43 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>July 2025 WIP</summary>
+
+Temurin compliance has reduction in people staffing it (1 FTE, in the first week), increased amount of automation that is being fully exercised this release.  Public build and test also experienced problems, 'no space left on device', queue times for machines over a day long for some platforms.
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.16-ga| Wed Jul  9 05:52:02 UTC 2025 | Wed Jul  9 06:00:27 UTC 2025 |                 0 |
+|       jdk-17.0.16+8_adopt| Tue Jul 15 20:42:39 UTC 2025 | Tue Jul 15 20:42:40 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  07-17-2025 |               2/1 |        Yes |       jdk-17.0.16+8_adopt|
+
+On-Time 1(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.8-ga| Wed Jul  9 05:53:39 UTC 2025 | Wed Jul  9 05:58:20 UTC 2025 |                 0 |
+|        jdk-21.0.8+9_adopt| Tue Jul 15 21:09:42 UTC 2025 | Tue Jul 15 21:09:42 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64| alpine-linux |  07-17-2025 |               7/1 |        Yes |        jdk-21.0.8+9_adopt|
+|        x64|          mac |  07-17-2025 |               2/1 |        Yes |        jdk-21.0.8+9_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+---
+
+
+
+</details>
 
 <details><summary>April 2025</summary>
 
