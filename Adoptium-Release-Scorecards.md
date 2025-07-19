@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Jul 2025 |  TBD | TBD | TBD| TBD|
+| Jul 2025 |  TBD 20 so far | TBD | TBD| TBD|
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
@@ -48,6 +48,22 @@ Temurin compliance has reduction in people staffing it (1 FTE, in the first week
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.28-ga| Tue Jul  8 00:39:10 UTC 2025 | Wed Jul 16 00:29:21 UTC 2025 |                -7 |
+|       jdk-11.0.28+6_adopt| Wed Jul 16 01:07:43 UTC 2025 | Wed Jul 16 01:07:43 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-18-2025 |               2/2 |        Yes |       jdk-11.0.28+6_adopt|
+|        x64|          mac |  07-18-2025 |               2/2 |        Yes |       jdk-11.0.28+6_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+---
+
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
 |            jdk-17.0.16-ga| Wed Jul  9 05:52:02 UTC 2025 | Wed Jul  9 06:00:27 UTC 2025 |                 0 |
 |       jdk-17.0.16+8_adopt| Tue Jul 15 20:42:39 UTC 2025 | Tue Jul 15 20:42:40 UTC 2025 |                 0 |
 
@@ -55,8 +71,11 @@ Temurin compliance has reduction in people staffing it (1 FTE, in the first week
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|          mac |  07-17-2025 |               2/1 |        Yes |       jdk-17.0.16+8_adopt|
+|        x64| alpine-linux |  07-18-2025 |               7/2 |        Yes |       jdk-17.0.16+8_adopt|
+|    ppc64le|        linux |  07-18-2025 |               7/2 |        Yes |       jdk-17.0.16+8_adopt|
+|        x64|        linux |  07-18-2025 |               2/2 |        Yes |       jdk-17.0.16+8_adopt|
 
-On-Time 1(100%)  Late: 0(0%)
+On-Time 4(100%)  Late: 0(0%)
 
 ---
 
@@ -70,11 +89,27 @@ On-Time 1(100%)  Late: 0(0%)
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |    aarch64| alpine-linux |  07-17-2025 |               7/1 |        Yes |        jdk-21.0.8+9_adopt|
 |        x64|          mac |  07-17-2025 |               2/1 |        Yes |        jdk-21.0.8+9_adopt|
+|    aarch64|        linux |  07-17-2025 |               2/1 |        Yes |        jdk-21.0.8+9_adopt|
+|    ppc64le|        linux |  07-18-2025 |               7/2 |        Yes |        jdk-21.0.8+9_adopt|
+|        x64| alpine-linux |  07-18-2025 |               7/2 |        Yes |        jdk-21.0.8+9_adopt|
+|    aarch64|          mac |  07-18-2025 |               2/2 |        Yes |        jdk-21.0.8+9_adopt|
+|        x64|        linux |  07-18-2025 |               2/2 |        Yes |        jdk-21.0.8+9_adopt|
+|    riscv64|        linux |  07-18-2025 |               7/2 |        Yes |        jdk-21.0.8+9_adopt|
 
-On-Time 2(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 ---
 
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  07-17-2025 |               2/2 |        Yes |       jdk-24.0.2+12_adopt|
+|        x64|        linux |  07-17-2025 |               2/2 |        Yes |       jdk-24.0.2+12_adopt|
+|    ppc64le|        linux |  07-18-2025 |               7/2 |        Yes |       jdk-24.0.2+12_adopt|
+|    aarch64| alpine-linux |  07-18-2025 |               7/2 |        Yes |       jdk-24.0.2+12_adopt|
+|    riscv64|        linux |  07-18-2025 |               7/2 |        Yes |       jdk-24.0.2+12_adopt|
+|        x64| alpine-linux |  07-18-2025 |               7/2 |        Yes |       jdk-24.0.2+12_adopt|
+
+On-Time 6(100%)  Late: 0(0%)
 
 
 </details>
