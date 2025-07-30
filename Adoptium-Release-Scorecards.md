@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Jul 2025 |  TBD 51/57 so far | TBD 101 | TBD 62| TBD 39 |
+| Jul 2025 |  TBD 53/57 so far | TBD 113 | TBD 62| TBD 51 |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
@@ -62,8 +62,10 @@ Temurin compliance has reduction in people staffing it (1 FTE, in the first week
 |        x32|      windows |  07-25-2025 |               7/9 |         No |        jdk8u462-b08_adopt|
 |        x64|      windows |  07-26-2025 |              2/10 |         No |        jdk8u462-b08_adopt|
 |        x64|          mac |  07-28-2025 |              2/12 |         No |        jdk8u462-b08_adopt|
+|      ppc64|          aix |  07-29-2025 |              7/13 |         No |        jdk8u462-b08_adopt|
+|        arm|        linux |  07-29-2025 |              7/13 |         No | jdk8u462-b08-aarch32-20250718_adopt|
 
-On-Time 1(14%)  Late: 6(85%)
+On-Time 1(11%)  Late: 8(88%)
 
 ---
 
