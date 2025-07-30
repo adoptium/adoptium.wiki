@@ -44,7 +44,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>July 2025 WIP</summary>
 
-Temurin compliance has reduction in people staffing it (1 FTE, in the first week), increased amount of automation that is being fully exercised this release.  Public build and test also experienced problems, 'no space left on device', queue times for machines over a day long for some platforms.
+Temurin compliance has reduction in people staffing it (1 FTE, in the first week, 2 FTE in subsequent weeks, down from as many as 10 FTE from past releases), increased amount of automation that is being fully exercised for the first time during this release.  Public build and test also experienced problems, 'no space left on device', queue times for machines over a day long for some platforms.  Many machine issues impacting TC work (several Windows machines offline, s390x nodes offline, AIX 7.2 node not enough swap space).
 
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
