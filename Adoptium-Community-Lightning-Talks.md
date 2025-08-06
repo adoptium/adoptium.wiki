@@ -4,7 +4,7 @@ Here is the list of past Adoptium Community lightning talks.  If you have an ide
 
 | Date | Title | Slides | Recording |
 | --- | --- | --- | --- |
-| Aug 6, 2025 | 2025 Progress Update| [2025 H1 Adoptium Review_Community.pdf](https://github.com/user-attachments/files/21619826/2025.H1.Adoptium.Review_Community.pdf) | [recording](https://youtu.be/WLProPs16KQ)
+| Aug 6, 2025 | 2025 Progress Update| [2025 H1 Adoptium Review_Community_v2.pdf](https://github.com/user-attachments/files/21621543/2025.H1.Adoptium.Review_Community_v2.pdf) | [recording](https://youtu.be/WLProPs16KQ)
 | Mar 19, 2025 | Adoptium Marketing initiatives | [Marketing Plan Review](https://github.com/user-attachments/files/20410753/Marketing_Plan_Review.pdf) | [recording](https://www.youtube.com/watch?v=1OpI-L1VpuA) |
 | Feb, 2025 | Adoptium Project Plan 2025 | [Adoptium Program Plan 2025_ Approved Program Plan.pdf](https://github.com/user-attachments/files/18827645/Adoptium.Program.Plan.2025_.Approved.Program.Plan.pdf)| [recording](https://youtu.be/EDMzB7CMw8Y)
 | Oct 30, 2024 | Adoptium Project update | | [recording](https://youtu.be/piJOhbAwEL4)
