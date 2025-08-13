@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Jul 2025 |  TBD 54/57 so far | TBD 122 | TBD 62| TBD 60 |
+| Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
 | Jan 2025 | 58 | 7 | 90 | -83 |
@@ -42,9 +42,9 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>July 2025 WIP</summary>
+<details><summary>July 2025</summary>
 
-Temurin compliance has reduction in people staffing it (1 FTE, in the first week, 2 FTE in subsequent weeks, down from as many as 10 FTE from past releases), increased amount of automation that is being fully exercised for the first time during this release.  Public build and test also experienced problems, 'no space left on device', queue times for machines over a day long for some platforms.  Many machine issues impacting TC work (several Windows machines offline, s390x nodes offline, AIX 7.2 node not enough swap space).
+Temurin compliance has reduction in people staffing it (1 FTE, in the first week, 2 FTE in subsequent weeks, down from as many as 10 FTE from past releases), increased amount of automation that is being fully exercised for the first time during this release.  Public build and test also experienced problems, 'no space left on device', queue times for machines over a day long for some platforms.  Many machine issues impacting TC work (several Windows machines offline, s390x nodes offline, AIX 7.2 node not enough swap space).  Solaris and AIX were especially late (which is in keeping with the fact that those platforms are not covered by Arctic automation).
 
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
@@ -64,8 +64,10 @@ Temurin compliance has reduction in people staffing it (1 FTE, in the first week
 |        x64|          mac |  07-28-2025 |              2/12 |         No |        jdk8u462-b08_adopt|
 |      ppc64|          aix |  07-29-2025 |              7/13 |         No |        jdk8u462-b08_adopt|
 |        arm|        linux |  07-29-2025 |              7/13 |         No | jdk8u462-b08-aarch32-20250718_adopt|
+|    sparcv9|      solaris |  08-07-2025 |              7/22 |         No |        jdk8u462-b08_adopt|
+|        x64|      solaris |  08-08-2025 |              7/23 |         No |        jdk8u462-b08_adopt|
 
-On-Time 1(11%)  Late: 8(88%)
+On-Time 1(9%)  Late: 10(90%)
 
 ---
 
@@ -165,8 +167,9 @@ On-Time 11(91%)  Late: 1(8%)
 |    aarch64|        linux |  07-25-2025 |               2/9 |         No |       jdk-24.0.2+12_adopt|
 |        x64|      windows |  07-28-2025 |              2/13 |         No |       jdk-24.0.2+12_adopt|
 |      s390x|        linux |  07-31-2025 |              7/16 |         No |       jdk-24.0.2+12_adopt|
+|      ppc64|          aix |  08-13-2025 |              7/28 |         No |       jdk-24.0.2+12_adopt|
 
-On-Time 6(60%)  Late: 4(40%)
+On-Time 6(54%)  Late: 5(45%)
 
 </details>
 
