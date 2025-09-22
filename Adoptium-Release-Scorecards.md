@@ -45,6 +45,8 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>September 2025 WIP</summary>
 
+x64 and aarch64 Windows required a respin relating to [OOM failure in GC testcases](https://github.com/adoptium/aqa-tests/issues/6592).
+
 As with all March and Sept feature releases, unlike corporate distributions, Adoptium / Eclipse Foundation has not been provided Early Access (EA) to the TCK material for new JDK versions.  This means that the Temurin Compliance project gets General Availability (GA) TCK material around the same time or after the OpenJDK GA tag drops.  Once GA TCK material is available, we start our 'countdown' for delivery targets.  Temurin Compliance committers have never seen or run the TCK material against Temurin ahead of this date.  Delivery targets become challenging if there is new test material that needs additional machine configuration or updates to automation scripts.
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
