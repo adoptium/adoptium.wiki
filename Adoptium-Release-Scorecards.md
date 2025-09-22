@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Sep 2025 WIP |  xx | xx | xx| xx |
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
@@ -41,6 +42,30 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>September 2025 WIP</summary>
+
+As with all March and Sept feature releases, unlike corporate distributions, Adoptium / Eclipse Foundation has not been provided Early Access (EA) to the TCK material for new JDK versions.  This means that the Temurin Compliance project gets General Availability (GA) TCK material around the same time or after the OpenJDK GA tag drops.  Once GA TCK material is available, we start our 'countdown' for delivery targets.  Temurin Compliance committers have never seen or run the TCK material against Temurin ahead of this date.  Delivery targets become challenging if there is new test material that needs additional machine configuration or updates to automation scripts.
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|                 jdk-25-ga| Tue Aug 12 17:15:36 UTC 2025 | Tue Sep 16 13:03:22 UTC 2025 |               -34 |
+|           jdk-25+36_adopt| Thu Aug 14 17:14:47 UTC 2025 | Thu Aug 14 17:14:50 UTC 2025 |                 0 |
+|           GA TCK material availability|  | Tue Sep 16 2025 |                  |
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64| alpine-linux |  09-19-2025 |              7/3 |         Yes |           jdk-25+36_adopt|
+|        x64|        linux |  09-22-2025 |              2/6 |         No |           jdk-25+36_adopt|
+|    ppc64le|        linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
+|    aarch64| alpine-linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
+|      s390x|        linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
+|    riscv64|        linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
+
+On-Time 5(xx%)  Late: 1(xx%)
+
+
+</details>
 
 <details><summary>July 2025</summary>
 
