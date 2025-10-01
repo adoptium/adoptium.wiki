@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Sep 2025 WIP |  xx | xx | xx| xx |
+| Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
@@ -43,11 +43,11 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>September 2025 WIP</summary>
+<details><summary>September 2025</summary>
 
 x64 and aarch64 Windows required a respin relating to [OOM failure in GC testcases](https://github.com/adoptium/aqa-tests/issues/6592).
 
-As with all March and Sept feature releases, unlike corporate distributions, Adoptium / Eclipse Foundation has not been provided Early Access (EA) to the TCK material for new JDK versions.  This means that the Temurin Compliance project gets General Availability (GA) TCK material around the same time or after the OpenJDK GA tag drops.  Once GA TCK material is available, we start our 'countdown' for delivery targets.  Temurin Compliance committers have never seen or run the TCK material against Temurin ahead of this date.  Delivery targets become challenging if there is new test material that needs additional machine configuration or updates to automation scripts.
+As with all March and Sept feature releases, unlike corporate distributions, Adoptium / Eclipse Foundation has not been provided Early Access (EA) to the TCK material for new JDK versions.  This means that the Temurin Compliance project gets General Availability (GA) TCK material around the same time or after the OpenJDK GA tag drops.  Once GA TCK material is available, we start our 'countdown' for delivery targets.  Temurin Compliance committers have never seen or run the TCK material against Temurin ahead of this date.  Delivery targets become challenging if there is new test material that needs additional machine configuration or updates to automation scripts.  aarch64 Windows is not published, further triage / fixes required.
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -63,8 +63,13 @@ As with all March and Sept feature releases, unlike corporate distributions, Ado
 |    aarch64| alpine-linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
 |      s390x|        linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
 |    riscv64|        linux |  09-22-2025 |              7/6 |         Yes|           jdk-25+36_adopt|
+|        x64|      windows |  09-23-2025 |              2/7 |         No |           jdk-25+36_adopt|
+|        x64|          mac |  09-23-2025 |              2/7 |         No |           jdk-25+36_adopt|
+|    aarch64|          mac |  09-24-2025 |              2/8 |         No |           jdk-25+36_adopt|
+|    aarch64|        linux |  09-25-2025 |              2/9 |         No |           jdk-25+36_adopt|
+|      ppc64|          aix |  09-27-2025 |              7/11|         No |           jdk-25+36_adopt|
 
-On-Time 5(xx%)  Late: 1(xx%)
+On-Time 5(45%)  Late: 6(54%)
 
 
 </details>
