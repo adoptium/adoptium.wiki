@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| WIP Oct 2025 | TBD | TBD | TBD | TBD|
 | Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
@@ -42,6 +43,94 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>WIP October 2025</summary>
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u472-ga| Mon Oct 13 21:25:43 UTC 2025 | Wed Oct 22 01:18:09 UTC 2025 |                -8 |
+|        jdk8u472-b08_adopt| Wed Oct 22 02:14:58 UTC 2025 | Wed Oct 22 02:14:58 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64| alpine-linux |  10-24-2025 |               7/2 |        Yes |        jdk8u472-b08_adopt|
+|        x64|        linux |  10-28-2025 |               2/6 |         No |        jdk8u472-b08_adopt|
+
+On-Time 1(50%)  Late: 1(50%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.29-ga| Mon Oct 13 21:11:58 UTC 2025 | Wed Oct 22 01:14:29 UTC 2025 |                -8 |
+|       jdk-11.0.29+7_adopt| Wed Oct 22 02:08:07 UTC 2025 | Wed Oct 22 02:08:07 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64| alpine-linux |  10-27-2025 |               7/5 |        Yes |       jdk-11.0.29+7_adopt|
+|        x64|        linux |  10-28-2025 |               2/6 |         No |       jdk-11.0.29+7_adopt|
+
+On-Time 1(50%)  Late: 1(50%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.17-ga| Mon Oct 13 07:48:04 UTC 2025 | Mon Oct 13 07:53:09 UTC 2025 |                 0 |
+|      jdk-17.0.17+10_adopt| Tue Oct 21 21:43:15 UTC 2025 | Tue Oct 21 21:43:15 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  10-23-2025 |               2/1 |        Yes |      jdk-17.0.17+10_adopt|
+|    aarch64|          mac |  10-23-2025 |               2/1 |        Yes |      jdk-17.0.17+10_adopt|
+|        x64| alpine-linux |  10-24-2025 |               7/2 |        Yes |      jdk-17.0.17+10_adopt|
+|    aarch64|        linux |  10-26-2025 |               2/4 |         No |      jdk-17.0.17+10_adopt|
+|        arm|        linux |  10-26-2025 |               7/4 |        Yes |      jdk-17.0.17+10_adopt|
+
+On-Time 4(80%)  Late: 1(20%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-21.0.9-ga| Mon Oct 13 07:49:24 UTC 2025 | Mon Oct 13 07:51:47 UTC 2025 |                 0 |
+|       jdk-21.0.9+10_adopt| Tue Oct 21 22:10:21 UTC 2025 | Tue Oct 21 22:10:21 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  10-23-2025 |               2/1 |        Yes |       jdk-21.0.9+10_adopt|
+|        x64|        linux |  10-23-2025 |               2/1 |        Yes |       jdk-21.0.9+10_adopt|
+|      s390x|        linux |  10-24-2025 |               7/2 |        Yes |       jdk-21.0.9+10_adopt|
+|        x64| alpine-linux |  10-24-2025 |               7/2 |        Yes |       jdk-21.0.9+10_adopt|
+|    aarch64| alpine-linux |  10-24-2025 |               7/2 |        Yes |       jdk-21.0.9+10_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-25.0.1-ga| Thu Sep 25 16:16:56 UTC 2025 | Wed Oct 22 09:50:02 UTC 2025 |               -26 |
+|        jdk-25.0.1+8_adopt| Wed Oct 22 10:03:38 UTC 2025 | Wed Oct 22 10:03:38 UTC 2025 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64| alpine-linux |  10-24-2025 |               7/1 |        Yes |        jdk-25.0.1+8_adopt|
+|      s390x|        linux |  10-24-2025 |               7/2 |        Yes |        jdk-25.0.1+8_adopt|
+|        x64|        linux |  10-24-2025 |               2/2 |        Yes |        jdk-25.0.1+8_adopt|
+|    aarch64| alpine-linux |  10-26-2025 |               7/4 |        Yes |        jdk-25.0.1+8_adopt|
+|    aarch64|        linux |  10-28-2025 |               2/6 |         No |        jdk-25.0.1+8_adopt|
+|    riscv64|        linux |  10-28-2025 |               7/6 |        Yes |        jdk-25.0.1+8_adopt|
+
+On-Time 5(83%)  Late: 1(16%)
+
+
+</details>
 
 <details><summary>September 2025</summary>
 
