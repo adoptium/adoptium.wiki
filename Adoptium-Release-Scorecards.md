@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Oct 2025 | TBD | TBD | TBD | TBD|
+| WIP Oct 2025 | 31/57 | TBD | TBD | TBD|
 | Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
@@ -56,8 +56,10 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64| alpine-linux |  10-24-2025 |               7/2 |        Yes |        jdk8u472-b08_adopt|
 |        x64|        linux |  10-28-2025 |               2/6 |         No |        jdk8u472-b08_adopt|
+|    aarch64|        linux |  10-29-2025 |               2/7 |         No |        jdk8u472-b08_adopt|
+|        x64|      windows |  10-30-2025 |               2/7 |         No |        jdk8u472-b08_adopt|
 
-On-Time 1(50%)  Late: 1(50%)
+On-Time 1(25%)  Late: 3(75%)
 
 ---
 
@@ -71,8 +73,10 @@ On-Time 1(50%)  Late: 1(50%)
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64| alpine-linux |  10-27-2025 |               7/5 |        Yes |       jdk-11.0.29+7_adopt|
 |        x64|        linux |  10-28-2025 |               2/6 |         No |       jdk-11.0.29+7_adopt|
+|    aarch64|        linux |  10-30-2025 |               2/8 |         No |       jdk-11.0.29+7_adopt|
+|    aarch64|          mac |  10-30-2025 |               2/8 |         No |       jdk-11.0.29+7_adopt|
 
-On-Time 1(50%)  Late: 1(50%)
+On-Time 1(25%)  Late: 3(75%)
 
 ---
 
@@ -89,8 +93,10 @@ On-Time 1(50%)  Late: 1(50%)
 |        x64| alpine-linux |  10-24-2025 |               7/2 |        Yes |      jdk-17.0.17+10_adopt|
 |    aarch64|        linux |  10-26-2025 |               2/4 |         No |      jdk-17.0.17+10_adopt|
 |        arm|        linux |  10-26-2025 |               7/4 |        Yes |      jdk-17.0.17+10_adopt|
+|        x64|      windows |  10-30-2025 |               2/8 |         No |      jdk-17.0.17+10_adopt|
 
-On-Time 4(80%)  Late: 1(20%)
+On-Time 4(66%)  Late: 2(33%)
+
 
 ---
 
@@ -107,8 +113,10 @@ On-Time 4(80%)  Late: 1(20%)
 |      s390x|        linux |  10-24-2025 |               7/2 |        Yes |       jdk-21.0.9+10_adopt|
 |        x64| alpine-linux |  10-24-2025 |               7/2 |        Yes |       jdk-21.0.9+10_adopt|
 |    aarch64| alpine-linux |  10-24-2025 |               7/2 |        Yes |       jdk-21.0.9+10_adopt|
+|    aarch64|        linux |  10-30-2025 |               2/8 |         No |       jdk-21.0.9+10_adopt|
+|        x64|      windows |  10-30-2025 |               2/9 |         No |       jdk-21.0.9+10_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 5(71%)  Late: 2(28%)
 
 ---
 
@@ -126,8 +134,12 @@ On-Time 5(100%)  Late: 0(0%)
 |    aarch64| alpine-linux |  10-26-2025 |               7/4 |        Yes |        jdk-25.0.1+8_adopt|
 |    aarch64|        linux |  10-28-2025 |               2/6 |         No |        jdk-25.0.1+8_adopt|
 |    riscv64|        linux |  10-28-2025 |               7/6 |        Yes |        jdk-25.0.1+8_adopt|
+|        x64|          mac |  10-29-2025 |               2/6 |         No |        jdk-25.0.1+8_adopt|
+|        x64|      windows |  10-29-2025 |               2/6 |         No |        jdk-25.0.1+8_adopt|
+|    aarch64|          mac |  10-29-2025 |               2/6 |         No |        jdk-25.0.1+8_adopt|
+|    ppc64le|        linux |  10-30-2025 |               7/8 |         No |        jdk-25.0.1+8_adopt|
 
-On-Time 5(83%)  Late: 1(16%)
+On-Time 5(50%)  Late: 5(50%)
 
 
 </details>
