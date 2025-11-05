@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Oct 2025 | 43/57 | TBD 109 | TBD 49 | TBD 60|
+| WIP Oct 2025 | 45/57 | TBD 109 | TBD 49 | TBD 60|
 | Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
@@ -79,8 +79,9 @@ On-Time 1(20%)  Late: 4(80%)
 |        x64|      windows |  11-01-2025 |              2/10 |         No |       jdk-11.0.29+7_adopt|
 |      ppc64|          aix |  11-03-2025 |              7/12 |         No |       jdk-11.0.29+7_adopt|
 |      s390x|        linux |  11-04-2025 |              7/13 |         No |       jdk-11.0.29+7_adopt|
+|    ppc64le|        linux |  11-05-2025 |              7/14 |         No |       jdk-11.0.29+7_adopt|
 
-On-Time 1(14%)  Late: 6(85%)
+On-Time 1(12%)  Late: 7(87%)
 
 ---
 
@@ -100,8 +101,9 @@ On-Time 1(14%)  Late: 6(85%)
 |        x64|      windows |  10-30-2025 |               2/8 |         No |      jdk-17.0.17+10_adopt|
 |      ppc64|          aix |  11-03-2025 |              7/12 |         No |      jdk-17.0.17+10_adopt|
 |    riscv64|        linux |  11-03-2025 |              7/12 |         No |      jdk-17.0.17+10_adopt|
+|    ppc64le|        linux |  11-05-2025 |              7/14 |         No |      jdk-17.0.17+10_adopt|
 
-On-Time 4(50%)  Late: 4(50%)
+On-Time 4(44%)  Late: 5(55%)
 
 ---
 
