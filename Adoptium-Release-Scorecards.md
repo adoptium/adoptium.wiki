@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Oct 2025 | 45/57 | TBD 109 | TBD 49 | TBD 60|
+| WIP Oct 2025 | 50/57 | TBD 164 | TBD 49 | TBD xx|
 | Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
@@ -59,8 +59,10 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |    aarch64|        linux |  10-29-2025 |               2/7 |         No |        jdk8u472-b08_adopt|
 |        x64|      windows |  10-30-2025 |               2/7 |         No |        jdk8u472-b08_adopt|
 |    ppc64le|        linux |  11-04-2025 |              7/13 |         No |        jdk8u472-b08_adopt|
+|        x64|          mac |  11-06-2025 |              2/15 |         No |        jdk8u472-b08_adopt|
+|      ppc64|          aix |  11-06-2025 |              7/15 |         No |        jdk8u472-b08_adopt|
 
-On-Time 1(20%)  Late: 4(80%)
+On-Time 1(14%)  Late: 6(85%)
 
 ---
 
@@ -80,8 +82,10 @@ On-Time 1(20%)  Late: 4(80%)
 |      ppc64|          aix |  11-03-2025 |              7/12 |         No |       jdk-11.0.29+7_adopt|
 |      s390x|        linux |  11-04-2025 |              7/13 |         No |       jdk-11.0.29+7_adopt|
 |    ppc64le|        linux |  11-05-2025 |              7/14 |         No |       jdk-11.0.29+7_adopt|
+|        x64|          mac |  11-06-2025 |              2/15 |         No |       jdk-11.0.29+7_adopt|
 
-On-Time 1(12%)  Late: 7(87%)
+On-Time 1(11%)  Late: 8(88%)
+
 
 ---
 
@@ -102,8 +106,10 @@ On-Time 1(12%)  Late: 7(87%)
 |      ppc64|          aix |  11-03-2025 |              7/12 |         No |      jdk-17.0.17+10_adopt|
 |    riscv64|        linux |  11-03-2025 |              7/12 |         No |      jdk-17.0.17+10_adopt|
 |    ppc64le|        linux |  11-05-2025 |              7/14 |         No |      jdk-17.0.17+10_adopt|
+|        x64|          mac |  11-06-2025 |              2/15 |         No |      jdk-17.0.17+10_adopt|
+|      s390x|        linux |  11-06-2025 |              7/15 |         No |      jdk-17.0.17+10_adopt|
 
-On-Time 4(44%)  Late: 5(55%)
+On-Time 4(36%)  Late: 7(63%)
 
 ---
 
