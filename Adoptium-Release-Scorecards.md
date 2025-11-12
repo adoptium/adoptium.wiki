@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Oct 2025 | 50/57 | TBD 164 | TBD 49 | TBD 115|
+| WIP Oct 2025 | 54/57 | TBD 164 + 19 + 18 | TBD 49 | TBD 152|
 | Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
@@ -46,6 +46,8 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>WIP October 2025</summary>
 
+JDK25 aarch64 Windows and JDK17 x32 Windows will not be published (not passing all required test targets).  Larger than normal set of infrastructure issues in the Temurin Compliance project, listed in the TC retrospective, needs coordinated plan to ensure does not repeat in future release periods.
+
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
 |               jdk8u472-ga| Mon Oct 13 21:25:43 UTC 2025 | Wed Oct 22 01:18:09 UTC 2025 |                -8 |
@@ -61,8 +63,10 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |    ppc64le|        linux |  11-04-2025 |              7/13 |         No |        jdk8u472-b08_adopt|
 |        x64|          mac |  11-06-2025 |              2/15 |         No |        jdk8u472-b08_adopt|
 |      ppc64|          aix |  11-06-2025 |              7/15 |         No |        jdk8u472-b08_adopt|
+|        arm|        linux |  11-07-2025 |              7/16 |         No | jdk8u472-b08-aarch32-20251022_adopt|
+|        x32|      windows |  11-08-2025 |              7/17 |         No |        jdk8u472-b08_adopt|
 
-On-Time 1(14%)  Late: 6(85%)
+On-Time 1(11%)  Late: 8(88%)
 
 ---
 
@@ -83,8 +87,10 @@ On-Time 1(14%)  Late: 6(85%)
 |      s390x|        linux |  11-04-2025 |              7/13 |         No |       jdk-11.0.29+7_adopt|
 |    ppc64le|        linux |  11-05-2025 |              7/14 |         No |       jdk-11.0.29+7_adopt|
 |        x64|          mac |  11-06-2025 |              2/15 |         No |       jdk-11.0.29+7_adopt|
+|        x32|      windows |  11-07-2025 |              7/16 |         No |       jdk-11.0.29+7_adopt|
+|        arm|        linux |  11-07-2025 |              7/16 |         No |       jdk-11.0.29+7_adopt|
 
-On-Time 1(11%)  Late: 8(88%)
+On-Time 1(9%)  Late: 10(90%)
 
 
 ---
