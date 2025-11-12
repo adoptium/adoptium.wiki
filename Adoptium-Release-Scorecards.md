@@ -15,8 +15,8 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Oct 2025 | 54/57 | TBD 164 + 19 + 18 | TBD 49 | TBD 152|
-| Sep 2025 |  11 | 26 | 8| 18 (aarch64 Windows not published)|
+| WIP Oct 2025 | 54/56 | TBD 201 | TBD 49 | TBD 152 (JDK25 aarch64 Windows & JDK17 x32 Windows not published)|
+| Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
 | Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
