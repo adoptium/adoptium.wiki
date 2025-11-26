@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| WIP Oct 2025 | 54/56 | TBD 201 | TBD 49 | TBD 152 (JDK25 aarch64 Windows & JDK17 x32 Windows not published)|
+| Oct 2025 | 54/56 | 277 | 49 | 228 (JDK25 aarch64 Windows not published)|
 | Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
 | Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
@@ -65,8 +65,10 @@ JDK25 aarch64 Windows and JDK17 x32 Windows will not be published (not passing a
 |      ppc64|          aix |  11-06-2025 |              7/15 |         No |        jdk8u472-b08_adopt|
 |        arm|        linux |  11-07-2025 |              7/16 |         No | jdk8u472-b08-aarch32-20251022_adopt|
 |        x32|      windows |  11-08-2025 |              7/17 |         No |        jdk8u472-b08_adopt|
+|        x64|      solaris |  11-25-2025 |              7/34 |         No |        jdk8u472-b08_adopt|
+|    sparcv9|      solaris |  11-25-2025 |              7/34 |         No |        jdk8u472-b08_adopt|
 
-On-Time 1(11%)  Late: 8(88%)
+On-Time 1(9%)  Late: 10(90%)
 
 ---
 
@@ -114,8 +116,9 @@ On-Time 1(9%)  Late: 10(90%)
 |    ppc64le|        linux |  11-05-2025 |              7/14 |         No |      jdk-17.0.17+10_adopt|
 |        x64|          mac |  11-06-2025 |              2/15 |         No |      jdk-17.0.17+10_adopt|
 |      s390x|        linux |  11-06-2025 |              7/15 |         No |      jdk-17.0.17+10_adopt|
+|        x32|      windows |  11-20-2025 |              7/29 |         No |      jdk-17.0.17+10_adopt|
 
-On-Time 4(36%)  Late: 7(63%)
+On-Time 4(33%)  Late: 8(66%)
 
 ---
 
