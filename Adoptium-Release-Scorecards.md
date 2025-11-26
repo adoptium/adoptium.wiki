@@ -44,7 +44,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>WIP October 2025</summary>
+<details><summary>October 2025</summary>
 
 JDK25 aarch64 Windows and JDK17 x32 Windows will not be published (not passing all required test targets).  Larger than normal set of infrastructure issues in the Temurin Compliance project, listed in the TC retrospective, needs coordinated plan to ensure does not repeat in future release periods.
 
