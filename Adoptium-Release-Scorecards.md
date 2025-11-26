@@ -46,7 +46,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>October 2025</summary>
 
-JDK25 aarch64 Windows and JDK17 x32 Windows will not be published (not passing all required test targets).  Larger than normal set of infrastructure issues in the Temurin Compliance project, listed in the TC retrospective, needs coordinated plan to ensure does not repeat in future release periods.
+JDK25 aarch64 Windows will not be published (not passing all required test targets).  Larger than normal set of infrastructure issues in the Temurin Compliance project, listed in the TC retrospective, needs coordinated plan to ensure does not repeat in future release periods.  JDK17 win32 was delayed due to compiler changes that broke testing, we had to fall back to previous compiler environment from July in order to publish this platform.  The golf score was particularly high, in part to the JDK17 win32 (22 days late) and the 2 JDK8 Solaris platforms (cumulatively 54 days late).  Those 3 products accounted for 76 of the 277 days over. 
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
