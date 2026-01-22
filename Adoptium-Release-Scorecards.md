@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
+| Jan 2026 WIP| TBD | TBD | TBD | TBD |
 | Oct 2025 | 57/58 | 277 | 49 | 228 (JDK25 aarch64 Windows not published)|
 | Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
@@ -43,6 +44,39 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>Jan 2026 WIP</summary>
+
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.18-ga| Thu Jan 15 15:23:06 UTC 2026 | Thu Jan 15 15:47:17 UTC 2026 |                 0 |
+|       jdk-17.0.18+8_adopt| Tue Jan 20 21:42:13 UTC 2026 | Tue Jan 20 21:42:13 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-21-2026 |               2/0 |        Yes |       jdk-17.0.18+8_adopt|
+|        x64| alpine-linux |  01-21-2026 |               7/0 |        Yes |       jdk-17.0.18+8_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-21.0.10-ga| Thu Jan 15 15:34:19 UTC 2026 | Thu Jan 15 15:48:27 UTC 2026 |                 0 |
+|       jdk-21.0.10+7_adopt| Tue Jan 20 22:01:33 UTC 2026 | Tue Jan 20 22:01:34 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-21-2026 |               2/0 |        Yes |       jdk-21.0.10+7_adopt|
+|        x64| alpine-linux |  01-21-2026 |               7/0 |        Yes |       jdk-21.0.10+7_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+</details>
 
 <details><summary>October 2025</summary>
 
