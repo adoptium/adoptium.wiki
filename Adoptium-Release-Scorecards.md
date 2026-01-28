@@ -47,6 +47,21 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>Jan 2026 WIP</summary>
 
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.30-ga| Wed Jan 14 04:13:54 UTC 2026 | Wed Jan 21 04:41:06 UTC 2026 |                -7 |
+|       jdk-11.0.30+7_adopt| Wed Jan 21 05:07:12 UTC 2026 | Wed Jan 21 05:07:12 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  01-28-2026 |               2/7 |         No |       jdk-11.0.30+7_adopt|
+|    ppc64le|        linux |  01-28-2026 |               7/7 |        Yes |       jdk-11.0.30+7_adopt|
+|        x64| alpine-linux |  01-28-2026 |               7/7 |        Yes |       jdk-11.0.30+7_adopt|
+
+On-Time 2(66%)  Late: 1(33%)
+
+---
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -79,8 +94,10 @@ On-Time 6(100%)  Late: 0(0%)
 |        x64| alpine-linux |  01-21-2026 |               7/0 |        Yes |       jdk-21.0.10+7_adopt|
 |    aarch64| alpine-linux |  01-22-2026 |               7/1 |        Yes |       jdk-21.0.10+7_adopt|
 |    ppc64le|        linux |  01-23-2026 |               7/2 |        Yes |       jdk-21.0.10+7_adopt|
+|    riscv64|        linux |  01-27-2026 |               7/6 |        Yes |       jdk-21.0.10+7_adopt|
+|    aarch64|        linux |  01-28-2026 |               2/7 |         No |       jdk-21.0.10+7_adopt|
 
-On-Time 4(100%)  Late: 0(0%)
+On-Time 5(83%)  Late: 1(16%)
 
 ---
 
@@ -89,6 +106,7 @@ On-Time 4(100%)  Late: 0(0%)
 |             jdk-25.0.2-ga| Thu Dec 18 08:04:02 UTC 2025 | Tue Jan 20 20:15:18 UTC 2026 |               -33 |
 |       jdk-25.0.2+10_adopt| Wed Jan 21 09:20:26 UTC 2026 | Wed Jan 21 09:22:22 UTC 2026 |                 0 |
 
+---
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
@@ -97,8 +115,9 @@ On-Time 4(100%)  Late: 0(0%)
 |    riscv64|        linux |  01-23-2026 |               7/1 |        Yes |       jdk-25.0.2+10_adopt|
 |    ppc64le|        linux |  01-23-2026 |               7/2 |        Yes |       jdk-25.0.2+10_adopt|
 |      s390x|        linux |  01-23-2026 |               7/2 |        Yes |       jdk-25.0.2+10_adopt|
+|        x64| alpine-linux |  01-26-2026 |               7/5 |        Yes |       jdk-25.0.2+10_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 6(100%)  Late: 0(0%)
 
 </details>
 
