@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
 | --- | ---- | --- | --- | --- |
-| Jan 2026 WIP| 26 / 52 | WIP 25 | WIP 77 | WIP -51 (JDK25 aarch64 Windows pulled from release plan & won't be published)|
+| Jan 2026 WIP| 29 / 52 | WIP 38 | WIP 78 | WIP -40 (JDK25 aarch64 Windows pulled from release plan & won't be published)|
 | Oct 2025 | 57/58 | 277 | 49 | 228 (JDK25 aarch64 Windows not published)|
 | Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|
 | Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
@@ -46,6 +46,19 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 ---
 
 <details><summary>Jan 2026 WIP</summary>
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u482-ga| Wed Jan 14 04:15:56 UTC 2026 | Wed Jan 21 04:37:36 UTC 2026 |                -7 |
+|        jdk8u482-b08_adopt| Wed Jan 21 05:14:12 UTC 2026 | Wed Jan 21 05:14:12 UTC 2026 |                 0 |
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    ppc64le|        linux |  01-29-2026 |               7/8 |         No |        jdk8u482-b08_adopt|
+
+On-Time 0(0%)  Late: 1(100%)
+
+---
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -99,8 +112,9 @@ On-Time 6(85%)  Late: 1(14%)
 |    aarch64|        linux |  01-28-2026 |               2/7 |         No |       jdk-21.0.10+7_adopt|
 |      ppc64|          aix |  01-29-2026 |               7/8 |         No |       jdk-21.0.10+7_adopt|
 |      s390x|        linux |  01-29-2026 |               7/8 |         No |       jdk-21.0.10+7_adopt|
+|        x64|          mac |  01-30-2026 |               2/9 |         No |       jdk-21.0.10+7_adopt|
 
-On-Time 5(62%)  Late: 3(37%)
+On-Time 5(55%)  Late: 4(44%)
 
 ---
 
@@ -121,8 +135,9 @@ On-Time 5(62%)  Late: 3(37%)
 |        x64| alpine-linux |  01-26-2026 |               7/5 |        Yes |       jdk-25.0.2+10_adopt|
 |    aarch64|        linux |  01-29-2026 |               2/8 |         No |       jdk-25.0.2+10_adopt|
 |      ppc64|          aix |  01-29-2026 |               7/8 |         No |       jdk-25.0.2+10_adopt|
+|    aarch64|          mac |  01-30-2026 |               2/8 |         No |       jdk-25.0.2+10_adopt|
 
-On-Time 6(75%)  Late: 2(25%)
+On-Time 6(66%)  Late: 3(33%)
 
 </details>
 
