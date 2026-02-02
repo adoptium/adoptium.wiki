@@ -13,31 +13,31 @@ Primary platforms target is to release within  **2 days**, Secondary platforms t
 
 What does 'par' mean?  One definition is the amount taken as an average or norm, an accepted standard.  The targets we set for ourselves, 2 days and 7 days then are our average or norm that we are trying to beat.  _Total Days over Par_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total Days under Par_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.  Combining the two, we can then create a succinct metric, 'Days Over minus Days Under' which, and just like a golf score where **the lower the number, the better we did**.
 
-| Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) |
-| --- | ---- | --- | --- | --- |
-| Jan 2026 WIP| 35 / 52 | WIP 86 | WIP 75 | WIP 11 (JDK25 aarch64 Windows pulled from release plan & won't be published)|
-| Oct 2025 | 57/58 | 277 | 49 | 228 (JDK25 aarch64 Windows not published)|
-| Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|
-| Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) |
-| Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|
-| Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | 
-| Jan 2025 | 58 | 7 | 90 | -83 |
-| Oct 2024 | 57 | 31 | 66 | -35 |
-| Sep 2024 | 11 | 0 | 41 | -41 |
-| Jul 2024 | 56 | 2 | 105 | -103 (best score)|
-| Apr 2024 | 54 | 2 | 101 | -99 |
-| Mar 2024 | 9 |  0 |  30 | -30  |
-| Jan 2024 |41 | 15 | 65 | -50 |
-| Oct 2023 |36 | 58 | 40 | 18 |
-| Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |
-| Jul 2023 | 37 | 17 |  56 |  -39 |
-| Apr 2023 | 39 | 4 | 55 | -51 |
-| Mar 2023 | 7| 0 | 27 | -27|
-| Jan 2023 |41 | 13 | 49 | -36|
-| Oct 2022| 42 | 260 | 3| 257 (worst score)|
-| Jul 2022 |42 | 58 |60 | -2|
-| Apr 2022 | 42| 229 |13 |216 |
-| Jan 2022 | 41 | 181 | 30| 151|
+| Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
+| --- | ---- | --- | --- | --- | --- |
+| Jan 2026 WIP| 35 / 52 | WIP 86 | WIP 75 | WIP 11 (JDK25 aarch64 Windows not published)| 0.314 |
+| Oct 2025 | 57/58 | 277 | 49 | 228 (JDK25 aarch64 Windows not published)| 4 |
+| Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|1.636 |
+| Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) | 1.965 |
+| Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|-1.279 |
+| Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | -1.5 |
+| Jan 2025 | 58 | 7 | 90 | -83 | -1.431|
+| Oct 2024 | 57 | 31 | 66 | -35 |-0.614 |
+| Sep 2024 | 11 | 0 | 41 | -41 | -3.727 |
+| Jul 2024 | 56 | 2 | 105 | -103 (best score)| -1.839|
+| Apr 2024 | 54 | 2 | 101 | -99 | -1.833|
+| Mar 2024 | 9 |  0 |  30 | -30  | -3.333|
+| Jan 2024 |41 | 15 | 65 | -50 | -1.219|
+| Oct 2023 |36 | 58 | 40 | 18 | 0.5 |
+| Sep 2023 *OCTLAv4 adjustment  |7 | 1 | 13 | -12 |-1.714|
+| Jul 2023 | 37 | 17 |  56 |  -39 |-1.054 |
+| Apr 2023 | 39 | 4 | 55 | -51 | -1.307|
+| Mar 2023 | 7| 0 | 27 | -27|-3.857 |
+| Jan 2023 |41 | 13 | 49 | -36| -0.878|
+| Oct 2022| 42 | 260 | 3| 257 (worst score)| 6.119|
+| Jul 2022 |42 | 58 |60 | -2|-0.047|
+| Apr 2022 | 42| 229 |13 |216 | 5.142|
+| Jan 2022 | 41 | 181 | 30| 151|3.682 |
 
 _Days Over minus Days Under_ measure, is a generalized measure of how a release went, consider it our 'golf score', the smaller the better.  Large positive numbers indicate that the release did not go smoothly.  Negative numbers indicate a smoother release period.  If the overall number becomes sufficiently small (an impressively negative number) consistently for several release periods, it may indicate that it is time to adjust the targets to be harder to achieve (instead of 2 days, move to 1 day, instead of 7 move to 5, and so forth).
 
