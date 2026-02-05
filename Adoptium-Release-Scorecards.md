@@ -15,12 +15,12 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| Jan 2026 WIP| 46 / 52 | WIP 191 | WIP 77 | WIP 114 (JDK25 aarch64 Windows not published)| 2.478 |
-| Oct 2025 | 57/58 | 277 | 49 | 228 (JDK25 aarch64 Windows not published)| 4 |
-| Sep 2025 |  11 | 26 | 8| 18 (JDK25 aarch64 Windows not published)|1.636 |
-| Jul 2025 |  57 | 174 | 62| 112 (and 1 platform not published) | 1.965 |
-| Apr 2025 |  55 | 21 | 64| -43 (and 1 platform not published)|-1.279 |
-| Mar 2025 | 10 | 4 | 19 | -15 (and 2 platforms not published) | -1.5 |
+| Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
+| Oct 2025 | 57 | 277 | 49 | 228 | 4 |
+| Sep 2025 |  11 | 26 | 8| 18 |1.636 |
+| Jul 2025 |  57 | 174 | 62| 112  | 1.965 |
+| Apr 2025 |  55 | 21 | 64| -43 |-1.279 |
+| Mar 2025 | 10 | 4 | 19 | -15  | -1.5 |
 | Jan 2025 | 58 | 7 | 90 | -83 | -1.431|
 | Oct 2024 | 57 | 31 | 66 | -35 |-0.614 |
 | Sep 2024 | 11 | 0 | 41 | -41 | -3.727 |
@@ -45,7 +45,9 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>Jan 2026 WIP</summary>
+<details><summary>January 2026</summary>
+
+JDK25 aarch64 Windows will not be published.  x32 Windows, sparcv9 Solaris, and x86-64 Solaris were not part of this release, as they have been removed from the program plan.  Improvements have been made in release times on Linux platforms, so we will now turn attention to improving Windows and Mac delivery times for April 2026 release as they are still not good.   
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -60,8 +62,10 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 |        x64| alpine-linux |  02-02-2026 |              7/12 |         No |        jdk8u482-b08_adopt|
 |      ppc64|          aix |  02-03-2026 |              7/13 |         No |        jdk8u482-b08_adopt|
 |        arm|        linux |  02-04-2026 |              7/14 |         No | jdk8u482-b08-aarch32-20260122_adopt|
+|        x64|          mac |  02-04-2026 |              2/14 |         No |        jdk8u482-b08_adopt|
+|        x64|      windows |  02-04-2026 |              2/14 |         No |        jdk8u482-b08_adopt|
 
-On-Time 0(0%)  Late: 6(100%)
+On-Time 0(0%)  Late: 8(100%)
 
 ---
 
@@ -82,8 +86,9 @@ On-Time 0(0%)  Late: 6(100%)
 |    aarch64|        linux |  02-03-2026 |              2/13 |         No |       jdk-11.0.30+7_adopt|
 |      ppc64|          aix |  02-03-2026 |              7/13 |         No |       jdk-11.0.30+7_adopt|
 |        x64|          mac |  02-03-2026 |              2/13 |         No |       jdk-11.0.30+7_adopt|
+|    aarch64|          mac |  02-04-2026 |              2/14 |         No |       jdk-11.0.30+7_adopt|
 
-On-Time 2(22%)  Late: 7(77%)
+On-Time 2(20%)  Late: 8(80%)
 
 ---
 
@@ -104,8 +109,10 @@ On-Time 2(22%)  Late: 7(77%)
 |    aarch64|        linux |  01-29-2026 |               2/8 |         No |       jdk-17.0.18+8_adopt|
 |      ppc64|          aix |  02-02-2026 |              7/12 |         No |       jdk-17.0.18+8_adopt|
 |        x64|          mac |  02-03-2026 |              2/13 |         No |       jdk-17.0.18+8_adopt|
+|    aarch64|          mac |  02-04-2026 |              2/14 |         No |       jdk-17.0.18+8_adopt|
+|        x64|      windows |  02-04-2026 |              2/14 |         No |       jdk-17.0.18+8_adopt|
 
-On-Time 6(66%)  Late: 3(33%)
+On-Time 6(54%)  Late: 5(45%)
 
 ---
 
@@ -128,8 +135,9 @@ On-Time 6(66%)  Late: 3(33%)
 |        x64|          mac |  01-30-2026 |               2/9 |         No |       jdk-21.0.10+7_adopt|
 |    aarch64|          mac |  02-03-2026 |              2/13 |         No |       jdk-21.0.10+7_adopt|
 |        x64|      windows |  02-03-2026 |              2/13 |         No |       jdk-21.0.10+7_adopt|
+|    aarch64|      windows |  02-05-2026 |              7/15 |         No |       jdk-21.0.10+7_adopt|
 
-On-Time 5(45%)  Late: 6(54%)
+On-Time 5(41%)  Late: 7(58%)
 
 ---
 
