@@ -5,4 +5,5 @@
 
 -----
 
-![AdoptiumReleaseV2](https://github.com/user-attachments/assets/28e381b2-cc66-4f25-9de6-c45851543fcf)
+
+![AdoptiumReleaseV2](https://github.com/user-attachments/assets/74ef24f5-fc88-45d6-aaa2-e1be893e4774)
