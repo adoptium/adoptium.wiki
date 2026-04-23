@@ -15,6 +15,8 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
+| WIP Apr 2026 | xx | xx| xx | xx | xx |
+| Mar 2026 | xx | xx| xx | xx | xx |
 | Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
 | Oct 2025 | 57 | 277 | 49 | 228 | 4 |
 | Sep 2025 |  11 | 26 | 8| 18 |1.636 |
@@ -44,6 +46,15 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>April 2026</summary>
+
+</details>
+
+<details><summary>March 2026</summary>
+
+March 2026 has not been calculated, will have to account for the loss of time due to delays in questioning TCK material described in this [issue comment](https://github.com/adoptium/temurin/issues/115#issuecomment-4155570735).
+</details>
 
 <details><summary>January 2026</summary>
 
