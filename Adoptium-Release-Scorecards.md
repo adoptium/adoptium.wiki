@@ -47,7 +47,10 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>April 2026</summary>
+<details><summary>WIP April 2026</summary>
+
+This is the first release with 5 LTS versions plus latest version.  This means more products than we have ever previously produced, and it is pushing our infrastructure to breaking points.  Capacity planning and fundraising are underway in order to be able to be more able to deliver within our targeted goals.
+
 
 </details>
 
