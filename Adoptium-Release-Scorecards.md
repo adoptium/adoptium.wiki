@@ -53,6 +53,23 @@ This is the first release with 5 LTS versions plus latest version.  This means m
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.31-ga| Thu Apr 16 21:03:39 UTC 2026 | Wed Apr 22 13:38:13 UTC 2026 |                -5 |
+|      jdk-11.0.31+11_adopt| Wed Apr 22 13:07:14 UTC 2026 | Wed Apr 22 13:07:14 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  04-28-2026 |               2/5 |         No |      jdk-11.0.31+11_adopt|
+|      ppc64|          aix |  04-28-2026 |               7/5 |        Yes |      jdk-11.0.31+11_adopt|
+|    aarch64|          mac |  04-28-2026 |               2/5 |         No |      jdk-11.0.31+11_adopt|
+|        x64|          mac |  04-28-2026 |               2/5 |         No |      jdk-11.0.31+11_adopt|
+
+On-Time 1(25%)  Late: 3(75%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
 |            jdk-17.0.19-ga| Fri Apr 17 19:11:39 UTC 2026 | Fri Apr 17 19:19:08 UTC 2026 |                 0 |
 |      jdk-17.0.19+10_adopt| Tue Apr 21 20:42:14 UTC 2026 | Tue Apr 21 20:42:15 UTC 2026 |                 0 |
 
@@ -62,8 +79,11 @@ This is the first release with 5 LTS versions plus latest version.  This means m
 |        x64|        linux |  04-22-2026 |               2/0 |        Yes |      jdk-17.0.19+10_adopt|
 |    ppc64le|        linux |  04-23-2026 |               7/1 |        Yes |      jdk-17.0.19+10_adopt|
 |        x64| alpine-linux |  04-24-2026 |               7/2 |        Yes |      jdk-17.0.19+10_adopt|
+|        x64|          mac |  04-28-2026 |               2/6 |         No |      jdk-17.0.19+10_adopt|
+|    aarch64|          mac |  04-28-2026 |               2/6 |         No |      jdk-17.0.19+10_adopt|
 
-On-Time 3(100%)  Late: 0(0%)
+On-Time 3(60%)  Late: 2(40%)
+
 
 ---
 
@@ -80,8 +100,9 @@ On-Time 3(100%)  Late: 0(0%)
 |        x64| alpine-linux |  04-25-2026 |               7/3 |        Yes |      jdk-21.0.11+10_adopt|
 |    aarch64|          mac |  04-27-2026 |               2/5 |         No |      jdk-21.0.11+10_adopt|
 |        x64|          mac |  04-27-2026 |               2/5 |         No |      jdk-21.0.11+10_adopt|
+|      ppc64|          aix |  04-28-2026 |               7/6 |        Yes |      jdk-21.0.11+10_adopt|
 
-On-Time 3(60%)  Late: 2(40%)
+On-Time 4(66%)  Late: 2(33%)
 
 ---
 
