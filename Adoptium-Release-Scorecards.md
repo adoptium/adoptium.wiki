@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Apr 2026 | xx | xx| xx | xx | xx |
+| WIP Apr 2026 | 44/63 | xx| xx | xx | xx |
 | Mar 2026 | xx | xx| xx | xx | xx |
 | Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
 | Oct 2025 | 57 | 277 | 49 | 228 | 4 |
@@ -50,6 +50,21 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 <details><summary>WIP April 2026</summary>
 
 This is the first release with 5 LTS versions plus latest version.  This means more products than we have ever previously produced, and it is pushing our infrastructure to breaking points.  Capacity planning and fundraising are underway in order to be able to be more able to deliver within our targeted goals.
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u492-ga| Fri Apr 17 17:04:32 UTC 2026 | Wed Apr 22 12:39:07 UTC 2026 |                -4 |
+|        jdk8u492-b09_adopt| Wed Apr 22 13:14:14 UTC 2026 | Wed Apr 22 13:14:14 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  05-04-2026 |              2/11 |         No |        jdk8u492-b09_adopt|
+|    aarch64|        linux |  05-04-2026 |              2/11 |         No |        jdk8u492-b09_adopt|
+
+On-Time 0(0%)  Late: 2(100%)
+
+---
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -90,8 +105,10 @@ On-Time 5(50%)  Late: 5(50%)
 |      ppc64|          aix |  04-29-2026 |               7/7 |        Yes |      jdk-17.0.19+10_adopt|
 |    riscv64|        linux |  04-29-2026 |               7/7 |        Yes |      jdk-17.0.19+10_adopt|
 |    aarch64|        linux |  04-30-2026 |               2/8 |         No |      jdk-17.0.19+10_adopt|
+|        x64|      windows |  05-04-2026 |              2/12 |         No |      jdk-17.0.19+10_adopt|
+|        arm|        linux |  05-04-2026 |              7/12 |         No |      jdk-17.0.19+10_adopt|
 
-On-Time 5(62%)  Late: 3(37%)
+On-Time 5(50%)  Late: 5(50%)
 
 ---
 
@@ -112,8 +129,10 @@ On-Time 5(62%)  Late: 3(37%)
 |        x64|      windows |  04-28-2026 |               2/6 |         No |      jdk-21.0.11+10_adopt|
 |    aarch64|        linux |  04-30-2026 |               2/8 |         No |      jdk-21.0.11+10_adopt|
 |    ppc64le|        linux |  04-30-2026 |               7/8 |         No |      jdk-21.0.11+10_adopt|
+|      s390x|        linux |  05-04-2026 |              7/12 |         No |      jdk-21.0.11+10_adopt|
+|    riscv64|        linux |  05-04-2026 |              7/12 |         No |      jdk-21.0.11+10_adopt|
 
-On-Time 4(44%)  Late: 5(55%)
+On-Time 4(36%)  Late: 7(63%)
 
 ---
 
@@ -138,6 +157,9 @@ On-Time 4(44%)  Late: 5(55%)
 |    aarch64|        linux |  04-30-2026 |               2/8 |         No |        jdk-25.0.3+9_adopt|
 
 On-Time 9(81%)  Late: 2(18%)
+
+---
+
 
 
 </details>
