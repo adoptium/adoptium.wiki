@@ -62,8 +62,12 @@ This is the first release with 5 LTS versions plus latest version.  This means m
 |        x64|        linux |  05-04-2026 |              2/11 |         No |        jdk8u492-b09_adopt|
 |    aarch64|        linux |  05-04-2026 |              2/11 |         No |        jdk8u492-b09_adopt|
 |        x64|          mac |  05-04-2026 |              2/12 |         No |        jdk8u492-b09_adopt|
+|        arm|        linux |  05-05-2026 |              7/12 |         No | jdk8u492-b09-aarch32-20260428_adopt|
+|        x64| alpine-linux |  05-05-2026 |              7/13 |         No |        jdk8u492-b09_adopt|
+|      ppc64|          aix |  05-06-2026 |              7/13 |         No |        jdk8u492-b09_adopt|
+|    ppc64le|        linux |  05-06-2026 |              7/13 |         No |        jdk8u492-b09_adopt|
 
-On-Time 0(0%)  Late: 3(100%)
+On-Time 0(0%)  Late: 7(100%)
 
 ---
 
@@ -108,8 +112,9 @@ On-Time 5(50%)  Late: 5(50%)
 |    aarch64|        linux |  04-30-2026 |               2/8 |         No |      jdk-17.0.19+10_adopt|
 |        x64|      windows |  05-04-2026 |              2/12 |         No |      jdk-17.0.19+10_adopt|
 |        arm|        linux |  05-04-2026 |              7/12 |         No |      jdk-17.0.19+10_adopt|
+|      s390x|        linux |  05-04-2026 |              7/12 |         No |      jdk-17.0.19+10_adopt|
 
-On-Time 5(50%)  Late: 5(50%)
+On-Time 5(45%)  Late: 6(54%)
 
 ---
 
