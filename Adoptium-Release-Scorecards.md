@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Apr 2026 | 60/63 | xx| xx | xx | xx |
+| WIP Apr 2026 | 62/63 | xx| xx | xx | xx |
 | Mar 2026 | xx | xx| xx | xx | xx |
 | Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
 | Oct 2025 | 57 | 277 | 49 | 228 | 4 |
@@ -137,8 +137,9 @@ On-Time 5(45%)  Late: 6(54%)
 |    ppc64le|        linux |  04-30-2026 |               7/8 |         No |      jdk-21.0.11+10_adopt|
 |      s390x|        linux |  05-04-2026 |              7/12 |         No |      jdk-21.0.11+10_adopt|
 |    riscv64|        linux |  05-04-2026 |              7/12 |         No |      jdk-21.0.11+10_adopt|
+|    aarch64|      windows |  05-14-2026 |              7/22 |         No |      jdk-21.0.11+10_adopt|
 
-On-Time 4(36%)  Late: 7(63%)
+On-Time 4(33%)  Late: 8(66%)
 
 ---
 
