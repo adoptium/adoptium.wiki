@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
+| WIP Jul 2026 | xx/63 | xx| xx | xx | xx |
 | WIP Apr 2026 | 62/63 | xx| xx | xx | xx |
 | Mar 2026 | xx | xx| xx | xx | xx |
 | Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
@@ -46,6 +47,112 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+<details><summary>WIP July 2026</summary>
+
+Improvement over April 2026 release efforts.  Jenkins server remained stable, no build pipelines needed to be rerun.  More platforms delivered within the target 2 and 7 day windows.
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-11.0.32-ga| Wed Jul  8 16:16:00 UTC 2026 | Tue Jul 21 20:25:59 UTC 2026 |               -13 |
+|       jdk-11.0.32+9_adopt| Tue Jul 21 21:07:16 UTC 2026 | Tue Jul 21 21:07:16 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-24-2026 |               2/2 |        Yes |       jdk-11.0.32+9_adopt|
+|    aarch64|        linux |  07-24-2026 |               2/2 |        Yes |       jdk-11.0.32+9_adopt|
+|        x64| alpine-linux |  07-27-2026 |               7/5 |        Yes |       jdk-11.0.32+9_adopt|
+|    ppc64le|        linux |  07-27-2026 |               7/5 |        Yes |       jdk-11.0.32+9_adopt|
+|      ppc64|          aix |  07-28-2026 |               7/6 |        Yes |       jdk-11.0.32+9_adopt|
+|      s390x|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-11.0.32+9_adopt|
+|        arm|        linux |  07-29-2026 |               7/7 |        Yes |       jdk-11.0.32+9_adopt|
+|        x64|      windows |  07-29-2026 |               2/7 |         No |       jdk-11.0.32+9_adopt|
+
+On-Time 7(87%)  Late: 1(12%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-17.0.20-ga| Mon Jul 13 06:55:50 UTC 2026 | Tue Jul 21 21:09:12 UTC 2026 |                -8 |
+|       jdk-17.0.20+8_adopt| Tue Jul 21 21:42:15 UTC 2026 | Tue Jul 21 21:42:15 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-24-2026 |               2/2 |        Yes |       jdk-17.0.20+8_adopt|
+|    ppc64le|        linux |  07-24-2026 |               7/2 |        Yes |       jdk-17.0.20+8_adopt|
+|        x64|          mac |  07-24-2026 |               2/2 |        Yes |       jdk-17.0.20+8_adopt|
+|        x64| alpine-linux |  07-24-2026 |               7/2 |        Yes |       jdk-17.0.20+8_adopt|
+|      s390x|        linux |  07-24-2026 |               7/2 |        Yes |       jdk-17.0.20+8_adopt|
+|    riscv64|        linux |  07-27-2026 |               7/5 |        Yes |       jdk-17.0.20+8_adopt|
+|        arm|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-17.0.20+8_adopt|
+|    aarch64|        linux |  07-28-2026 |               2/6 |         No |       jdk-17.0.20+8_adopt|
+|        x64|      windows |  07-29-2026 |               2/7 |         No |       jdk-17.0.20+8_adopt|
+
+On-Time 7(77%)  Late: 2(22%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-21.0.12-ga| Mon Jul 13 06:55:55 UTC 2026 | Tue Jul 21 21:03:40 UTC 2026 |                -8 |
+|       jdk-21.0.12+8_adopt| Tue Jul 21 21:09:15 UTC 2026 | Tue Jul 21 21:09:16 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-24-2026 |               2/2 |        Yes |       jdk-21.0.12+8_adopt|
+|    aarch64|        linux |  07-24-2026 |               2/2 |        Yes |       jdk-21.0.12+8_adopt|
+|    ppc64le|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-21.0.12+8_adopt|
+|      ppc64|          aix |  07-28-2026 |               7/6 |        Yes |       jdk-21.0.12+8_adopt|
+|        x64| alpine-linux |  07-28-2026 |               7/6 |        Yes |       jdk-21.0.12+8_adopt|
+|    riscv64|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-21.0.12+8_adopt|
+|        x64|          mac |  07-28-2026 |               2/6 |         No |       jdk-21.0.12+8_adopt|
+|      s390x|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-21.0.12+8_adopt|
+|        x64|      windows |  07-29-2026 |               2/7 |         No |       jdk-21.0.12+8_adopt|
+
+On-Time 7(77%)  Late: 2(22%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-25.0.4-ga| Mon Jul 13 06:56:01 UTC 2026 | Tue Jul 21 20:45:19 UTC 2026 |                -8 |
+|        jdk-25.0.4+7_adopt| Tue Jul 21 21:45:16 UTC 2026 | Tue Jul 21 21:45:17 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|      windows |  07-27-2026 |               2/5 |         No |        jdk-25.0.4+7_adopt|
+|        x64|          mac |  07-28-2026 |               2/6 |         No |        jdk-25.0.4+7_adopt|
+|    aarch64|          mac |  07-28-2026 |               2/6 |         No |        jdk-25.0.4+7_adopt|
+|      ppc64|          aix |  07-29-2026 |               7/7 |        Yes |        jdk-25.0.4+7_adopt|
+|    aarch64|        linux |  07-29-2026 |               2/7 |         No |        jdk-25.0.4+7_adopt|
+|    ppc64le|        linux |  07-29-2026 |               7/7 |        Yes |        jdk-25.0.4+7_adopt|
+|        x64| alpine-linux |  07-29-2026 |               7/7 |        Yes |        jdk-25.0.4+7_adopt|
+|    riscv64|        linux |  07-29-2026 |               7/7 |        Yes |        jdk-25.0.4+7_adopt|
+|        x64|        linux |  07-29-2026 |               2/7 |         No |        jdk-25.0.4+7_adopt|
+
+On-Time 4(44%)  Late: 5(55%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-26.0.2-ga| Wed Jun 17 07:37:29 UTC 2026 | Tue Jul 21 15:41:58 UTC 2026 |               -34 |
+|       jdk-26.0.2+10_adopt| Tue Jul 21 16:30:14 UTC 2026 | Tue Jul 21 16:30:15 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|          mac |  07-28-2026 |               2/6 |         No |       jdk-26.0.2+10_adopt|
+|    aarch64|          mac |  07-28-2026 |               2/6 |         No |       jdk-26.0.2+10_adopt|
+|        x64|        linux |  07-29-2026 |               2/7 |         No |       jdk-26.0.2+10_adopt|
+
+On-Time 0(0%)  Late: 3(100%)
+
+</details>
 
 <details><summary>WIP April 2026</summary>
 
