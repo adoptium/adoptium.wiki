@@ -16,8 +16,8 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
 | WIP Jul 2026 | 38/63 | xx| xx | xx | xx |
-| WIP Apr 2026 | 61/63 | 232| 55 | 177 | 2.9 |
-| Mar 2026 | xx | xx| xx | xx | xx |
+| Apr 2026 | 63/63 | 270| 55 | 215 | 3.41 |
+| Mar 2026 | -- | --| -- | -- | -- |
 | Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
 | Oct 2025 | 57 | 277 | 49 | 228 | 4 |
 | Sep 2025 |  11 | 26 | 8| 18 |1.636 |
@@ -154,9 +154,9 @@ On-Time 0(0%)  Late: 3(100%)
 
 </details>
 
-<details><summary>WIP April 2026</summary>
+<details><summary>April 2026</summary>
 
-This is the first release with 5 LTS versions plus latest version.  This means more products than we have ever previously produced, and it is pushing our infrastructure to breaking points.  Capacity planning and fundraising are underway in order to be able to be more able to deliver within our targeted goals.
+This is the first release with 5 LTS versions plus latest version.  This means more products than we have ever previously produced, and it is pushing our infrastructure to breaking points.  During this release, Jenkins crashed several times, pipelines had to be restarted from the beginning.  The team managed to recover but it caused overall delays and frustration.  Capacity planning and fundraising are underway in order to be able to be more able to deliver within our targeted goals.
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -173,9 +173,9 @@ This is the first release with 5 LTS versions plus latest version.  This means m
 |        x64| alpine-linux |  05-05-2026 |              7/13 |         No |        jdk8u492-b09_adopt|
 |      ppc64|          aix |  05-06-2026 |              7/13 |         No |        jdk8u492-b09_adopt|
 |    ppc64le|        linux |  05-06-2026 |              7/13 |         No |        jdk8u492-b09_adopt|
+|        x64|      windows |  05-12-2026 |              2/19 |         No |        jdk8u492-b09_adopt|
 
-On-Time 0(0%)  Late: 7(100%)
-
+On-Time 0(0%)  Late: 8(100%)
 ---
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
@@ -292,8 +292,9 @@ On-Time 9(81%)  Late: 2(18%)
 |        x64| alpine-linux |  05-07-2026 |              7/15 |         No |        jdk-26.0.1+8_adopt|
 |    aarch64|          mac |  05-07-2026 |              2/15 |         No |        jdk-26.0.1+8_adopt|
 |        x64|          mac |  05-07-2026 |              2/15 |         No |        jdk-26.0.1+8_adopt|
+|        x64|      windows |  05-15-2026 |              2/23 |         No |        jdk-26.0.1+8_adopt|
 
-On-Time 0(0%)  Late: 10(100%)
+On-Time 0(0%)  Late: 11(100%)
 
 ---
 
