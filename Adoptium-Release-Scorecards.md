@@ -176,6 +176,7 @@ This is the first release with 5 LTS versions plus latest version.  This means m
 |        x64|      windows |  05-12-2026 |              2/19 |         No |        jdk8u492-b09_adopt|
 
 On-Time 0(0%)  Late: 8(100%)
+
 ---
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
