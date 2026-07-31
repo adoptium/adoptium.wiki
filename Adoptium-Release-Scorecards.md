@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Jul 2026 | 39/63 | xx| xx | xx | xx |
+| WIP Jul 2026 | 53/63 | xx| xx | xx | xx |
 | Apr 2026 | 63/63 | 270| 55 | 215 | 3.41 |
 | Mar 2026 | -- | --| -- | -- | -- |
 | Jan 2026 | 52 | 259| 77 | 182 | 3.5 |
@@ -53,6 +53,25 @@ Improvement over April 2026 release efforts.  Jenkins server remained stable, no
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
+|               jdk8u502-ga| Thu Jul 16 13:42:58 UTC 2026 | Tue Jul 21 20:30:53 UTC 2026 |                -5 |
+|        jdk8u502-b07_adopt| Tue Jul 21 21:14:15 UTC 2026 | Tue Jul 21 21:14:15 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  07-31-2026 |               2/9 |         No |        jdk8u502-b07_adopt|
+|        x64| alpine-linux |  07-31-2026 |               7/9 |         No |        jdk8u502-b07_adopt|
+|    ppc64le|        linux |  07-31-2026 |               7/9 |         No |        jdk8u502-b07_adopt|
+|      ppc64|          aix |  07-31-2026 |               7/9 |         No |        jdk8u502-b07_adopt|
+|    aarch64|        linux |  07-31-2026 |               2/9 |         No |        jdk8u502-b07_adopt|
+|        x64|      windows |  07-31-2026 |               2/9 |         No |        jdk8u502-b07_adopt|
+
+On-Time 0(0%)  Late: 6(100%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
 |            jdk-11.0.32-ga| Wed Jul  8 16:16:00 UTC 2026 | Tue Jul 21 20:25:59 UTC 2026 |               -13 |
 |       jdk-11.0.32+9_adopt| Tue Jul 21 21:07:16 UTC 2026 | Tue Jul 21 21:07:16 UTC 2026 |                 0 |
 
@@ -67,8 +86,10 @@ Improvement over April 2026 release efforts.  Jenkins server remained stable, no
 |      s390x|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-11.0.32+9_adopt|
 |        arm|        linux |  07-29-2026 |               7/7 |        Yes |       jdk-11.0.32+9_adopt|
 |        x64|      windows |  07-29-2026 |               2/7 |         No |       jdk-11.0.32+9_adopt|
+|        x64|          mac |  07-30-2026 |               2/8 |         No |       jdk-11.0.32+9_adopt|
+|    aarch64|          mac |  07-30-2026 |               2/8 |         No |       jdk-11.0.32+9_adopt|
 
-On-Time 7(87%)  Late: 1(12%)
+On-Time 7(70%)  Late: 3(30%)
 
 ---
 
@@ -89,8 +110,9 @@ On-Time 7(87%)  Late: 1(12%)
 |        arm|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-17.0.20+8_adopt|
 |    aarch64|        linux |  07-28-2026 |               2/6 |         No |       jdk-17.0.20+8_adopt|
 |        x64|      windows |  07-29-2026 |               2/7 |         No |       jdk-17.0.20+8_adopt|
+|    aarch64|          mac |  07-30-2026 |               2/8 |         No |       jdk-17.0.20+8_adopt|
 
-On-Time 7(77%)  Late: 2(22%)
+On-Time 7(70%)  Late: 3(30%)
 
 ---
 
@@ -111,8 +133,9 @@ On-Time 7(77%)  Late: 2(22%)
 |        x64|          mac |  07-28-2026 |               2/6 |         No |       jdk-21.0.12+8_adopt|
 |      s390x|        linux |  07-28-2026 |               7/6 |        Yes |       jdk-21.0.12+8_adopt|
 |        x64|      windows |  07-29-2026 |               2/7 |         No |       jdk-21.0.12+8_adopt|
+|    aarch64|          mac |  07-30-2026 |               2/8 |         No |       jdk-21.0.12+8_adopt|
 
-On-Time 7(77%)  Late: 2(22%)
+On-Time 7(70%)  Late: 3(30%)
 
 ---
 
@@ -133,8 +156,9 @@ On-Time 7(77%)  Late: 2(22%)
 |        x64| alpine-linux |  07-29-2026 |               7/7 |        Yes |        jdk-25.0.4+7_adopt|
 |    riscv64|        linux |  07-29-2026 |               7/7 |        Yes |        jdk-25.0.4+7_adopt|
 |        x64|        linux |  07-29-2026 |               2/7 |         No |        jdk-25.0.4+7_adopt|
+|      s390x|        linux |  07-30-2026 |               7/8 |         No |        jdk-25.0.4+7_adopt|
 
-On-Time 4(44%)  Late: 5(55%)
+On-Time 4(40%)  Late: 6(60%)
 
 ---
 
@@ -150,8 +174,11 @@ On-Time 4(44%)  Late: 5(55%)
 |    aarch64|          mac |  07-28-2026 |               2/6 |         No |       jdk-26.0.2+10_adopt|
 |        x64|        linux |  07-29-2026 |               2/7 |         No |       jdk-26.0.2+10_adopt|
 |    aarch64|        linux |  07-29-2026 |               2/7 |         No |       jdk-26.0.2+10_adopt|
+|      ppc64|          aix |  07-31-2026 |               7/9 |         No |       jdk-26.0.2+10_adopt|
+|    riscv64|        linux |  07-31-2026 |               7/9 |         No |       jdk-26.0.2+10_adopt|
+|        x64| alpine-linux |  07-31-2026 |               7/9 |         No |       jdk-26.0.2+10_adopt|
 
-On-Time 0(0%)  Late: 4(100%)
+On-Time 0(0%)  Late: 7(100%)
 
 </details>
 
