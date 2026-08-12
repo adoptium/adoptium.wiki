@@ -47,7 +47,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
-<details><summary>WIP July 2026</summary>
+<details><summary>July 2026</summary>
 
 Improvement over April 2026 release efforts.  Jenkins server remained stable, no build pipelines needed to be rerun.  More platforms delivered within the target 2 and 7 day windows.  JDK 8 arm linux was not published as part of this release.
 
