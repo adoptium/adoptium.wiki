@@ -61,8 +61,11 @@ This is the first CSPU we have delivered (as the upstream project moves to month
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64| alpine-linux |  08-19-2026 |               7/0 |        Yes |     jdk-17.0.20.1+1_adopt|
+|        x64|          mac |  08-19-2026 |               2/1 |        Yes |     jdk-17.0.20.1+1_adopt|
+|        x64|        linux |  08-21-2026 |               2/2 |        Yes |     jdk-17.0.20.1+1_adopt|
+|    aarch64|          mac |  08-21-2026 |               2/2 |        Yes |     jdk-17.0.20.1+1_adopt|
 
-On-Time 1(100%)  Late: 0(0%)
+On-Time 4(100%)  Late: 0(0%)
 
 ---
 
@@ -79,8 +82,10 @@ On-Time 1(100%)  Late: 0(0%)
 |        x64| alpine-linux |  08-19-2026 |               7/0 |        Yes |     jdk-21.0.12.1+1_adopt|
 |        x64|        linux |  08-19-2026 |               2/0 |        Yes |     jdk-21.0.12.1+1_adopt|
 |    aarch64| alpine-linux |  08-19-2026 |               7/0 |        Yes |     jdk-21.0.12.1+1_adopt|
+|        x64|      windows |  08-21-2026 |               2/2 |        Yes |     jdk-21.0.12.1+1_adopt|
+|    aarch64|        linux |  08-21-2026 |               2/2 |        Yes |     jdk-21.0.12.1+1_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 7(100%)  Late: 0(0%)
 
 ---
 
@@ -94,10 +99,13 @@ On-Time 5(100%)  Late: 0(0%)
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64| alpine-linux |  08-19-2026 |               7/0 |        Yes |      jdk-25.0.4.1+1_adopt|
 |        x64|          mac |  08-19-2026 |               2/1 |        Yes |      jdk-25.0.4.1+1_adopt|
+|    aarch64| alpine-linux |  08-20-2026 |               7/1 |        Yes |      jdk-25.0.4.1+1_adopt|
+|        x64|      windows |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
+|        x64|        linux |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
+|    aarch64|        linux |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
+|    aarch64|          mac |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
 
-On-Time 2(100%)  Late: 0(0%)
-
-
+On-Time 7(100%)  Late: 0(0%)
 
 
 </details>
