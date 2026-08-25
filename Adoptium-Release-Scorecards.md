@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Aug 2026 | 62 in plan | tbd | tbd | tbd | tbd |
+| WIP Aug 2026 | 27 of 62 in plan | tbd | tbd | tbd | tbd |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
 | Mar 2026 | -- | --| -- | -- | -- |
@@ -54,6 +54,36 @@ This is the first CSPU we have delivered (as the upstream project moves to month
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
+|               jdk8u504-ga| Mon Aug 10 15:49:49 UTC 2026 | Wed Aug 19 00:27:44 UTC 2026 |                -8 |
+|        jdk8u504-b01_adopt| Wed Aug 19 14:47:47 UTC 2026 | Wed Aug 19 14:47:47 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  08-25-2026 |               2/5 |         No |        jdk8u504-b01_adopt|
+
+On-Time 0(0%)  Late: 1(100%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|          jdk-11.0.32.1-ga| Mon Aug 10 15:56:35 UTC 2026 | Wed Aug 19 00:24:19 UTC 2026 |                -8 |
+|     jdk-11.0.32.1+1_adopt| Wed Aug 19 01:20:00 UTC 2026 | Wed Aug 19 01:20:50 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  08-24-2026 |               2/5 |         No |     jdk-11.0.32.1+1_adopt|
+|    aarch64|        linux |  08-24-2026 |               2/5 |         No |     jdk-11.0.32.1+1_adopt|
+|    aarch64|          mac |  08-25-2026 |               2/6 |         No |     jdk-11.0.32.1+1_adopt|
+
+On-Time 0(0%)  Late: 3(100%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
 |          jdk-17.0.20.1-ga| Fri Aug  7 11:31:50 UTC 2026 | Fri Aug  7 11:41:34 UTC 2026 |                 0 |
 |     jdk-17.0.20.1+1_adopt| Tue Aug 18 17:58:39 UTC 2026 | Tue Aug 18 17:59:29 UTC 2026 |                 0 |
 
@@ -64,8 +94,10 @@ This is the first CSPU we have delivered (as the upstream project moves to month
 |        x64|          mac |  08-19-2026 |               2/1 |        Yes |     jdk-17.0.20.1+1_adopt|
 |        x64|        linux |  08-21-2026 |               2/2 |        Yes |     jdk-17.0.20.1+1_adopt|
 |    aarch64|          mac |  08-21-2026 |               2/2 |        Yes |     jdk-17.0.20.1+1_adopt|
+|    aarch64|        linux |  08-24-2026 |               2/5 |         No |     jdk-17.0.20.1+1_adopt|
+|        x64|      windows |  08-24-2026 |               2/5 |         No |     jdk-17.0.20.1+1_adopt|
 
-On-Time 4(100%)  Late: 0(0%)
+On-Time 4(66%)  Late: 2(33%)
 
 ---
 
@@ -104,8 +136,18 @@ On-Time 7(100%)  Late: 0(0%)
 |        x64|        linux |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
 |    aarch64|        linux |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
 |    aarch64|          mac |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
+|      s390x|        linux |  08-25-2026 |               7/6 |        Yes |      jdk-25.0.4.1+1_adopt|
+|      ppc64|          aix |  08-25-2026 |               7/6 |        Yes |      jdk-25.0.4.1+1_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 9(100%)  Late: 0(0%)
+
+---
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  08-25-2026 |               2/6 |         No |      jdk-26.0.2.1+1_adopt|
+
+On-Time 0(0%)  Late: 1(100%)
 
 
 </details>
