@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Aug 2026 | 27 of 62 in plan | tbd | tbd | tbd | tbd |
+| WIP Aug 2026 | 43 of 62 in plan | tbd | tbd | tbd | tbd |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
 | Mar 2026 | -- | --| -- | -- | -- |
@@ -58,11 +58,20 @@ This is the first CSPU we have delivered (as the upstream project moves to month
 |        jdk8u504-b01_adopt| Wed Aug 19 14:47:47 UTC 2026 | Wed Aug 19 14:47:47 UTC 2026 |                 0 |
 
 
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|               jdk8u504-ga| Mon Aug 10 15:49:49 UTC 2026 | Wed Aug 19 00:27:44 UTC 2026 |                -8 |
+|        jdk8u504-b01_adopt| Wed Aug 19 14:47:47 UTC 2026 | Wed Aug 19 14:47:47 UTC 2026 |                 0 |
+
+
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|        linux |  08-25-2026 |               2/5 |         No |        jdk8u504-b01_adopt|
+|    aarch64|        linux |  08-26-2026 |               2/6 |         No |        jdk8u504-b01_adopt|
+|        x64|      windows |  08-26-2026 |               2/6 |         No |        jdk8u504-b01_adopt|
+|        x64|          mac |  08-26-2026 |               2/6 |         No |        jdk8u504-b01_adopt|
 
-On-Time 0(0%)  Late: 1(100%)
+On-Time 0(0%)  Late: 4(100%)
 
 ---
 
@@ -77,8 +86,11 @@ On-Time 0(0%)  Late: 1(100%)
 |        x64|        linux |  08-24-2026 |               2/5 |         No |     jdk-11.0.32.1+1_adopt|
 |    aarch64|        linux |  08-24-2026 |               2/5 |         No |     jdk-11.0.32.1+1_adopt|
 |    aarch64|          mac |  08-25-2026 |               2/6 |         No |     jdk-11.0.32.1+1_adopt|
+|        x64|          mac |  08-25-2026 |               2/6 |         No |     jdk-11.0.32.1+1_adopt|
+|        x64|      windows |  08-26-2026 |               2/7 |         No |     jdk-11.0.32.1+1_adopt|
 
-On-Time 0(0%)  Late: 3(100%)
+On-Time 0(0%)  Late: 5(100%)
+
 
 ---
 
@@ -96,8 +108,12 @@ On-Time 0(0%)  Late: 3(100%)
 |    aarch64|          mac |  08-21-2026 |               2/2 |        Yes |     jdk-17.0.20.1+1_adopt|
 |    aarch64|        linux |  08-24-2026 |               2/5 |         No |     jdk-17.0.20.1+1_adopt|
 |        x64|      windows |  08-24-2026 |               2/5 |         No |     jdk-17.0.20.1+1_adopt|
+|        arm|        linux |  08-26-2026 |               7/7 |        Yes |     jdk-17.0.20.1+1_adopt|
+|      s390x|        linux |  08-26-2026 |               7/7 |        Yes |     jdk-17.0.20.1+1_adopt|
+|      ppc64|          aix |  08-26-2026 |               7/7 |        Yes |     jdk-17.0.20.1+1_adopt|
+|    ppc64le|        linux |  08-26-2026 |               7/7 |        Yes |     jdk-17.0.20.1+1_adopt|
 
-On-Time 4(66%)  Late: 2(33%)
+On-Time 8(80%)  Late: 2(20%)
 
 ---
 
@@ -116,8 +132,13 @@ On-Time 4(66%)  Late: 2(33%)
 |    aarch64| alpine-linux |  08-19-2026 |               7/0 |        Yes |     jdk-21.0.12.1+1_adopt|
 |        x64|      windows |  08-21-2026 |               2/2 |        Yes |     jdk-21.0.12.1+1_adopt|
 |    aarch64|        linux |  08-21-2026 |               2/2 |        Yes |     jdk-21.0.12.1+1_adopt|
+|    ppc64le|        linux |  08-25-2026 |               7/6 |        Yes |     jdk-21.0.12.1+1_adopt|
+|      ppc64|          aix |  08-25-2026 |               7/6 |        Yes |     jdk-21.0.12.1+1_adopt|
+|      s390x|        linux |  08-25-2026 |               7/6 |        Yes |     jdk-21.0.12.1+1_adopt|
+|    aarch64|      windows |  08-25-2026 |               7/6 |        Yes |     jdk-21.0.12.1+1_adopt|
+|    riscv64|        linux |  08-25-2026 |               7/6 |        Yes |     jdk-21.0.12.1+1_adopt|
 
-On-Time 7(100%)  Late: 0(0%)
+On-Time 12(100%)  Late: 0(0%)
 
 ---
 
@@ -138,8 +159,10 @@ On-Time 7(100%)  Late: 0(0%)
 |    aarch64|          mac |  08-21-2026 |               2/2 |        Yes |      jdk-25.0.4.1+1_adopt|
 |      s390x|        linux |  08-25-2026 |               7/6 |        Yes |      jdk-25.0.4.1+1_adopt|
 |      ppc64|          aix |  08-25-2026 |               7/6 |        Yes |      jdk-25.0.4.1+1_adopt|
+|    riscv64|        linux |  08-25-2026 |               7/6 |        Yes |      jdk-25.0.4.1+1_adopt|
+|    ppc64le|        linux |  08-25-2026 |               7/6 |        Yes |      jdk-25.0.4.1+1_adopt|
 
-On-Time 9(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
