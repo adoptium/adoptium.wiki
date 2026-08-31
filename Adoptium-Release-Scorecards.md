@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Aug 2026 | 59 of 62 in plan | tbd | tbd | tbd | tbd |
+| WIP Aug 2026 | 59 of 63 in plan | tbd | tbd | tbd | tbd |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
 | Mar 2026 | -- | --| -- | -- | -- |
