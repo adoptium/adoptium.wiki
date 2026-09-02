@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Aug 2026 | 59 of 63 in plan | tbd | tbd | tbd | tbd |
+| WIP Aug 2026 | 62 of 63 in plan | 136 | 51 | 85 | 1.371 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
 | Mar 2026 | -- | --| -- | -- | -- |
@@ -71,6 +71,8 @@ This is the first CSPU we have delivered (as the upstream project moves to month
 |        x64|      windows |  08-26-2026 |               2/6 |         No |        jdk8u504-b01_adopt|
 |        x64|          mac |  08-26-2026 |               2/6 |         No |        jdk8u504-b01_adopt|
 |      ppc64|          aix |  08-27-2026 |               7/7 |        Yes |        jdk8u504-b01_adopt|
+|        x64| alpine-linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
+|    ppc64le|        linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
 |        x64| alpine-linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
 |    ppc64le|        linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
 
