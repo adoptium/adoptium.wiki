@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Aug 2026 | 62 of 63 in plan | 136 | 51 | 85 | 1.371 |
+| Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
 | Mar 2026 | -- | --| -- | -- | -- |
@@ -48,9 +48,9 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
-<details><summary>WIP August 2026</summary>
+<details><summary>August 2026</summary>
 
-This is the first CSPU we have delivered (as the upstream project moves to monthly security patches).  Since our mirror scripts are not yet updated, pipelines were launched manually after manually creating release branches and associated tags.
+This is the first CSPU we have delivered (as the upstream project moves to monthly security patches).  Since our mirror scripts are not yet updated, pipelines were launched manually after manually creating release branches and associated tags.  JDK8 arm_linux tags dropped much later than the other tags (as its coming from a different repo). This affects how quickly we can release containers.  We will remove that platform from the 'latest' in order to unblock future releases from such delays.
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -75,8 +75,10 @@ This is the first CSPU we have delivered (as the upstream project moves to month
 |    ppc64le|        linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
 |        x64| alpine-linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
 |    ppc64le|        linux |  08-31-2026 |              7/11 |         No |        jdk8u504-b01_adopt|
+|        arm|        linux |  09-02-2026 |               7/6 |        Yes | jdk8u504-b01-aarch32-20260819_adopt|
 
-On-Time 1(14%)  Late: 6(85%)
+On-Time 2(22%)  Late: 7(78%)
+
 
 ---
 
