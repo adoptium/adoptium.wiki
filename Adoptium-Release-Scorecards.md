@@ -50,7 +50,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>September 2026</summary>
+<details><summary>WIP September 2026</summary>
 
 This is the JDK 27 feature release. As with all feature releases, we do not have early access to TCK material.  We can typically only launch our pipelines once the TCK material is downloaded and available to the Temurin Compliance project, so that should be taken into account.
 
