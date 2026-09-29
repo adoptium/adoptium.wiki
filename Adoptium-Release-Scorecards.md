@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
+| Sep 2026 | 10 of 11 | 24 | 5 | tbd 19 | tbd 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
@@ -48,6 +49,35 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>September 2026</summary>
+
+This is the JDK 27 feature release. As with all feature releases, we do not have early access to TCK material.  We can typically only launch our pipelines once the TCK material is downloaded and available to the Temurin Compliance project, so that should be taken into account.
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|                 jdk-27-ga| Wed Aug 19 14:06:10 UTC 2026 | Wed Sep 16 10:51:36 UTC 2026 |               -27 |
+|           jdk-27+35_adopt| Fri Sep 25 12:21:28 UTC 2026 | Fri Sep 25 12:21:28 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64| alpine-linux |  09-21-2026 |              7/5 |        Yes |           jdk-27+35_adopt|
+|        x64| alpine-linux |  09-21-2026 |              7/5 |        Yes |           jdk-27+35_adopt|
+|        x64|        linux |  09-22-2026 |              2/6 |         No |           jdk-27+35_adopt|
+|    aarch64|        linux |  09-22-2026 |              2/6 |         No |           jdk-27+35_adopt|
+|    aarch64|          mac |  09-22-2026 |              2/6 |         No |           jdk-27+35_adopt|
+|      s390x|        linux |  09-22-2026 |              7/6 |        Yes |           jdk-27+35_adopt|
+|    riscv64|        linux |  09-23-2026 |              7/7 |        Yes |           jdk-27+35_adopt|
+|    ppc64le|        linux |  09-24-2026 |              7/9 |         No |           jdk-27+35_adopt|
+|      ppc64|          aix |  09-24-2026 |              7/9 |         No |           jdk-27+35_adopt|
+|        x64|      windows |  09-25-2026 |              2/10 |        No |           jdk-27+35_adopt|
+|   aarch64 |      windows | tbd |              7/tbd |               No |           jdk-27+35_adopt|
+
+On-Time 4(40%)  Late: 6(60%) Pending: 1
+
+</details>
+
 <details><summary>August 2026</summary>
 
 This is the first CSPU we have delivered (as the upstream project moves to monthly security patches).  Since our mirror scripts are not yet updated, pipelines were launched manually after manually creating release branches and associated tags.  JDK8 arm_linux tags dropped much later than the other tags (as its coming from a different repo). This affects how quickly we can release containers.  We will remove that platform from the 'latest' in order to unblock future releases from such delays.
