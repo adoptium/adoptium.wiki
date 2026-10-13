@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| Sep 2026 | 10 of 11 | 24 | 5 | tbd 19 | tbd 1.9 |
+| Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
 | Apr 2026 | 63 | 270| 55 | 215 | 3.41 |
@@ -50,9 +50,9 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>WIP September 2026</summary>
+<details><summary>September 2026</summary>
 
-This is the JDK 27 feature release. As with all feature releases, we do not have early access to TCK material.  We can typically only launch our pipelines once the TCK material is downloaded and available to the Temurin Compliance project, so that should be taken into account.
+This is the JDK 27 feature release. As with all feature releases, we do not have early access to TCK material.  We can typically only launch our pipelines once the TCK material is downloaded and available to the Temurin Compliance project, so that should be taken into account.  Windows aarch64 was not included as part of this release due to issues/failures in the Temurin-Compliance project.
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -74,7 +74,7 @@ This is the JDK 27 feature release. As with all feature releases, we do not have
 |        x64|      windows |  09-25-2026 |              2/10 |        No |           jdk-27+35_adopt|
 |   aarch64 |      windows | tbd |              7/tbd |               No |           jdk-27+35_adopt|
 
-On-Time 4(40%)  Late: 6(60%) Pending: 1
+On-Time 4(40%)  Late: 6(60%)
 
 </details>
 
