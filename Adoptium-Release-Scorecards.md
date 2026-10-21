@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
+| WIP Oct 2026 | xx | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -49,6 +50,13 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 </details>
 
 ---
+
+<details><summary>WIP October 2026</summary>
+
+Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but we felt it was important to include.
+
+
+</details>
 
 <details><summary>September 2026</summary>
 
