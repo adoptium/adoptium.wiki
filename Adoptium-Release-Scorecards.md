@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
 | --- | ---- | --- | --- | --- | --- |
-| WIP Oct 2026 | xx | xx | xx | xx | xx |
+| WIP Oct 2026 | 8 of 64 | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -54,6 +54,38 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 <details><summary>WIP October 2026</summary>
 
 Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but we felt it was important to include.
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|            jdk-21.0.13-ga| Mon Oct 19 12:10:20 UTC 2026 | Tue Oct 20 13:17:45 UTC 2026 |                -1 |
+|       jdk-21.0.13+9_adopt| Tue Oct 20 22:09:55 UTC 2026 | Tue Oct 20 22:09:55 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  10-22-2026 |               2/1 |        Yes |       jdk-21.0.13+9_adopt|
+|        x64| alpine-linux |  10-22-2026 |               7/1 |        Yes |       jdk-21.0.13+9_adopt|
+|      ppc64|          aix |  10-22-2026 |               7/1 |        Yes |       jdk-21.0.13+9_adopt|
+|    ppc64le|        linux |  10-22-2026 |               7/1 |        Yes |       jdk-21.0.13+9_adopt|
+|        x64|        linux |  10-22-2026 |               2/1 |        Yes |       jdk-21.0.13+9_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|             jdk-25.0.5-ga| Mon Oct 19 12:10:20 UTC 2026 | Tue Oct 20 13:17:46 UTC 2026 |                -1 |
+|        jdk-25.0.5+8_adopt| Tue Oct 20 20:45:53 UTC 2026 | Tue Oct 20 20:45:53 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  10-22-2026 |               2/1 |        Yes |        jdk-25.0.5+8_adopt|
+|        x64|        linux |  10-22-2026 |               2/1 |        Yes |        jdk-25.0.5+8_adopt|
+|        x64| alpine-linux |  10-22-2026 |               7/1 |        Yes |        jdk-25.0.5+8_adopt|
+
+On-Time 3(100%)  Late: 0(0%)
 
 
 </details>
