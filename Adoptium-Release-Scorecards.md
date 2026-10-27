@@ -13,9 +13,9 @@ Primary platforms target is to release within  **2 days**, Secondary platforms t
 
 What does 'par' mean?  One definition is the amount taken as an average or norm, an accepted standard.  The targets we set for ourselves, 2 days and 7 days then are our average or norm that we are trying to beat.  _Total Days over Par_ is the sum of days past the target it took to complete the entire release, the smaller the number, the better.  _Total Days under Par_ is the sum of the days we were early to release platforms and versions ahead of the target for the release, the bigger, the better.  Combining the two, we can then create a succinct metric, 'Days Over minus Days Under' which, and just like a golf score where **the lower the number, the better we did**.
 
-| Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product |
+| Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
-| WIP Oct 2026 | 10 of 64 | xx | xx | xx | xx |
+| WIP Oct 2026 | 30 of 64 | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -53,7 +53,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>WIP October 2026</summary>
 
-Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but we felt it was important to include.
+Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but was critically important to include.  JDK 8 and JDK 11 tags expected to be much later than the other versions, as of Oct 27th, still not available.
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -65,8 +65,13 @@ Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Inte
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |        x64|        linux |  10-22-2026 |               2/1 |        Yes |       jdk-17.0.21+9_adopt|
 |    aarch64|          mac |  10-22-2026 |               2/1 |        Yes |       jdk-17.0.21+9_adopt|
+|        x64| alpine-linux |  10-26-2026 |               7/5 |        Yes |       jdk-17.0.21+9_adopt|
+|    aarch64|        linux |  10-26-2026 |               2/5 |         No |       jdk-17.0.21+9_adopt|
+|        arm|        linux |  10-26-2026 |               7/5 |        Yes |       jdk-17.0.21+9_adopt|
+|    ppc64le|        linux |  10-26-2026 |               7/5 |        Yes |       jdk-17.0.21+9_adopt|
+|      s390x|        linux |  10-27-2026 |               7/6 |        Yes |       jdk-17.0.21+9_adopt|
 
-On-Time 2(100%)  Late: 0(0%)
+On-Time 6(85%)  Late: 1(14%)
 
 ---
 
@@ -80,11 +85,14 @@ On-Time 2(100%)  Late: 0(0%)
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |    aarch64|          mac |  10-22-2026 |               2/1 |        Yes |       jdk-21.0.13+9_adopt|
 |        x64| alpine-linux |  10-22-2026 |               7/1 |        Yes |       jdk-21.0.13+9_adopt|
-|      ppc64|          aix |  10-22-2026 |               7/1 |        Yes |       jdk-21.0.13+9_adopt|
 |    ppc64le|        linux |  10-22-2026 |               7/1 |        Yes |       jdk-21.0.13+9_adopt|
 |        x64|        linux |  10-22-2026 |               2/1 |        Yes |       jdk-21.0.13+9_adopt|
+|    aarch64|        linux |  10-23-2026 |               2/2 |        Yes |       jdk-21.0.13+9_adopt|
+|        x64|          mac |  10-23-2026 |               2/2 |        Yes |       jdk-21.0.13+9_adopt|
+|    aarch64| alpine-linux |  10-23-2026 |               7/2 |        Yes |       jdk-21.0.13+9_adopt|
+|      s390x|        linux |  10-23-2026 |               7/2 |        Yes |       jdk-21.0.13+9_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 8(100%)  Late: 0(0%)
 
 ---
 
@@ -99,8 +107,33 @@ On-Time 5(100%)  Late: 0(0%)
 |    aarch64|          mac |  10-22-2026 |               2/1 |        Yes |        jdk-25.0.5+8_adopt|
 |        x64|        linux |  10-22-2026 |               2/1 |        Yes |        jdk-25.0.5+8_adopt|
 |        x64| alpine-linux |  10-22-2026 |               7/1 |        Yes |        jdk-25.0.5+8_adopt|
+|    aarch64|        linux |  10-23-2026 |               2/2 |        Yes |        jdk-25.0.5+8_adopt|
+|      s390x|        linux |  10-23-2026 |               7/2 |        Yes |        jdk-25.0.5+8_adopt|
+|        x64|          mac |  10-23-2026 |               2/2 |        Yes |        jdk-25.0.5+8_adopt|
+|    ppc64le|        linux |  10-24-2026 |               7/3 |        Yes |        jdk-25.0.5+8_adopt|
+|        x64|      windows |  10-26-2026 |               2/5 |         No |        jdk-25.0.5+8_adopt|
+|    aarch64| alpine-linux |  10-26-2026 |               7/5 |        Yes |        jdk-25.0.5+8_adopt|
 
-On-Time 3(100%)  Late: 0(0%)
+On-Time 8(88%)  Late: 1(11%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|         jdk-27.0.1.0.2-ga| Wed Oct 21 20:16:31 UTC 2026 | Thu Oct 22 19:29:14 UTC 2026 |                 0 |
+|    jdk-27.0.1.0.2+1_adopt| Fri Oct 23 18:03:37 UTC 2026 | Fri Oct 23 18:03:37 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  10-24-2026 |               2/0 |        Yes |    jdk-27.0.1.0.2+1_adopt|
+|        x64|        linux |  10-24-2026 |               2/0 |        Yes |    jdk-27.0.1.0.2+1_adopt|
+|        x64| alpine-linux |  10-24-2026 |               7/0 |        Yes |    jdk-27.0.1.0.2+1_adopt|
+|    aarch64| alpine-linux |  10-26-2026 |               7/2 |        Yes |    jdk-27.0.1.0.2+1_adopt|
+|    ppc64le|        linux |  10-27-2026 |               7/3 |        Yes |    jdk-27.0.1.0.2+1_adopt|
+|      s390x|        linux |  10-27-2026 |               7/3 |        Yes |    jdk-27.0.1.0.2+1_adopt|
+
+On-Time 6(100%)  Late: 0(0%)
 
 
 </details>
