@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
-| WIP Oct 2026 | 32 of 64 | xx | xx | xx | xx |
+| WIP Oct 2026 | 38 of 64 | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -71,8 +71,11 @@ Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Inte
 |    ppc64le|        linux |  10-26-2026 |               7/5 |        Yes |       jdk-17.0.21+9_adopt|
 |      s390x|        linux |  10-27-2026 |               7/6 |        Yes |       jdk-17.0.21+9_adopt|
 |        x64|          mac |  10-28-2026 |               2/7 |         No |       jdk-17.0.21+9_adopt|
+|    riscv64|        linux |  11-02-2026 |              7/12 |         No |       jdk-17.0.21+9_adopt|
+|        x64|      windows |  11-03-2026 |              2/13 |         No |       jdk-17.0.21+9_adopt|
 
-On-Time 6(75%)  Late: 2(25%)
+On-Time 6(60%)  Late: 4(40%)
+
 
 ---
 
@@ -92,8 +95,11 @@ On-Time 6(75%)  Late: 2(25%)
 |        x64|          mac |  10-23-2026 |               2/2 |        Yes |       jdk-21.0.13+9_adopt|
 |    aarch64| alpine-linux |  10-23-2026 |               7/2 |        Yes |       jdk-21.0.13+9_adopt|
 |      s390x|        linux |  10-23-2026 |               7/2 |        Yes |       jdk-21.0.13+9_adopt|
+|    riscv64|        linux |  10-29-2026 |               7/8 |         No |       jdk-21.0.13+9_adopt|
+|        x64|      windows |  10-29-2026 |               2/8 |         No |       jdk-21.0.13+9_adopt|
 
-On-Time 8(100%)  Late: 0(0%)
+On-Time 8(80%)  Late: 2(20%)
+
 
 ---
 
@@ -114,8 +120,9 @@ On-Time 8(100%)  Late: 0(0%)
 |    ppc64le|        linux |  10-24-2026 |               7/3 |        Yes |        jdk-25.0.5+8_adopt|
 |        x64|      windows |  10-26-2026 |               2/5 |         No |        jdk-25.0.5+8_adopt|
 |    aarch64| alpine-linux |  10-26-2026 |               7/5 |        Yes |        jdk-25.0.5+8_adopt|
+|    riscv64|        linux |  10-29-2026 |               7/8 |         No |        jdk-25.0.5+8_adopt|
 
-On-Time 8(88%)  Late: 1(11%)
+On-Time 8(80%)  Late: 2(20%)
 
 ---
 
@@ -134,8 +141,9 @@ On-Time 8(88%)  Late: 1(11%)
 |    ppc64le|        linux |  10-27-2026 |               7/3 |        Yes |    jdk-27.0.1.0.2+1_adopt|
 |      s390x|        linux |  10-27-2026 |               7/3 |        Yes |    jdk-27.0.1.0.2+1_adopt|
 |    aarch64|        linux |  10-28-2026 |               2/4 |         No |    jdk-27.0.1.0.2+1_adopt|
+|    riscv64|        linux |  11-02-2026 |               7/9 |         No |    jdk-27.0.1.0.2+1_adopt|
 
-On-Time 6(85%)  Late: 1(14%)
+On-Time 6(75%)  Late: 2(25%)
 
 
 </details>
