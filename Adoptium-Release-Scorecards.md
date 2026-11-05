@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
-| WIP Oct 2026 | 42 of 64 | xx | xx | xx | xx |
+| WIP Oct 2026 | 46 of 64 | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -53,7 +53,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 <details><summary>WIP October 2026</summary>
 
-Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but was critically important to include.  JDK 8 and JDK 11 tags expected to be much later than the other versions, as of Oct 27th, still not available.
+Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but was critically important to include.  JDK 8 and JDK 11 tags expected to be much later than the other versions, as of Oct 27th, still not available.  GA tags for JDK 8 and JDK 11 were committed on Nov 4, 2026, so we will use that date as the point in time that the 'ga tags' became available (despite us launching pipelines ahead of that date in the hopes that the weekend tags were going to become the ga tags).
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
@@ -63,9 +63,11 @@ Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Inte
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
-|    ppc64le|        linux |  11-04-2026 |               7/3 |        Yes |        jdk8u512-b09_adopt|
+|    ppc64le|        linux |  11-04-2026 |               7/0 |        Yes |        jdk8u512-b09_adopt|
+|        x64|      windows |  11-05-2026 |               2/1 |        Yes |        jdk8u512-b09_adopt|
+|        x64|        linux |  11-05-2026 |               2/1 |        Yes |        jdk8u512-b09_adopt|
 
-On-Time 1(100%)  Late: 0(0%)
+On-Time 3(100%)  Late: 0(0%)
 
 ---
 
@@ -77,11 +79,13 @@ On-Time 1(100%)  Late: 0(0%)
 
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
-|    ppc64le|        linux |  11-04-2026 |               7/3 |        Yes |      jdk-11.0.33+10_adopt|
-|      s390x|        linux |  11-04-2026 |               7/3 |        Yes |      jdk-11.0.33+10_adopt|
-|        arm|        linux |  11-04-2026 |               7/3 |        Yes |      jdk-11.0.33+10_adopt|
+|    ppc64le|        linux |  11-04-2026 |               7/0 |        Yes |      jdk-11.0.33+10_adopt|
+|      s390x|        linux |  11-04-2026 |               7/0 |        Yes |      jdk-11.0.33+10_adopt|
+|        arm|        linux |  11-04-2026 |               7/0 |        Yes |      jdk-11.0.33+10_adopt|
+|        x64|        linux |  11-05-2026 |               2/1 |        Yes |      jdk-11.0.33+10_adopt|
+|        x64|          mac |  11-05-2026 |               2/1 |        Yes |      jdk-11.0.33+10_adopt|
 
-On-Time 3(100%)  Late: 0(0%)
+On-Time 5(100%)  Late: 0(0%)
 
 ---
 
