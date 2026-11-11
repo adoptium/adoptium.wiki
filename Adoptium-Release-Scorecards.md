@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
-| WIP Oct 2026 | 53 of 64 | xx | xx | xx | xx |
+| WIP Oct 2026 | 54 of 64 | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -68,8 +68,9 @@ Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Inte
 |        x64|        linux |  11-05-2026 |               2/1 |        Yes |        jdk8u512-b09_adopt|
 |    aarch64|        linux |  11-06-2026 |               2/2 |        Yes |        jdk8u512-b09_adopt|
 |        x64| alpine-linux |  11-06-2026 |               7/2 |        Yes |        jdk8u512-b09_adopt|
+|        arm|        linux |  11-10-2026 |               7/7 |        Yes | jdk8u512-b09-aarch32-20261106_adopt|
 
-On-Time 5(100%)  Late: 0(0%)
+On-Time 6(100%)  Late: 0(0%)
 
 ---
 
