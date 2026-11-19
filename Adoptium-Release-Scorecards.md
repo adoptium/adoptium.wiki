@@ -16,7 +16,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
 | WIP Nov 2026 | 10 of 64 | xx | xx | xx | xx |
-| WIP Oct 2026 | 56 of 64 | xx | xx | xx | xx |
+| Oct 2026 | 56 of 64 | 78 | 117 | -39 | -0.696 |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
 | Jul 2026 | 62 | 154 | 29 | 125 | 2.016 |
@@ -119,7 +119,7 @@ On-Time 2(100%)  Late: 0(0%)
 
 </details>
 
-<details><summary>WIP October 2026</summary>
+<details><summary>October 2026</summary>
 
 Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but was critically important to include.  JDK 8 and JDK 11 tags expected to be much later than the other versions, as of Oct 27th, still not available.  GA tags for JDK 8 and JDK 11 were committed on Nov 4, 2026, so we will use that date as the point in time that the 'ga tags' became available (despite us launching pipelines ahead of that date in the hopes that the weekend tags were going to become the ga tags).  At the start of the release, we were surprised by the sudden loss of AIX capacity in the compliance project, leaving us fully blocked on releasing that platform.  As we sought replacement infrastructure, we decided to transfer a public node into the private repo to unblock AIX.  
 
