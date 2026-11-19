@@ -15,6 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
+| WIP Nov 2026 | 10 of 64 | xx | xx | xx | xx |
 | WIP Oct 2026 | 56 of 64 | xx | xx | xx | xx |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
@@ -51,9 +52,76 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
+<details><summary>WIP November 2026</summary>
+Nov CSPU contains a fix for Java4Shell and the release began before Oct CPU closed, so we parked Oct release activities in favour of November.  We still have only one AIX node in the compliance project.  We also lost our s390x Linux nodes for a day as all Marist nodes were offline for maintenance.     
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|          jdk-17.0.21.1-ga| Sun Nov 15 23:20:43 UTC 2026 | Sun Nov 15 23:54:58 UTC 2026 |                 0 |
+|     jdk-17.0.21.1+2_adopt| Tue Nov 17 21:42:30 UTC 2026 | Tue Nov 17 21:42:31 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  11-18-2026 |               2/0 |        Yes |     jdk-17.0.21.1+2_adopt|
+
+On-Time 1(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|          jdk-21.0.13.1-ga| Sun Nov 15 23:20:43 UTC 2026 | Sun Nov 15 23:54:58 UTC 2026 |                 0 |
+|     jdk-21.0.13.1+2_adopt| Tue Nov 17 21:33:56 UTC 2026 | Tue Nov 17 21:33:57 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  11-18-2026 |               2/0 |        Yes |     jdk-21.0.13.1+2_adopt|
+|    ppc64le|        linux |  11-18-2026 |               7/0 |        Yes |     jdk-21.0.13.1+2_adopt|
+|        x64|        linux |  11-18-2026 |               2/0 |        Yes |     jdk-21.0.13.1+2_adopt|
+|      ppc64|          aix |  11-18-2026 |               7/1 |        Yes |     jdk-21.0.13.1+2_adopt|
+|        x64| alpine-linux |  11-18-2026 |               7/1 |        Yes |     jdk-21.0.13.1+2_adopt|
+
+On-Time 5(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|           jdk-25.0.5.1-ga| Sun Nov 15 23:20:43 UTC 2026 | Sun Nov 15 23:54:57 UTC 2026 |                 0 |
+|      jdk-25.0.5.1+2_adopt| Tue Nov 17 21:39:04 UTC 2026 | Tue Nov 17 21:39:04 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|    aarch64|          mac |  11-18-2026 |               2/0 |        Yes |      jdk-25.0.5.1+2_adopt|
+|        x64|        linux |  11-18-2026 |               2/0 |        Yes |      jdk-25.0.5.1+2_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+---
+
+|                       Tag|               Tagged Date |       Commit Date |              Days |
+|                       ---|                       --- |               --- |               --- |
+|           jdk-27.0.1.1-ga| Tue Oct 27 10:22:14 UTC 2026 | Tue Nov 17 17:57:13 UTC 2026 |               -21 |
+|      jdk-27.0.1.1+4_adopt| Tue Nov 17 19:17:22 UTC 2026 | Tue Nov 17 19:17:22 UTC 2026 |                 0 |
+
+
+|   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
+|        ---|          --- |         --- |               --- |        --- |                       ---|
+|        x64|        linux |  11-18-2026 |               2/0 |        Yes |      jdk-27.0.1.1+4_adopt|
+|        x64| alpine-linux |  11-18-2026 |               7/1 |        Yes |      jdk-27.0.1.1+4_adopt|
+
+On-Time 2(100%)  Late: 0(0%)
+
+</details>
+
 <details><summary>WIP October 2026</summary>
 
-Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but was critically important to include.  JDK 8 and JDK 11 tags expected to be much later than the other versions, as of Oct 27th, still not available.  GA tags for JDK 8 and JDK 11 were committed on Nov 4, 2026, so we will use that date as the point in time that the 'ga tags' became available (despite us launching pipelines ahead of that date in the hopes that the weekend tags were going to become the ga tags).
+Pipelines were automatically launched Oct 20-21st, however, due to [eMudhra Intermediate CA Compromise](https://emudhra.we-have-a-problem.com/), we aborted those, created a patch to address the compromise and relaunch the pipelines.  This introduced a delay of a day or two in our delivery targets, but was critically important to include.  JDK 8 and JDK 11 tags expected to be much later than the other versions, as of Oct 27th, still not available.  GA tags for JDK 8 and JDK 11 were committed on Nov 4, 2026, so we will use that date as the point in time that the 'ga tags' became available (despite us launching pipelines ahead of that date in the hopes that the weekend tags were going to become the ga tags).  At the start of the release, we were surprised by the sudden loss of AIX capacity in the compliance project, leaving us fully blocked on releasing that platform.  As we sought replacement infrastructure, we decided to transfer a public node into the private repo to unblock AIX.  
 
 |                       Tag|               Tagged Date |       Commit Date |              Days |
 |                       ---|                       --- |               --- |               --- |
