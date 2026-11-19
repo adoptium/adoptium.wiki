@@ -53,7 +53,7 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 ---
 
 <details><summary>WIP November 2026</summary>
-Nov CSPU contains a fix for Java4Shell and the release began before Oct CPU closed, so we parked Oct release activities in favour of November.  We still have only one AIX node in the compliance project.  We also lost our s390x Linux nodes for a day as all Marist nodes were offline for maintenance.     
+Nov CSPU contains a fix for [Java4Shell](https://adoptium.net/news/2026/11/temurin-november-2026-cspu-java4shell).  The release began before Oct CPU closed, so we parked Oct release activities in favour of November.  We still have only one AIX node in the compliance project.  We also lost our s390x Linux nodes for a day as all Marist nodes were offline for maintenance.     
 
 ---
 
