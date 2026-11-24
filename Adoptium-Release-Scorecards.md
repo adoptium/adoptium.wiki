@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
-| WIP Nov 2026 | 50 of 64 | xx | xx | xx | xx |
+| WIP Nov 2026 | 55 of 64 | xx | xx | xx | xx |
 | Oct 2026 | parked at 56 of 64 | 78 | 117 | -39 | -0.696 |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
@@ -67,10 +67,13 @@ Nov CSPU contains a fix for [Java4Shell](https://adoptium.net/news/2026/11/temur
 |   Platform|           OS |    Released | Target/Actual(days) |    On-time |                      RTAG|
 |        ---|          --- |         --- |               --- |        --- |                       ---|
 |    ppc64le|        linux |  11-19-2026 |               7/1 |        Yes |        jdk8u514-b01_adopt|
-|        x64|        linux |  11-19-2026 |               2/2 |        Yes |        jdk8u514-b01_adopt|
 |      ppc64|          aix |  11-23-2026 |               7/5 |        Yes |        jdk8u514-b01_adopt|
+|        x64|        linux |  11-24-2026 |               2/6 |         No |        jdk8u514-b01_adopt|
+|        arm|        linux |  11-24-2026 |               7/6 |        Yes | jdk8u514-b01-aarch32-20261119_adopt|
+|    aarch64|        linux |  11-24-2026 |               2/6 |         No |        jdk8u514-b01_adopt|
 
-On-Time 3(100%)  Late: 0(0%)
+On-Time 3(60%)  Late: 2(40%)
+
 
 ---
 
@@ -90,8 +93,9 @@ On-Time 3(100%)  Late: 0(0%)
 |      ppc64|          aix |  11-21-2026 |               7/3 |        Yes |     jdk-11.0.33.1+1_adopt|
 |    ppc64le|        linux |  11-23-2026 |               7/5 |        Yes |     jdk-11.0.33.1+1_adopt|
 |    aarch64|        linux |  11-23-2026 |               2/5 |         No |     jdk-11.0.33.1+1_adopt|
+|        arm|        linux |  11-24-2026 |               7/6 |        Yes |     jdk-11.0.33.1+1_adopt|
 
-On-Time 7(87%)  Late: 1(12%)
+On-Time 8(88%)  Late: 1(11%)
 
 ---
 
@@ -160,8 +164,9 @@ On-Time 10(90%)  Late: 1(9%)
 |        x64|      windows |  11-20-2026 |               2/2 |        Yes |      jdk-25.0.5.1+2_adopt|
 |    aarch64|        linux |  11-20-2026 |               2/2 |        Yes |      jdk-25.0.5.1+2_adopt|
 |        x64|          mac |  11-20-2026 |               2/2 |        Yes |      jdk-25.0.5.1+2_adopt|
+|    riscv64|        linux |  11-24-2026 |               7/6 |        Yes |      jdk-25.0.5.1+2_adopt|
 
-On-Time 10(100%)  Late: 0(0%)
+On-Time 11(100%)  Late: 0(0%)
 
 ---
 
@@ -181,8 +186,10 @@ On-Time 10(100%)  Late: 0(0%)
 |      s390x|        linux |  11-20-2026 |               7/2 |        Yes |      jdk-27.0.1.1+4_adopt|
 |    riscv64|        linux |  11-23-2026 |               7/5 |        Yes |      jdk-27.0.1.1+4_adopt|
 |    aarch64|        linux |  11-23-2026 |               2/5 |         No |      jdk-27.0.1.1+4_adopt|
+|      ppc64|          aix |  11-24-2026 |               7/6 |        Yes |      jdk-27.0.1.1+4_adopt|
 
-On-Time 7(87%)  Late: 1(12%)
+On-Time 8(88%)  Late: 1(11%)
+
 
 </details>
 
