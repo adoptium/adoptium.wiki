@@ -15,7 +15,7 @@ What does 'par' mean?  One definition is the amount taken as an average or norm,
 
 | Release | Total Products released | Total Days Over Par | Total Days Under Par | Golf Score (Days Over minus Days Under) | Avg Golf Score Per Product (lower numbers are better)|
 | --- | ---- | --- | --- | --- | --- |
-| WIP Nov 2026 | 55 of 64 | xx | xx | xx | xx |
+| Nov 2026 | 60 of 64 | 49 | 157 | -108 | -1.8 |
 | Oct 2026 | parked at 56 of 64 | 78 | 117 | -39 | -0.696 |
 | Sep 2026 | 10 | 24 | 5 | 19 | 1.9 |
 | Aug 2026 | 63 | 136 | 51 | 85 | 1.349 |
@@ -52,9 +52,9 @@ _Days Over minus Days Under_ measure, is a generalized measure of how a release 
 
 ---
 
-<details><summary>WIP November 2026</summary> 
+<details><summary>November 2026</summary> 
 
-Nov CSPU contains a fix for [Java4Shell](https://adoptium.net/news/2026/11/temurin-november-2026-cspu-java4shell/) .  The release began before Oct CPU closed, so we parked Oct release activities in favour of November.  We still have only one AIX node in the compliance project.  We also lost our s390x Linux nodes for a day as all Marist nodes were offline for maintenance.     
+Nov CSPU contains a fix for [Java4Shell](https://adoptium.net/news/2026/11/temurin-november-2026-cspu-java4shell/) .  The release began before Oct CPU closed, so we parked Oct release activities in favour of November.  We still have only one AIX node in the compliance project.  We also lost our s390x Linux nodes for a day as all Marist nodes were offline for maintenance.  JDK17 AIX is blocked, there is a challenge regarding a TCK test that has been put forth.  JDK21, JDK25, JDK27 aarch64_windows is blocked as there are no TC committers working on completing the compliance testing for those platforms at present (additionally, sounds like there are difficulties with the TC node configuration that complicates the completion).  All that to be said, we will have to park those 4 products until TC can move forward.     
 
 ---
 
@@ -71,8 +71,11 @@ Nov CSPU contains a fix for [Java4Shell](https://adoptium.net/news/2026/11/temur
 |        x64|        linux |  11-24-2026 |               2/6 |         No |        jdk8u514-b01_adopt|
 |        arm|        linux |  11-24-2026 |               7/6 |        Yes | jdk8u514-b01-aarch32-20261119_adopt|
 |    aarch64|        linux |  11-24-2026 |               2/6 |         No |        jdk8u514-b01_adopt|
+|        x64|          mac |  11-25-2026 |               2/7 |         No |        jdk8u514-b01_adopt|
+|        x64| alpine-linux |  11-27-2026 |               7/9 |         No |        jdk8u514-b01_adopt|
+|        x64|      windows |  11-29-2026 |              2/11 |         No |        jdk8u514-b01_adopt|
 
-On-Time 3(60%)  Late: 2(40%)
+On-Time 3(37%)  Late: 5(62%)
 
 
 ---
@@ -94,8 +97,9 @@ On-Time 3(60%)  Late: 2(40%)
 |    ppc64le|        linux |  11-23-2026 |               7/5 |        Yes |     jdk-11.0.33.1+1_adopt|
 |    aarch64|        linux |  11-23-2026 |               2/5 |         No |     jdk-11.0.33.1+1_adopt|
 |        arm|        linux |  11-24-2026 |               7/6 |        Yes |     jdk-11.0.33.1+1_adopt|
+|        x64|      windows |  11-27-2026 |               2/9 |         No |     jdk-11.0.33.1+1_adopt|
 
-On-Time 8(88%)  Late: 1(11%)
+On-Time 8(80%)  Late: 2(20%)
 
 ---
 
@@ -187,9 +191,9 @@ On-Time 11(100%)  Late: 0(0%)
 |    riscv64|        linux |  11-23-2026 |               7/5 |        Yes |      jdk-27.0.1.1+4_adopt|
 |    aarch64|        linux |  11-23-2026 |               2/5 |         No |      jdk-27.0.1.1+4_adopt|
 |      ppc64|          aix |  11-24-2026 |               7/6 |        Yes |      jdk-27.0.1.1+4_adopt|
+|        x64|      windows |  11-30-2026 |              2/12 |         No |      jdk-27.0.1.1+4_adopt|
 
-On-Time 8(88%)  Late: 1(11%)
-
+On-Time 8(80%)  Late: 2(20%)
 
 </details>
 
